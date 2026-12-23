@@ -1,0 +1,13 @@
+{
+ "derived_from": {
+  "B_PASS/pipe_fx_manuscript.md": "789472cde3313a2c39831cbead862d843c592f6d7a1568963533bded1d144e3c"
+ },
+ "files": {
+  "TRIM_NAMED_PAGE/pipe_fx_manuscript.md": "253c804adab827b826ed33c362c0623678754fa35f46738d440485901cffb862",
+  "BLEED_IMAGE/pipe_fx_manuscript.md": "a1a002e1c01e5cfd32be47dc1db0f21553ef5923cba36a456c49b7f80d3b75aa",
+  "TRACE_ONLY_INVALID/pipe_fx_manuscript.md": "2bde7db5918d013de45da022c8658b4469409efb6f0bfda1e57d42b8d8aa1c97",
+  "READER_ONLY_INVALID/pipe_fx_manuscript.md": "9114d62deeff64768478b7530d38acd029beaf36a83217bc14d57cb124d7abd5"
+ },
+ "proven_in": "dead_gates_evidence\\fixture_epub_clean_probe_1",
+ "note": "see the docstring of control_arm/make_fixtures_v182j2.py"
+}

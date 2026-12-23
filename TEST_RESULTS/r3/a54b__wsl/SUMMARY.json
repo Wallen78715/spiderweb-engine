@@ -1,0 +1,182 @@
+{
+ "python": "3.12.3",
+ "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+ "rows": [
+  {
+   "suite": "test_gate_units_v181.py",
+   "exit": 1,
+   "tests": 7,
+   "outcomes": {
+    "PASS": 5,
+    "ERROR": 1,
+    "FAIL": 1
+   },
+   "totals": {
+    "collected": 7,
+    "PASS": 5,
+    "ERROR": 1,
+    "FAIL": 1
+   },
+   "note": "ERROR        asserts=   0 test_U02_pdf_fonts_embedded ModuleNotFoundError: No module named 'pypdf'",
+   "assertions": 53,
+   "seconds": 0.7,
+   "last_line": "PASS         asserts=   8 test_U07_placeholder_author_scan"
+  },
+  {
+   "suite": "test_gate_units_v182.py",
+   "exit": 1,
+   "tests": 10,
+   "outcomes": {
+    "PASS": 5,
+    "ERROR": 4,
+    "FAIL": 1
+   },
+   "totals": {
+    "collected": 10,
+    "PASS": 5,
+    "ERROR": 4,
+    "FAIL": 1
+   },
+   "note": "ERROR        asserts=   0 test_U02_pdf_fonts_embedded ModuleNotFoundError: No module named 'pypdf'",
+   "assertions": 53,
+   "seconds": 0.8,
+   "last_line": "ERROR        asserts=   0 test_U10_cover_geometry ModuleNotFoundError: No module named 'pypdf'"
+  },
+  {
+   "suite": "test_package_verifier.py",
+   "exit": 1,
+   "tests": 3,
+   "outcomes": {
+    "ERROR": 3
+   },
+   "totals": {
+    "collected": 3,
+    "ERROR": 3
+   },
+   "note": "",
+   "assertions": 0,
+   "seconds": 0.7,
+   "last_line": "ERROR        asserts=   0 test_P29_positive_decision_parser_control KeyError: 'P29_DECISION_CLOSES_ALL_PARSER_CONTROL'"
+  },
+  {
+   "suite": "test_failclosed_e2e.py",
+   "exit": 1,
+   "tests": 12,
+   "outcomes": {
+    "FAIL": 9,
+    "PASS": 3
+   },
+   "totals": {
+    "collected": 12,
+    "FAIL": 9,
+    "PASS": 3
+   },
+   "note": "",
+   "assertions": 48,
+   "seconds": 6.0,
+   "last_line": "FAIL         asserts=   2 test_E11_candidate_not_registered_in_db_refused AssertionError: unexpectedly None : DBID: PREFLIGHT.json missing o"
+  },
+  {
+   "suite": "test_failclosed_e2e_v182.py",
+   "exit": 1,
+   "tests": 15,
+   "outcomes": {
+    "FAIL": 12,
+    "PASS": 3
+   },
+   "totals": {
+    "collected": 15,
+    "FAIL": 12,
+    "PASS": 3
+   },
+   "note": "",
+   "assertions": 54,
+   "seconds": 7.6,
+   "last_line": "self._execute_child(ar"
+  },
+  {
+   "suite": "test_gate_units_v182j.py",
+   "exit": 2,
+   "tests": 0,
+   "outcomes": {},
+   "totals": {
+    "collected": 0
+   },
+   "note": "IMPORT_ERROR SystemExit: v182j needs EPUBCHECK_JAR (an existing jar) and java on PATH: jar='' java=None - refusing to run",
+   "assertions": 0,
+   "seconds": 0.7,
+   "last_line": "IMPORT_ERROR SystemExit: v182j needs EPUBCHECK_JAR (an existing jar) and java on PATH: jar='' java=None - refusing to run"
+  },
+  {
+   "suite": "test_gate_units_v182j2.py",
+   "exit": 2,
+   "tests": 0,
+   "outcomes": {},
+   "totals": {
+    "collected": 0
+   },
+   "note": "IMPORT_ERROR SystemExit: v182j needs EPUBCHECK_JAR (an existing jar) and java on PATH: jar='' java=None - refusing to run",
+   "assertions": 0,
+   "seconds": 0.7,
+   "last_line": "IMPORT_ERROR SystemExit: v182j needs EPUBCHECK_JAR (an existing jar) and java on PATH: jar='' java=None - refusing to run"
+  },
+  {
+   "suite": "test_failclosed_e2e_v182j.py",
+   "exit": 2,
+   "tests": 0,
+   "outcomes": {},
+   "totals": {
+    "collected": 0
+   },
+   "note": "IMPORT_ERROR SystemExit: v182j needs EPUBCHECK_JAR (an existing jar) and java on PATH: jar='' java=None - refusing to run",
+   "assertions": 0,
+   "seconds": 0.7,
+   "last_line": "IMPORT_ERROR SystemExit: v182j needs EPUBCHECK_JAR (an existing jar) and java on PATH: jar='' java=None - refusing to run"
+  },
+  {
+   "suite": "test_failclosed_e2e_v182j2.py",
+   "exit": 2,
+   "tests": 0,
+   "outcomes": {},
+   "totals": {
+    "collected": 0
+   },
+   "note": "IMPORT_ERROR SystemExit: v182j needs EPUBCHECK_JAR (an existing jar) and java on PATH: jar='' java=None - refusing to run",
+   "assertions": 0,
+   "seconds": 0.8,
+   "last_line": "IMPORT_ERROR SystemExit: v182j needs EPUBCHECK_JAR (an existing jar) and java on PATH: jar='' java=None - refusing to run"
+  },
+  {
+   "suite": "test_rt01_serious11.py",
+   "exit": 1,
+   "tests": 4,
+   "outcomes": {
+    "SKIP": 4
+   },
+   "totals": {
+    "collected": 4,
+    "SKIP": 4
+   },
+   "note": "",
+   "assertions": 0,
+   "seconds": 0.6,
+   "last_line": "SKIP         asserts=   0 test_03_S12_a_crash_leaves_no_unquarantined_outputs needs PyMuPDF, pypdf, Pillow, pandoc and pdftotext"
+  },
+  {
+   "suite": "test_dg54b_negated_closing.py",
+   "exit": 0,
+   "tests": 5,
+   "outcomes": {
+    "PASS": 5
+   },
+   "totals": {
+    "collected": 5,
+    "PASS": 5
+   },
+   "note": "",
+   "assertions": 21,
+   "seconds": 0.6,
+   "last_line": "PASS         asserts=   4 test_04_control_a_plain_close_still_passes"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+--- a/tools/run_suites.py
++++ b/tools/run_suites.py
+@@ -23,2 +23,3 @@
+           "test_gate_units_v182j.py", "test_gate_units_v182j2.py", "test_failclosed_e2e_v182j.py", "test_failclosed_e2e_v182j2.py", "test_rt01_serious11.py"]
++OPTIONAL_SUITES = ["test_dg51_specialist_gates.py", "test_dg54_decision_reader.py", "test_dg54b_negated_closing.py"]   # r3: counted only when the file is present
+ DROP = ("PYTHONPATH", "PYTHONHOME", "PYTHONSTARTUP", "EPUBCHECK_JAR", "PKG_PY", "PKG_PATH", "PKG_WORK", "PP_PATH", "CA_WORK", "SPW_PKG_FIXTURES")
+@@ -67,3 +68,3 @@
+     rows = []
+-    for f in SUITES:
++    for f in SUITES + [x for x in OPTIONAL_SUITES if (ENG / "tests" / x).is_file()]:
+         if only and f not in only and f[:-3] not in only:

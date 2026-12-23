@@ -1,0 +1,57 @@
+{
+ "runs": [
+  "CA_RUN_003",
+  "CA_RUN_004"
+ ],
+ "subject_sha256": {
+  "CA_RUN_003": {
+   "pinned": "977c5173d5f3dca960bc3f793d92eda953173e9dd304b711850d39602f14a02a",
+   "start": "977c5173d5f3dca960bc3f793d92eda953173e9dd304b711850d39602f14a02a",
+   "end": "977c5173d5f3dca960bc3f793d92eda953173e9dd304b711850d39602f14a02a"
+  },
+  "CA_RUN_004": {
+   "pinned": "977c5173d5f3dca960bc3f793d92eda953173e9dd304b711850d39602f14a02a",
+   "start": "977c5173d5f3dca960bc3f793d92eda953173e9dd304b711850d39602f14a02a",
+   "end": "977c5173d5f3dca960bc3f793d92eda953173e9dd304b711850d39602f14a02a"
+  }
+ },
+ "same_subject_all_four_readings": true,
+ "harness_battery_predeclared_hash_differences": {},
+ "verdict_vector_sha256": {
+  "CA_RUN_003": "a4128816567f45425fd548de46ad88d8720403155ab87f9355d04b3687e08776",
+  "CA_RUN_004": "a4128816567f45425fd548de46ad88d8720403155ab87f9355d04b3687e08776"
+ },
+ "outcome_vector_sha256": {
+  "CA_RUN_003": "62e62a8fcb91bf76a4561e6ed5c11765e8e0d390348ff413cb40b8712c2be47d",
+  "CA_RUN_004": "62e62a8fcb91bf76a4561e6ed5c11765e8e0d390348ff413cb40b8712c2be47d"
+ },
+ "verdict_rows_differing": [],
+ "outcome_rows_differing": [],
+ "outcome_rows_compared": 1680,
+ "verdict_rows_compared": 37,
+ "tally": {
+  "CA_RUN_003": {
+   "BITES": 33,
+   "PARTIAL": 0,
+   "DEAD_CONTROL": 0,
+   "NOT_EXECUTED": 2
+  },
+  "CA_RUN_004": {
+   "BITES": 33,
+   "PARTIAL": 0,
+   "DEAD_CONTROL": 0,
+   "NOT_EXECUTED": 2
+  }
+ },
+ "wall_time": {
+  "CA_RUN_003": [
+   "2026-12-11T01:22:28Z",
+   "2026-12-11T02:05:32Z"
+  ],
+  "CA_RUN_004": [
+   "2026-12-11T02:05:44Z",
+   "2026-12-11T02:27:01Z"
+  ]
+ },
+ "deterministic": true
+}

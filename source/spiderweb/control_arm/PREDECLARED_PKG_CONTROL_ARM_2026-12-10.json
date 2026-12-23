@@ -1,0 +1,26 @@
+{
+ "title": "Control arm for the package verifier engine/spiderweb_package.py - PREDECLARED before any of its mutants ran (10 Dec 2026)",
+ "battery": "tests/test_package_verifier.py: 28 tests, one per fixture in control_arm/pkg_fixtures (copies of World Wild Web I with ONE planted defect each, plus a clean copy in CANDIDATE and in RELEASE mode). Run with tests/unittest_counting_runner_v2.py under C:/Python315.",
+ "mutation_operator": "One arm per check name: rep['checks'] is wrapped so that every key whose last part equals the check name records PASS (the check is disabled in every format at once). No check source line is edited.",
+ "controls": {"BASELINE": "pristine verifier: 28/28 PASS, every test with >= 1 assertion, else void (exit 2)", "NOOP": "instrumentation with no target: all green, else void", "KILL": "the verifier raises on import: the suite must go red, else void"},
+ "designated_tests": {
+  "inputs_present": ["P01"], "metadata_required_fields": ["P02"], "founder_release_decision": ["P03", "P26", "P27"],
+  "interior_pdf_valid": ["P04"], "interior_trim": ["P05"], "interior_page_count_range": ["P06"], "interior_fonts_embedded": ["P07"],
+  "interior_margins": ["P08"], "interior_text_extractable": ["P09"], "interior_no_production_residue": ["P10"], "title_author_on_title_page": ["P11"],
+  "chapter_sequence": ["P12", "P24"], "cover_pdf_valid": ["P13"], "cover_geometry": ["P14"], "cover_image_resolution": ["P15"],
+  "hardcover_interior_rules": ["P16"], "hardcover_cover_valid": ["P17"], "hardcover_cover_image_resolution": ["P18"],
+  "epub_structure": ["P19"], "epub_active_content": ["P20"], "epub_metadata_matches": ["P21"], "epub_no_production_residue": ["P22"],
+  "kindle_cover_image": ["P23"], "epubcheck": ["P25"]
+ },
+ "machinery_arms": {
+  "X_PKG_EXIT_ALWAYS_0": "sys.exit(rep['exit_code']) -> sys.exit(0). Designated: every planted fixture test (P01-P24, P26, P27) and P25",
+  "X_PKG_UNAVAILABLE_IS_PASS": "format_verdict treats UNAVAILABLE as PASS. Designated: P25",
+  "X_PKG_NO_QUARANTINE": "every format's files go to a READY folder whatever the verdict. Designated: every planted fixture test (P01-P24, P26, P27)"
+ },
+ "verdict_rules": {
+  "BITES": "every designated test went red", "PARTIAL": "some designated tests went red, or only undesignated ones", "DEAD_CONTROL": "the arm ran and nothing went red",
+  "NOT_EXECUTED": "the arm did not run, OR the check's tool cannot run on this host (epubcheck: no Java); the UNAVAILABLE-never-PASS rule is proven by X_PKG_UNAVAILABLE_IS_PASS instead",
+  "harness_exit": "0 only if not void and every arm BITES; 1 otherwise; 2 if void"
+ },
+ "not_tested_by_design": {"NOT RUN never PASS": "defence in depth: every path that skips a required check also FAILs another check, so no fixture can isolate it", "MANUAL checks": "kdp_hardcover_template, kindle_previewer, printed_proof: always UNAVAILABLE, listed for the human, never counted as passed"}
+}

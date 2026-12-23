@@ -1,0 +1,9 @@
+exit 0
+TOTALS {"collected": 7, "PASS": 7}
+  PASS         asserts=   4 test_00_control_a_plain_close_of_all_three_passes 
+  PASS         asserts=   4 test_01_A02a_a_question_with_the_answer_no_is_not_an_approval 
+  PASS         asserts=   4 test_02_A02b_an_unanswered_question_is_not_an_approval 
+  PASS         asserts=   8 test_03_A03_close_two_but_leave_one_open_keeps_that_one_open 
+  PASS         asserts=  16 test_04_the_older_wordings_that_must_keep_holding 
+  PASS         asserts=   4 test_05_a_question_followed_by_a_plain_close_still_closes 
+  PASS         asserts=   4 test_06_a_file_marked_synthetic_still_cannot_release 

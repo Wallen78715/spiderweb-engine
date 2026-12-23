@@ -1,0 +1,85 @@
+{
+ "test_file": "C:\\Users\\user\\AppData\\Local\\hermes\\cache\\scratch\\sp3\\trees\\T_final3\\source\\spiderweb\\tests\\test_failclosed_e2e.py",
+ "python": "3.15.2",
+ "executable": "C:\\Python315\\python.exe",
+ "utc": "2026-12-12T15:03:08Z",
+ "tests": {
+  "suite_under_test.FailClosedE2E.test_E00_pass_build_is_green_and_complete": {
+   "outcome": "FAIL",
+   "detail": "AssertionError: unexpectedly None : B_PASS: PREFLIGHT.json missing or unparseable (exit 1; stderr ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\user\\AppData\\Local\\hermes\\cache\\scratch\\sp3\\trees\\T_final3\\source\\spiderweb\\engine\\publish_pipeline_v1.8.1_failclosed.py\", line 319, in render_pdf\n    from playwright.sync_api import sync_playwright\nModuleNotFoundError: No module named 'playwright'\n)",
+   "assertions_executed": 2,
+   "seconds": 0.05
+  },
+  "suite_under_test.FailClosedE2E.test_E01_series_position_in_title_refused": {
+   "outcome": "FAIL",
+   "detail": "AssertionError: unexpectedly None : F1: PREFLIGHT.json missing or unparseable (exit 1; stderr ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\user\\AppData\\Local\\hermes\\cache\\scratch\\sp3\\trees\\T_final3\\source\\spiderweb\\engine\\publish_pipeline_v1.8.1_failclosed.py\", line 319, in render_pdf\n    from playwright.sync_api import sync_playwright\nModuleNotFoundError: No module named 'playwright'\n)",
+   "assertions_executed": 2,
+   "seconds": 0.0
+  },
+  "suite_under_test.FailClosedE2E.test_E02_unresolved_citation_refused": {
+   "outcome": "FAIL",
+   "detail": "AssertionError: unexpectedly None : F2: PREFLIGHT.json missing or unparseable (exit 1; stderr ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\user\\AppData\\Local\\hermes\\cache\\scratch\\sp3\\trees\\T_final3\\source\\spiderweb\\engine\\publish_pipeline_v1.8.1_failclosed.py\", line 319, in render_pdf\n    from playwright.sync_api import sync_playwright\nModuleNotFoundError: No module named 'playwright'\n)",
+   "assertions_executed": 2,
+   "seconds": 0.0
+  },
+  "suite_under_test.FailClosedE2E.test_E03_checksum_mismatch_refused_before_build": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 11,
+   "seconds": 0.0
+  },
+  "suite_under_test.FailClosedE2E.test_E04_wrong_size_kindle_cover_refused": {
+   "outcome": "FAIL",
+   "detail": "AssertionError: unexpectedly None : F4: PREFLIGHT.json missing or unparseable (exit 1; stderr ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\user\\AppData\\Local\\hermes\\cache\\scratch\\sp3\\trees\\T_final3\\source\\spiderweb\\engine\\publish_pipeline_v1.8.1_failclosed.py\", line 319, in render_pdf\n    from playwright.sync_api import sync_playwright\nModuleNotFoundError: No module named 'playwright'\n)",
+   "assertions_executed": 2,
+   "seconds": 0.0
+  },
+  "suite_under_test.FailClosedE2E.test_E05_script_in_manuscript_refused": {
+   "outcome": "FAIL",
+   "detail": "AssertionError: unexpectedly None : F5: PREFLIGHT.json missing or unparseable (exit 1; stderr ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\user\\AppData\\Local\\hermes\\cache\\scratch\\sp3\\trees\\T_final3\\source\\spiderweb\\engine\\publish_pipeline_v1.8.1_failclosed.py\", line 319, in render_pdf\n    from playwright.sync_api import sync_playwright\nModuleNotFoundError: No module named 'playwright'\n)",
+   "assertions_executed": 2,
+   "seconds": 0.0
+  },
+  "suite_under_test.FailClosedE2E.test_E06_release_without_evidence_blocked": {
+   "outcome": "FAIL",
+   "detail": "AssertionError: unexpectedly None : RB: PREFLIGHT.json missing or unparseable (exit 1; stderr ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\user\\AppData\\Local\\hermes\\cache\\scratch\\sp3\\trees\\T_final3\\source\\spiderweb\\engine\\publish_pipeline_v1.8.1_failclosed.py\", line 319, in render_pdf\n    from playwright.sync_api import sync_playwright\nModuleNotFoundError: No module named 'playwright'\n)",
+   "assertions_executed": 2,
+   "seconds": 0.0
+  },
+  "suite_under_test.FailClosedE2E.test_E07_placeholder_author_refused": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 10,
+   "seconds": 0.0
+  },
+  "suite_under_test.FailClosedE2E.test_E08_published_title_refused": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 9,
+   "seconds": 0.0
+  },
+  "suite_under_test.FailClosedE2E.test_E09_short_book_refused_for_hardcover_and_spine": {
+   "outcome": "FAIL",
+   "detail": "AssertionError: unexpectedly None : SHORT: PREFLIGHT.json missing or unparseable (exit 1; stderr ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\user\\AppData\\Local\\hermes\\cache\\scratch\\sp3\\trees\\T_final3\\source\\spiderweb\\engine\\publish_pipeline_v1.8.1_failclosed.py\", line 319, in render_pdf\n    from playwright.sync_api import sync_playwright\nModuleNotFoundError: No module named 'playwright'\n)",
+   "assertions_executed": 2,
+   "seconds": 0.0
+  },
+  "suite_under_test.FailClosedE2E.test_E10_tiny_book_outside_kdp_page_range_refused": {
+   "outcome": "FAIL",
+   "detail": "AssertionError: unexpectedly None : TINY: PREFLIGHT.json missing or unparseable (exit 1; stderr ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\user\\AppData\\Local\\hermes\\cache\\scratch\\sp3\\trees\\T_final3\\source\\spiderweb\\engine\\publish_pipeline_v1.8.1_failclosed.py\", line 319, in render_pdf\n    from playwright.sync_api import sync_playwright\nModuleNotFoundError: No module named 'playwright'\n)",
+   "assertions_executed": 2,
+   "seconds": 0.0
+  },
+  "suite_under_test.FailClosedE2E.test_E11_candidate_not_registered_in_db_refused": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 9,
+   "seconds": 0.0
+  }
+ },
+ "totals": {
+  "collected": 12,
+  "FAIL": 8,
+  "PASS": 4
+ }
+}

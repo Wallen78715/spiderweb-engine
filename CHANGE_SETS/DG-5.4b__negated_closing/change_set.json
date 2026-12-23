@@ -1,0 +1,23 @@
+{
+ "id": "DG-5.4b",
+ "slug": "negated_closing",
+ "base": "CLT08_WHITEBOXX_STANDALONE_RELEASE.zip (sha256 425a6b79faa044ae15f7a056ed14edab0fd44a51a4d149ae86e268357775f0a8)",
+ "files": [
+  {
+   "path": "source/spiderweb/engine/spiderweb_package.py",
+   "kind": "modify",
+   "before_sha256": "45b0f1dcab9d7fbab0f1cae4ba9cb363dddfb7bc0f77ad6711e1fe7a67b5a211",
+   "after_sha256": "15c2d88fb853555410a97f3c54d449735b33e23d7012c0b045b712d3e1b9be89",
+   "bytes_before": 49180,
+   "bytes_after": 49260
+  },
+  {
+   "path": "source/spiderweb/tests/test_dg54b_negated_closing.py",
+   "kind": "add",
+   "before_sha256": null,
+   "after_sha256": "5d2555025d6f31fa200ea5ee557a3f689535e466b98fff99deb585e384ab228f",
+   "bytes_before": null,
+   "bytes_after": 1952
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "epubcheck_messages": {
+  "B_PASS__READER": [
+   "No errors or warnings detected.",
+   "Messages: 0 fatals / 0 errors / 0 warnings / 0 infos"
+  ],
+  "B_PASS__TRACEABILITY": [
+   "No errors or warnings detected.",
+   "Messages: 0 fatals / 0 errors / 0 warnings / 0 infos"
+  ],
+  "BLEED_IMG__READER": [
+   "FATAL(RSC-016): C:/Users/user/AppData/Local/hermes/cache/scratch/dg_probe/dev_e2e_java_1/BLEED_IMG/BLOCKED_NOT_FOR_UPLOAD/UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_vx_86be5dbe0503.epub/EPUB/text/ch003.xhtml(15,13): Fatal Error while parsing file: Attribute name \"alt\" associated with an element type \"img\" must be followed by the ' = ' character.",
+   "Messages: 1 fatal / 0 errors / 0 warnings / 0 infos"
+  ],
+  "BLEED_IMG__TRACEABILITY": [
+   "FATAL(RSC-016): C:/Users/user/AppData/Local/hermes/cache/scratch/dg_probe/dev_e2e_java_1/BLEED_IMG/BLOCKED_NOT_FOR_UPLOAD/UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_vx_86be5dbe0503_TRACEABILITY.epub/EPUB/text/ch003.xhtml(15,13): Fatal Error while parsing file: Attribute name \"alt\" associated with an element type \"img\" must be followed by the ' = ' character.",
+   "Messages: 1 fatal / 0 errors / 0 warnings / 0 infos"
+  ],
+  "EPUB_TRACE__READER": [
+   "No errors or warnings detected.",
+   "Messages: 0 fatals / 0 errors / 0 warnings / 0 infos"
+  ],
+  "EPUB_TRACE__TRACEABILITY": [
+   "No errors or warnings detected.",
+   "Messages: 0 fatals / 0 errors / 0 warnings / 0 infos"
+  ],
+  "TRIM_NP__READER": [
+   "ERROR(RSC-005): C:/Users/user/AppData/Local/hermes/cache/scratch/dg_probe/dev_e2e_java_1/TRIM_NP/BLOCKED_NOT_FOR_UPLOAD/UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_vx_ab1bed21bd77.epub/EPUB/text/ch007.xhtml(15,8): Error while parsing file: element \"style\" not allowed here; expected the element end-tag, text, element \"a\", \"abbr\", \"address\", \"area\", \"article\", \"aside\", \"audio\", \"b\", \"bdi\", \"b",
+   "Messages: 0 fatals / 1 error / 0 warnings / 0 infos"
+  ],
+  "TRIM_NP__TRACEABILITY": [
+   "ERROR(RSC-005): C:/Users/user/AppData/Local/hermes/cache/scratch/dg_probe/dev_e2e_java_1/TRIM_NP/BLOCKED_NOT_FOR_UPLOAD/UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_vx_ab1bed21bd77_TRACEABILITY.epub/EPUB/text/ch007.xhtml(15,8): Error while parsing file: element \"style\" not allowed here; expected the element end-tag, text, element \"a\", \"abbr\", \"address\", \"area\", \"article\", \"aside\", \"audio\", \"",
+   "Messages: 0 fatals / 1 error / 0 warnings / 0 infos"
+  ]
+ },
+ "namespace_probe": {
+  "RT only": {
+   "status_line": "WAITS FOR YOUR DECISION (RT-537)",
+   "open_gates_seen": [
+    "RT-537"
+   ],
+   "founder_release_decision": "FAIL",
+   "detail": "no founder decision file: the release waits for your written decision on RT-537"
+  },
+  "SG only": {
+   "status_line": "WAITS FOR YOUR DECISION (SG-101)",
+   "open_gates_seen": [],
+   "founder_release_decision": "PASS",
+   "detail": "the metadata names no gate that waits for a founder decision"
+  },
+  "SG and RT": {
+   "status_line": "WAITS FOR YOUR DECISION (SG-101, RT-537)",
+   "open_gates_seen": [
+    "RT-537"
+   ],
+   "founder_release_decision": "FAIL",
+   "detail": "no founder decision file: the release waits for your written decision on RT-537"
+  },
+  "SG, other wording": {
+   "status_line": "Specialist gate SG-101 is OPEN and needs Johan's written decision",
+   "open_gates_seen": [],
+   "founder_release_decision": "PASS",
+   "detail": "the metadata names no gate that waits for a founder decision"
+  },
+  "RT, other wording": {
+   "status_line": "Gate RT-537 is still open; Johan must decide",
+   "open_gates_seen": [],
+   "founder_release_decision": "PASS",
+   "detail": "the metadata names no gate that waits for a founder decision"
+  },
+  "RT with 4 digits": {
+   "status_line": "WAITS FOR YOUR DECISION (RT-1234)",
+   "open_gates_seen": [],
+   "founder_release_decision": "PASS",
+   "detail": "the metadata names no gate that waits for a founder decision"
+  },
+  "no gate line at all": {
+   "status_line": "Production status: ready for upload",
+   "open_gates_seen": [],
+   "founder_release_decision": "PASS",
+   "detail": "the metadata names no gate that waits for a founder decision"
+  }
+ },
+ "waive_probe": {
+  "RT-537: waived.": {
+   "result": "FAIL",
+   "closed": [],
+   "not_decided": [
+    "RT-537"
+   ]
+  },
+  "I waive RT-537 in writing and accept the risk.": {
+   "result": "FAIL",
+   "closed": [],
+   "not_decided": [
+    "RT-537"
+   ]
+  },
+  "RT-537: close.": {
+   "result": "PASS",
+   "closed": [
+    "RT-537"
+   ],
+   "not_decided": []
+  }
+ }
+}

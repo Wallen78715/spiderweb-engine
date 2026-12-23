@@ -1,0 +1,10 @@
+{
+ "derived_from": {
+  "B_PASS/pipe_fx_manuscript.md": "789472cde3313a2c39831cbead862d843c592f6d7a1568963533bded1d144e3c"
+ },
+ "files": {
+  "TRACE_ONLY_INVALID/pipe_fx_manuscript.md": "dac8f5d5c178b878118e178a0bb0f1ac784c6103e9d12a2c975ba5d6bc905527",
+  "READER_ONLY_INVALID/pipe_fx_manuscript.md": "9114d62deeff64768478b7530d38acd029beaf36a83217bc14d57cb124d7abd5"
+ },
+ "note": "synthetic; one planted EPUB defect per EPUBCheck gate; see the docstring of control_arm/make_fixtures_v182j.py"
+}

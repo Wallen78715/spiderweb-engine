@@ -1,0 +1,48 @@
+{
+ "test_file": "C:\\Users\\user\\AppData\\Local\\hermes\\cache\\scratch\\sp3\\trees\\T_a51\\source\\spiderweb\\tests\\test_dg51_specialist_gates.py",
+ "python": "3.15.2",
+ "executable": "C:\\Python315\\python.exe",
+ "utc": "2026-12-12T15:02:04Z",
+ "tests": {
+  "suite_under_test.DG51.test_00_control_an_RT_gate_in_the_status_line_is_seen": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 3,
+   "seconds": 0.0
+  },
+  "suite_under_test.DG51.test_01_a_specialist_gate_in_the_status_line_is_seen": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 3,
+   "seconds": 0.0
+  },
+  "suite_under_test.DG51.test_02_both_kinds_together_are_seen_and_sorted": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 3,
+   "seconds": 0.0
+  },
+  "suite_under_test.DG51.test_03_an_open_specialist_gate_with_no_decision_file_fails_closed": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 4,
+   "seconds": 0.0
+  },
+  "suite_under_test.DG51.test_04_a_decision_that_names_and_closes_the_specialist_gate_releases_it": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 4,
+   "seconds": 0.01
+  },
+  "suite_under_test.DG51.test_05_a_decision_that_closes_only_the_RT_gate_does_not_release_the_specialist_gate": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 7,
+   "seconds": 0.01
+  }
+ },
+ "totals": {
+  "collected": 6,
+  "PASS": 6
+ }
+}

@@ -1,0 +1,17 @@
+component	version	path	bytes	sha256	note
+publish_pipeline_v1.8.1_failclosed.py	SWF-005 publish_pipeline v1.8.1	source/spiderweb/engine/publish_pipeline_v1.8.1_failclosed.py	113384	1b47b7b6f69466b06b85b588602255c8ce23195038458b49c0da36907f572c88	canonical build engine of the checker (the checker pins it by sha256, READ)
+publish_pipeline_v1.8.2_livegates.py	SWF-005 publish_pipeline v1.8.2	source/spiderweb/engine/publish_pipeline_v1.8.2_livegates.py	132945	977c5173d5f3dca960bc3f793d92eda953173e9dd304b711850d39602f14a02a	newest build engine; ports three print-geometry gates
+spiderweb_package.py	(no version constant found)	source/spiderweb/engine/spiderweb_package.py	49180	45b0f1dcab9d7fbab0f1cae4ba9cb363dddfb7bc0f77ad6711e1fe7a67b5a211	the checker behind spiderweb.cmd; v1.1 per 00_DEAD_GATES_FIXED.md
+publish_pipeline_v1.6_RECONSTRUCTED.py	v1.6_RECONSTRUCTED	source/spiderweb/engine/lineage/publish_pipeline_v1.6_RECONSTRUCTED.py	84856	dfaf9d1483495957667e1efc40c8bb48003110e550120fb22e3bcda06eea6b03	older lineage, carried as evidence
+publish_pipeline_v1.7.1.py	v1.7.1	source/spiderweb/tests/S1_work/win315/test_v171/publish_pipeline_v1.7.1.py	103402	09dffcfc1041b71abc6265b1fcf14b03a01184b31039f17524ba25956aaa3cd7	older lineage, carried as evidence
+publish_pipeline_v1.7.py	v1.7	source/spiderweb/tests/S1_work/win315/test_v17/publish_pipeline_v1.7.py	95540	ee8f3e911f72ec351990365a4fb47a77d40209df42e2bc7f2c7c8deddd139ea2	older lineage, carried as evidence
+publish_pipeline_v1.8.py	v1.8	source/spiderweb/tests/S1_work/win315/test_v17_adapted_for_v18/publish_pipeline_v1.8.py	104879	78e2ed05c32548037b27386a282ea30cfa01fac564fc2a7648d7f4fac960414d	older lineage, carried as evidence
+publish_pipeline_v1.7.1.py	v1.7.1	source/spiderweb/tests/S1_work/wsl312/test_v171/publish_pipeline_v1.7.1.py	103402	09dffcfc1041b71abc6265b1fcf14b03a01184b31039f17524ba25956aaa3cd7	older lineage, carried as evidence
+publish_pipeline_v1.7.py	v1.7	source/spiderweb/tests/S1_work/wsl312/test_v17/publish_pipeline_v1.7.py	95540	ee8f3e911f72ec351990365a4fb47a77d40209df42e2bc7f2c7c8deddd139ea2	older lineage, carried as evidence
+publish_pipeline_v1.8.py	v1.8	source/spiderweb/tests/S1_work/wsl312/test_v17_adapted_for_v18/publish_pipeline_v1.8.py	104879	78e2ed05c32548037b27386a282ea30cfa01fac564fc2a7648d7f4fac960414d	older lineage, carried as evidence
+spiderweb.cmd	first seal 2026-12-12	source/spiderweb/spiderweb.cmd	1802	8a70460bb9f1c696fd71741c044b641b751764e44075879eae5ac234d62bf159	launcher, path literal replaced by its own folder (patched copy)
+spw_fixtures.py	first seal 2026-12-12	source/spiderweb/samples/spw_fixtures.py	25974	27109e3354011ad3a0b4f2299073b6ca96e850847f3d7aacd66ef1dc120d86ca	NEW: offline generator of fixtures and the made-up sample book
+run_suites.py	first seal 2026-12-12	tools/run_suites.py	7332	f3566fa3849854ee6e1a7ffb4d1214da71de1da338703f6c587c2a980098c66e	NEW
+check_environment.py	first seal 2026-12-12	install/check_environment.py	5728	cbfa72e5f3e3b05c3f2eeb38206f67e3af5be27274bb977790d1a6dddc58a127	NEW
+booktext_gate.py	first seal 2026-12-12	tools/booktext_gate.py	5482	60511b662dc89aad929d37b83c9667e0305a01446e99f3a268936550ad5c7a9f	NEW
+SPIDERWEB standalone collection r3	CLT10_SPIDERWEB_STANDALONE_ENGINEERING_r3b	2026-12-12	r2 (sha256 2e7110324c3ecbc5) + change sets SW-00, DG-5.1, DG-5.4, DG-5.4b, RT01-SERIOUS-11	NOT RELEASABLE; checker INTERNALLY_TESTED, build engine SOURCE_RECOVERED	INDEPENDENTLY_VALIDATED empty

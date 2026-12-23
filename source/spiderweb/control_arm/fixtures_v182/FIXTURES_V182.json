@@ -1,0 +1,12 @@
+{
+ "derived_from": {
+  "file": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\control_arm\\fixtures\\B_PASS\\pipe_fx_manuscript.md",
+  "sha256": "789472cde3313a2c39831cbead862d843c592f6d7a1568963533bded1d144e3c"
+ },
+ "files": {
+  "BLEED_IMAGE/pipe_fx_manuscript.md": "86be5dbe0503e14fbbe611e378168ba0f5a712d39806d43ee56ec7ca69b692d5",
+  "profiles/profile_cream.json": "323e128b63a40e5f23b7edd72f837ceca400bc41d3debe93653f2bdac9055bf5",
+  "profiles/profile_white.json": "4f4d54dd3ff1391fb97852251d11271fc296a2d8be67790c7c92b02ddf17aacc",
+  "TRIM_NAMED_PAGE/pipe_fx_manuscript.md": "ab1bed21bd770e85d20d2e3f6eafc98d13695690c7c199a1a9412044530f2475"
+ }
+}

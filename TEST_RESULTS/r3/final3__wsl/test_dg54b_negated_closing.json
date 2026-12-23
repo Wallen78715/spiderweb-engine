@@ -1,0 +1,42 @@
+{
+ "test_file": "/mnt/c/Users/user/AppData/Local/hermes/cache/scratch/sp3/trees_wsl/T_final3/source/spiderweb/tests/test_dg54b_negated_closing.py",
+ "python": "3.12.3",
+ "executable": "/usr/bin/python3",
+ "utc": "2026-12-12T15:07:28Z",
+ "tests": {
+  "suite_under_test.DG54b.test_00_control_do_not_close_holds": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 4,
+   "seconds": 0.0
+  },
+  "suite_under_test.DG54b.test_01_I_do_not_approve_closing_holds": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 5,
+   "seconds": 0.0
+  },
+  "suite_under_test.DG54b.test_02_we_will_not_be_closing_holds": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 4,
+   "seconds": 0.0
+  },
+  "suite_under_test.DG54b.test_03_never_closed_holds": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 4,
+   "seconds": 0.0
+  },
+  "suite_under_test.DG54b.test_04_control_a_plain_close_still_passes": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 4,
+   "seconds": 0.0
+  }
+ },
+ "totals": {
+  "collected": 5,
+  "PASS": 5
+ }
+}

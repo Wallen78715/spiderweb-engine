@@ -1,0 +1,2 @@
+# DG-5.4b after on wsl | tree T_a54b | exit 0 | 6 s
+DG-5.4b | RESULT test_dg54b_negated_closing.py: {"PASS": 5}; not passing: []

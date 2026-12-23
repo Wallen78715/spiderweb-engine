@@ -1,0 +1,192 @@
+{
+ "test_file": "C:\\Users\\user\\AppData\\Local\\hermes\\cache\\scratch\\sp3\\base_x\\source\\spiderweb\\tests\\test_package_verifier.py",
+ "python": "3.15.2",
+ "executable": "C:\\Python315\\python.exe",
+ "utc": "2026-12-12T15:00:56Z",
+ "tests": {
+  "suite_under_test.PackageVerifierPlantedDefects.test_P00_clean_copy_passes_every_check": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 49,
+   "seconds": 0.01
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P01_MISSING_FILE": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 28,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P02_META_EMPTY_FIELD": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 28,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P03_PENDING_DECISION": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 28,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P04_ENCRYPTED_INTERIOR": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 14,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P05_ONE_PAGE_WRONG_TRIM": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 14,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P06_TOO_FEW_PAGES": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 14,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P07_FONT_NOT_EMBEDDED": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 14,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P08_TEXT_IN_MARGIN": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 14,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P09_IMAGE_ONLY_INTERIOR": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 14,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P10_RESIDUE_TODO": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 14,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P11_AUTHOR_MISMATCH": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 14,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P12_MISSING_CHAPTER": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 14,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P13_COVER_TWO_PAGES": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 14,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P14_COVER_WRONG_SIZE": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 14,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P15_COVER_LOW_RES": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 14,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P16_HARDCOVER_TOO_SHORT": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 14,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P17_HARDCOVER_COVER_TOO_SMALL": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 14,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P18_HARDCOVER_COVER_LOW_RES": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 14,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P19_EPUB_BROKEN_STRUCTURE": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 14,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P20_EPUB_SCRIPT": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 14,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P21_EPUB_WRONG_TITLE": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 14,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P22_EPUB_RESIDUE": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 14,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P23_KINDLE_COVER_WRONG_SIZE": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 14,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P24_EPUB_MISSING_CHAPTER": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 14,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P25_release_mode_unavailable_validator_blocks_kindle_only": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 20,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P26_DECISION_MARKED_TEST": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 28,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P27_DECISION_HOLDS_A_GATE": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 28,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P28_DECISION_NEGATED": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 28,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P29_positive_decision_parser_control": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 9,
+   "seconds": 0.0
+  }
+ },
+ "totals": {
+  "collected": 30,
+  "PASS": 30
+ }
+}

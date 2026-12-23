@@ -1,0 +1,18 @@
+# run_suites --adversarial on a51 | win | exit 0 | 117 s
+prepare e2e fixtures               exit 0
+prepare sample book                exit 0
+prepare package-verifier fixtures  exit 0
+test_gate_units_v181.py              exit 0       tests 7   outcomes {"PASS": 7} assertions 61 (2s)
+test_gate_units_v182.py              exit 0       tests 10  outcomes {"PASS": 10} assertions 186 (6s)
+test_package_verifier.py             exit 0       tests 30  outcomes {"PASS": 30} assertions 540 (20s)
+test_failclosed_e2e.py               exit 1       tests 12  outcomes {"FAIL": 8, "PASS": 4} assertions 55 (7s)
+test_failclosed_e2e_v182.py          exit 1       tests 15  outcomes {"FAIL": 11, "PASS": 4} assertions 61 (11s)
+test_gate_units_v182j.py             exit 2       tests 0   outcomes {} assertions 0 (1s)
+test_gate_units_v182j2.py            exit 2       tests 0   outcomes {} assertions 0 (0s)
+test_failclosed_e2e_v182j.py         exit 2       tests 0   outcomes {} assertions 0 (1s)
+test_failclosed_e2e_v182j2.py        exit 2       tests 0   outcomes {} assertions 0 (0s)
+test_rt01_serious11.py               exit 1       tests 4   outcomes {"FAIL": 2, "PASS": 2} assertions 13 (26s)
+test_dg51_specialist_gates.py        exit 0       tests 6   outcomes {"PASS": 6} assertions 24 (0s)
+adversarial battery: exit 0 | ['TOTAL {"DEFEATED": 4, "HELD": 5, "OBSERVED": 1}']
+TOTAL over 11 suites: PASS 63  FAIL 21  ERROR 0  assertions 940  | suites with no rows (refused or could not load): ['test_gate_units_v182j.py', 'test_gate_units_v182j2.py', 'test_failclosed_e2e_v182j.py', 'test_failclosed_e2e_v182j2.py']
+raw output and rows in C:\Users\user\AppData\Local\hermes\cache\scratch\sp3\runs\a51__win

@@ -1,0 +1,12 @@
+## 6. Seal-time scans of the staging folder before it was zipped (2026-12-12T08:23:34Z; MEASURED; counts only, no value or name is ever printed)
+
+| scan | method | result |
+|---|---|---|
+| credential-shaped text | `python tools/credscan.py scan <folder> --gate <Tower transport gate tools>`: the gate's own patterns (PEM, AWS, sk- style, GitHub, Slack, Google, Stripe, Telegram, secret-assignment of 32 characters or more) plus the file names id_rsa, id_ed25519, id_ecdsa, *.pem, *.p12, *.pfx, .env | 0 spans in 431 files; key-file names found: 0 |
+| planted control | two made-up credential-shaped strings assembled at run time in a temporary file inside the folder, scanned, then deleted | found 2 span(s), classes AWS_ACCESS_KEY_ID, GITHUB_TOKEN; after deletion 0 span(s) |
+| book text | `python tools/booktext_gate.py --corpus <the founder's editable master and typeset files, read in place> --target <folder>`: 8-word runs, counts only | exit 0: target: 431 text files scanned, 0 binary files skipped; files with a matching run: 0 / VERDICT: NO_BOOK_TEXT_FOUND; self-test on made-up words: SELFTEST (made-up words): corpus 33 words, 26 runs; target files scanned 2; matched ['planted.txt'] -> OK, the gate finds a planted run and  |
+| withdrawn name | case-insensitive count of a string built at run time, over file contents and file names | 0 in contents, 0 in names (431 files); a planted copy in a temporary folder was counted 1 |
+| private author | `07_MASTER_REGISTERS/_tools/private_author_check.py --control=<phrase> <folder>` | exit 0; text files scanned 416, skipped over 60 MB 0; hit lines: private person 0, other names 0 / control phrase present on 12 lines (shows this scan can find text here) / VERDICT: NO_EXPOSURE in the folders scanned |
+| binary files | NUL byte in the first 8192 bytes | 0 binary files among 431 files |
+
+These scans were repeated on the fresh extraction of the sealed zip; that result is in PRODUCTS_BUILD_LOG.md on the line that begins SPIDERWEB FIRST SEAL, not here (a document cannot hold the result of scanning itself).

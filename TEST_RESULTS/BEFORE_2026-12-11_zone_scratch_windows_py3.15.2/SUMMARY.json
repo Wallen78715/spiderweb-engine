@@ -1,0 +1,124 @@
+[
+ {
+  "file": "test_gate_units_v181.py",
+  "exit": 0,
+  "tests": 6,
+  "outcomes": {
+   "null": 2
+  },
+  "assertions": 0,
+  "seconds": 0.6,
+  "tail": [
+   "PASS         asserts=   8 test_U06_internal_identifiers_body",
+   "PASS         asserts=   8 test_U07_placeholder_author_scan"
+  ]
+ },
+ {
+  "file": "test_gate_units_v182.py",
+  "exit": 0,
+  "tests": 6,
+  "outcomes": {
+   "null": 2
+  },
+  "assertions": 0,
+  "seconds": 3.0,
+  "tail": [
+   "PASS         asserts=  58 test_U09_single_pages_no_bleed",
+   "PASS         asserts=  33 test_U10_cover_geometry"
+  ]
+ },
+ {
+  "file": "test_package_verifier.py",
+  "exit": 0,
+  "tests": 6,
+  "outcomes": {
+   "null": 2
+  },
+  "assertions": 0,
+  "seconds": 16.7,
+  "tail": [
+   "PASS         asserts=  28 test_P28_DECISION_NEGATED",
+   "PASS         asserts=   9 test_P29_positive_decision_parser_control"
+  ]
+ },
+ {
+  "file": "test_failclosed_e2e.py",
+  "exit": 1,
+  "tests": 6,
+  "outcomes": {
+   "null": 2
+  },
+  "assertions": 0,
+  "seconds": 5.8,
+  "tail": [
+   "File",
+   "PASS         asserts=   9 test_E11_candidate_not_registered_in_db_refused"
+  ]
+ },
+ {
+  "file": "test_failclosed_e2e_v182.py",
+  "exit": 1,
+  "tests": 6,
+  "outcomes": {
+   "null": 2
+  },
+  "assertions": 0,
+  "seconds": 5.9,
+  "tail": [
+   "FAIL         asserts=   2 test_E13_bleeding_image_refused AssertionError: unexpectedly None : BLEED_IMG: PREFLIGHT.json missing or unparseable (exit 1; stderr ^^^^^^^^^^^",
+   "FAIL         asserts=   2 test_E14_cover_built_for_the_wrong_paper_refused AssertionError: unexpectedly None : PAPER_DECL: PREFLIGHT.json missing or unparseable (exit 1; "
+  ]
+ },
+ {
+  "file": "test_gate_units_v182j.py",
+  "exit": 2,
+  "tests": 7,
+  "outcomes": {
+   "null": 2
+  },
+  "assertions": 0,
+  "seconds": 0.2,
+  "tail": [
+   "IMPORT_ERROR SystemExit: v182j needs EPUBCHECK_JAR (an existing jar) and java on PATH: jar='' java=None - refusing to run"
+  ]
+ },
+ {
+  "file": "test_gate_units_v182j2.py",
+  "exit": 2,
+  "tests": 7,
+  "outcomes": {
+   "null": 2
+  },
+  "assertions": 0,
+  "seconds": 0.2,
+  "tail": [
+   "IMPORT_ERROR SystemExit: v182j needs EPUBCHECK_JAR (an existing jar) and java on PATH: jar='' java=None - refusing to run"
+  ]
+ },
+ {
+  "file": "test_failclosed_e2e_v182j.py",
+  "exit": 2,
+  "tests": 7,
+  "outcomes": {
+   "null": 2
+  },
+  "assertions": 0,
+  "seconds": 0.2,
+  "tail": [
+   "IMPORT_ERROR SystemExit: v182j needs EPUBCHECK_JAR (an existing jar) and java on PATH: jar='' java=None - refusing to run"
+  ]
+ },
+ {
+  "file": "test_failclosed_e2e_v182j2.py",
+  "exit": 2,
+  "tests": 7,
+  "outcomes": {
+   "null": 2
+  },
+  "assertions": 0,
+  "seconds": 0.2,
+  "tail": [
+   "IMPORT_ERROR SystemExit: v182j needs EPUBCHECK_JAR (an existing jar) and java on PATH: jar='' java=None - refusing to run"
+  ]
+ }
+]

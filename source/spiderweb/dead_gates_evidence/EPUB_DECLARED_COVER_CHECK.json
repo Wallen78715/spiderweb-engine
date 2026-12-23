@@ -1,0 +1,42 @@
+[
+ {
+  "case": "AMC III upload EPUB (Desktop copy)",
+  "file": "C:\\Users\\user\\Desktop\\AMC_B12_v0.9.13_KINDLE_EPUB_R3.epub",
+  "sha256": "ef2c335d22b5a7f2ca638edfc80373f2df97fa35b707a6be83ad3698fd81e398",
+  "sha_prefix_expected": "ef2c335d22b5a7f2",
+  "sha_ok": true,
+  "spiderweb_epub_structure": "FAIL",
+  "spiderweb_no_declared_cover": true,
+  "spiderweb_problems": [
+   "no cover image declared in the package"
+  ],
+  "canonical_v181_epub_nav_check": "PASS",
+  "v182_epub_nav_check": "PASS"
+ },
+ {
+  "case": "publish pipeline v1.8.2 own EPUB (dev build B_PASS)",
+  "file": "C:\\Users\\user\\AppData\\Local\\hermes\\cache\\scratch\\dg_probe\\dev_e2e_1\\B_PASS\\UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_v1_789472cde331.epub",
+  "sha256": "a1111d4840cc402ab0963c96a7bf9aa8ffda889df3bcd55cc411ac0536cfb330",
+  "sha_prefix_expected": null,
+  "sha_ok": null,
+  "spiderweb_epub_structure": "FAIL",
+  "spiderweb_no_declared_cover": true,
+  "spiderweb_problems": [
+   "no cover image declared in the package"
+  ],
+  "canonical_v181_epub_nav_check": "PASS",
+  "v182_epub_nav_check": "PASS"
+ },
+ {
+  "case": "WWW_I Kindle EPUB (phone-mirror copy)",
+  "file": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\inputs\\WWW_I_phone_mirror\\WWW_I_KINDLE_MANUSCRIPT.epub",
+  "sha256": "e52c98e79a68289fd81ea49733aea037c140d8584249fe1a031cc00f32063a7e",
+  "sha_prefix_expected": null,
+  "sha_ok": null,
+  "spiderweb_epub_structure": "PASS",
+  "spiderweb_no_declared_cover": false,
+  "spiderweb_problems": [],
+  "canonical_v181_epub_nav_check": "PASS",
+  "v182_epub_nav_check": "PASS"
+ }
+]

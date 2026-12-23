@@ -1,0 +1,1283 @@
+{
+ "address": "HQ001.FLOOR.B1.ROOM.B1-R03.MACHINE.PUBLISHING_ENGINE.ASSET.TA-e0375ccc85f74b07",
+ "argv": {
+  "allow_exec_tests": false,
+  "also_at": [],
+  "approval": null,
+  "canonical_repository": null,
+  "capability_hint": null,
+  "contracts": "C:\\Users\\user\\Downloads\\_CASTLE_TOWER_RECOVERY_2026-12-11\\P14_TOWER_TRANSPORT\\INTEGRATION_CONTRACTS.tsv",
+  "declare_dep": [],
+  "expected_sha256": null,
+  "expected_source": null,
+  "extract": false,
+  "kind": null,
+  "max_hash_bytes": 3221225472,
+  "max_hash_files": 300,
+  "member": null,
+  "path": "C:/Users/user/Downloads/_STANDALONE_PRODUCTS_2026-12-11/CLT10_SPIDERWEB_STANDALONE_ENGINEERING.zip",
+  "provenance": "C:\\Users\\user\\Downloads\\_CASTLE_TOWER_RECOVERY_2026-12-11\\P14_TOWER_TRANSPORT\\SOURCE_PROVENANCE.tsv",
+  "recorded": [],
+  "register": "C:\\Users\\user\\Downloads\\_CASTLE_TOWER_RECOVERY_2026-12-11\\P14_TOWER_TRANSPORT\\TOWER_MASTER_REGISTER.tsv",
+  "register_refusals": false,
+  "require_identity": false,
+  "sandbox": "C:/Users/user/AppData/Local/hermes/cache/scratch/sp/gate_sandbox_10_PUBLISHING_ENGINE",
+  "system": "PUBLISHING_ENGINE",
+  "systems": "C:\\Users\\user\\Downloads\\_CASTLE_TOWER_RECOVERY_2026-12-11\\P14_TOWER_TRANSPORT\\SYSTEM_ASSIGNMENTS.tsv",
+  "version": null,
+  "work_note": null,
+  "write": false
+ },
+ "asset": "C:\\Users\\user\\Downloads\\_STANDALONE_PRODUCTS_2026-12-11\\CLT10_SPIDERWEB_STANDALONE_ENGINEERING.zip",
+ "asset_id": "TA-e0375ccc85f74b07",
+ "exit_code": 0,
+ "finished_utc": "2026-12-12T08:14:48Z",
+ "post_check": {
+  "mtime_ns": 1797063178372908000,
+  "reason": "original size and mtime_ns identical before and after the run (read-only proof)",
+  "size": 2145850,
+  "status": "PASS"
+ },
+ "provisional_because": [
+  "step 2 AUTHENTICATE_IDENTITY: NOT_IMPLEMENTED (no PKI)",
+  "step 12 CONNECT_INTERFACES: HELD (founder approval required; nothing connected)"
+ ],
+ "register": {
+  "action": "NOT_WRITTEN",
+  "why": "dry run (no --write)"
+ },
+ "run_id": "20261212T081443Z-846dad",
+ "sha256": "e0375ccc85f74b07c3ea24935e757250d77f1d976ceb4c993ecda97dff83ffba",
+ "started_utc": "2026-12-12T08:14:43Z",
+ "steps": [
+  {
+   "detail": {
+    "asset_kind": "SEALED_PACKAGE",
+    "bytes": 2145850,
+    "highways": {
+     "ESTATE_INDEX_V2": true,
+     "H4_MEMBER_INDEX": true,
+     "H5_HASH_INDEX": true,
+     "as_of": "2026-12-11 14:16:43"
+    },
+    "index_as_of": "2026-12-11 14:16:43",
+    "index_note": "NOT_IN_INDEX: the index is a snapshot (as_of 2026-12-11 14:16:43); file mtime 2026-12-12T08:12:58Z",
+    "index_row": null,
+    "mtime_utc": "2026-12-12T08:12:58Z",
+    "path": "C:\\Users\\user\\Downloads\\_STANDALONE_PRODUCTS_2026-12-11\\CLT10_SPIDERWEB_STANDALONE_ENGINEERING.zip",
+    "st_file_attributes": "0x20"
+   },
+   "name": "DISCOVER",
+   "reason": "asset located; not a placeholder; not a protected or sealed path",
+   "status": "PASS",
+   "step": 1
+  },
+  {
+   "detail": {},
+   "name": "AUTHENTICATE_IDENTITY",
+   "reason": "NO_PKI: identity is NOT authenticated. This estate has no signing keys or signature registry, so authentication is not implementable; step 4 records hash corroboration only, which is integrity evidence, not identity. Run with --require-identity to make this a refusal.",
+   "status": "NOT_IMPLEMENTED",
+   "step": 2
+  },
+  {
+   "detail": {
+    "bytes": 2145850,
+    "first_seen_utc": "2026-12-12T08:14:43Z",
+    "found_by": "receive 20261212T081443Z-846dad",
+    "location": "C:\\Users\\user\\Downloads\\_STANDALONE_PRODUCTS_2026-12-11\\CLT10_SPIDERWEB_STANDALONE_ENGINEERING.zip",
+    "location_class": "ORDINARY",
+    "location_kind": "LOOSE_FILE",
+    "mtime_utc": "2026-12-12T08:12:58Z",
+    "read_only": "NO",
+    "verification": "PENDING",
+    "zone": "Downloads"
+   },
+   "name": "REGISTER_ORIGINAL_LOCATION",
+   "reason": "original location registered (copy-only: the original is never moved)",
+   "status": "PASS",
+   "step": 3
+  },
+  {
+   "detail": {
+    "bytes": 2145850,
+    "crc32": "d2699dda",
+    "references": [],
+    "sha256": "e0375ccc85f74b07c3ea24935e757250d77f1d976ceb4c993ecda97dff83ffba"
+   },
+   "name": "CALCULATE_VERIFY_HASH",
+   "reason": "sha256 computed; NO independent recorded hash exists - recorded on first sight (TOFU), not verified",
+   "status": "PASS_UNVERIFIED",
+   "step": 4
+  },
+  {
+   "detail": {
+    "crc_matches": [],
+    "crc_matches_total": 0,
+    "duplicates": [],
+    "duplicates_total": 0,
+    "hashed_bytes": 0,
+    "hashed_files": 0,
+    "method": "name lookup + same-size lookup (>=4096 B, renamed copies) in ESTATE_INDEX_V2, H5 sha256 lookup, --also-at; full sha256 of every same-size candidate within budget; H4 member basename+size+crc32 (CRC-level only)",
+    "placeholders": [],
+    "renamed_copies_in_h5": [],
+    "versions": [],
+    "versions_total": 0
+   },
+   "name": "VERSIONS_AND_DUPLICATES",
+   "reason": "0 sha256-confirmed duplicate location(s); 0 same-name different-content version(s); 0 CRC-level archive match(es); 0 placeholder copy(ies) left unread",
+   "status": "PASS",
+   "step": 5
+  },
+  {
+   "detail": {
+    "classification": "OPEN_INTERNAL",
+    "files_scanned": 361,
+    "patterns": [
+     "PEM_PRIVATE_KEY",
+     "AWS_ACCESS_KEY_ID",
+     "SK_STYLE_API_KEY",
+     "GITHUB_TOKEN",
+     "SLACK_TOKEN",
+     "GOOGLE_API_KEY",
+     "STRIPE_KEY",
+     "TELEGRAM_BOT_TOKEN",
+     "SECRET_VALUE_ASSIGNMENT",
+     "CREDENTIAL_FILE_NAME"
+    ],
+    "pii_counts": {},
+    "skipped": [],
+    "skipped_total": 0
+   },
+   "name": "SECURITY_AND_PRIVACY",
+   "reason": "no credential pattern in 361 scanned text unit(s)",
+   "status": "PASS",
+   "step": 6
+  },
+  {
+   "detail": {
+    "counts": {
+     "PACKAGE_MEMBER_PRESENT": 376
+    },
+    "dependencies": [
+     {
+      "import": "DEFECT_REGISTER.tsv",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "DEPENDENCIES.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "ENGINEERING_NEXT_STEPS.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "INSTALLATION_GUIDE.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "KNOWN_LIMITATIONS.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "MANIFEST.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "PRODUCT_PLAN.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "README_START_HERE.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "RELEASE_INSTRUCTIONS.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "SECURITY/SEAL_TIME_SCANS.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "SECURITY/credscan_spans.tsv",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "SECURITY_FINDINGS.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "SOURCE_PROVENANCE.tsv",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/BEFORE_2026-12-11_zone_scratch_windows_py3.15.2/SUMMARY.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/BEFORE_2026-12-11_zone_scratch_windows_py3.15.2/netblock.log",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/BEFORE_2026-12-11_zone_scratch_windows_py3.15.2/test_failclosed_e2e.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/BEFORE_2026-12-11_zone_scratch_windows_py3.15.2/test_failclosed_e2e.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/BEFORE_2026-12-11_zone_scratch_windows_py3.15.2/test_failclosed_e2e_v182.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/BEFORE_2026-12-11_zone_scratch_windows_py3.15.2/test_failclosed_e2e_v182.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/BEFORE_2026-12-11_zone_scratch_windows_py3.15.2/test_failclosed_e2e_v182j.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/BEFORE_2026-12-11_zone_scratch_windows_py3.15.2/test_failclosed_e2e_v182j.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/BEFORE_2026-12-11_zone_scratch_windows_py3.15.2/test_failclosed_e2e_v182j2.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/BEFORE_2026-12-11_zone_scratch_windows_py3.15.2/test_failclosed_e2e_v182j2.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/BEFORE_2026-12-11_zone_scratch_windows_py3.15.2/test_gate_units_v181.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/BEFORE_2026-12-11_zone_scratch_windows_py3.15.2/test_gate_units_v181.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/BEFORE_2026-12-11_zone_scratch_windows_py3.15.2/test_gate_units_v182.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/BEFORE_2026-12-11_zone_scratch_windows_py3.15.2/test_gate_units_v182.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/BEFORE_2026-12-11_zone_scratch_windows_py3.15.2/test_gate_units_v182j.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/BEFORE_2026-12-11_zone_scratch_windows_py3.15.2/test_gate_units_v182j.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/BEFORE_2026-12-11_zone_scratch_windows_py3.15.2/test_gate_units_v182j2.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/BEFORE_2026-12-11_zone_scratch_windows_py3.15.2/test_gate_units_v182j2.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/BEFORE_2026-12-11_zone_scratch_windows_py3.15.2/test_package_verifier.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/BEFORE_2026-12-11_zone_scratch_windows_py3.15.2/test_package_verifier.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/BEFORE_AFTER_COMPARISON.tsv",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_windows_py3.15.2/SUMMARY.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_windows_py3.15.2/netblock.log",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_windows_py3.15.2/test_failclosed_e2e.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_windows_py3.15.2/test_failclosed_e2e.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_windows_py3.15.2/test_failclosed_e2e_v182.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_windows_py3.15.2/test_failclosed_e2e_v182.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_windows_py3.15.2/test_failclosed_e2e_v182j.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_windows_py3.15.2/test_failclosed_e2e_v182j.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_windows_py3.15.2/test_failclosed_e2e_v182j2.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_windows_py3.15.2/test_failclosed_e2e_v182j2.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_windows_py3.15.2/test_gate_units_v181.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_windows_py3.15.2/test_gate_units_v181.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_windows_py3.15.2/test_gate_units_v182.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_windows_py3.15.2/test_gate_units_v182.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_windows_py3.15.2/test_gate_units_v182j.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_windows_py3.15.2/test_gate_units_v182j.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_windows_py3.15.2/test_gate_units_v182j2.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_windows_py3.15.2/test_gate_units_v182j2.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_windows_py3.15.2/test_package_verifier.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_windows_py3.15.2/test_package_verifier.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_wsl_py3.12.3/SUMMARY.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_wsl_py3.12.3/netblock.log",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_wsl_py3.12.3/test_failclosed_e2e.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_wsl_py3.12.3/test_failclosed_e2e.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_wsl_py3.12.3/test_failclosed_e2e_v182.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_wsl_py3.12.3/test_failclosed_e2e_v182.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_wsl_py3.12.3/test_failclosed_e2e_v182j.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_wsl_py3.12.3/test_failclosed_e2e_v182j.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_wsl_py3.12.3/test_failclosed_e2e_v182j2.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_wsl_py3.12.3/test_failclosed_e2e_v182j2.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_wsl_py3.12.3/test_gate_units_v181.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_wsl_py3.12.3/test_gate_units_v181.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_wsl_py3.12.3/test_gate_units_v182.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_wsl_py3.12.3/test_gate_units_v182.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_wsl_py3.12.3/test_gate_units_v182j.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_wsl_py3.12.3/test_gate_units_v182j.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_wsl_py3.12.3/test_gate_units_v182j2.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_wsl_py3.12.3/test_gate_units_v182j2.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_wsl_py3.12.3/test_package_verifier.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/PRE_SEAL_2026-12-12_wsl_py3.12.3/test_package_verifier.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "TEST_RESULTS/TABLES_PRE_SEAL.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "VERSION_REGISTER.tsv",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "install/check_environment.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "install/install_linux.sh",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "install/install_windows.ps1",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "not_carried/NOT_CARRIED.tsv",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "patches/applied/PATH_spiderweb.cmd.diff",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "patches/applied/PATH_tests__test_failclosed_e2e.py.diff",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "patches/applied/PATH_tests__test_failclosed_e2e_v182.py.diff",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "patches/applied/PATH_tests__test_failclosed_e2e_v182j.py.diff",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "patches/applied/PATH_tests__test_failclosed_e2e_v182j2.py.diff",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "patches/applied/PATH_tests__test_gate_units_v181.py.diff",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "patches/applied/PATH_tests__test_gate_units_v182.py.diff",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "patches/applied/PATH_tests__test_gate_units_v182j.py.diff",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "patches/applied/PATH_tests__test_gate_units_v182j2.py.diff",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "patches/applied/PATH_tests__test_package_verifier.py.diff",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "provenance/P10_VS_LIVE.tsv",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "requirements.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "samples/synthetic_sample_book/README.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/00_DEAD_GATES_FIXED.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/PREDECLARED_CONTROL_ARM_2026-12-10.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/PREDECLARED_CONTROL_ARM_ADDENDUM_A_2026-12-10.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/PREDECLARED_DEAD_GATES_2026-12-10.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/PREDECLARED_DEAD_GATES_ADDENDUM_A_2026-12-10.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/PREDECLARED_DEAD_GATES_ADDENDUM_B_2026-12-11.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/PREDECLARED_PKG_CONTROL_ARM_2026-12-10.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/PREDECLARED_PKG_CONTROL_ARM_ADDENDUM_A_2026-12-10.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/compare_runs.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/dry_check_mutants.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/epub_cover_declaration_check.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/epubcheck_real_epubs.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixture_epub_clean_probe.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures/B_PASS/pipe_fx_manifest.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures/B_PASS/pipe_fx_manuscript.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures/B_PASS/pipe_fx_register.csv",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures/F2/pipe_fx_manifest.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures/F2/pipe_fx_manuscript.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures/F3/pipe_fx_manifest.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures/F3/pipe_fx_manuscript.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures/F5/pipe_fx_manifest.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures/F5/pipe_fx_manuscript.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures/FIXTURES.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures/MISSING_CH7/pipe_fx_manuscript.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures/SHORT/pipe_fx_manuscript.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures/TINY/pipe_fx_manuscript.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures/pipe_fixtures_index.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures_v182/BLEED_IMAGE/pipe_fx_manuscript.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures_v182/FIXTURES_V182.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures_v182/TRIM_NAMED_PAGE/pipe_fx_manuscript.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures_v182/profiles/profile_cream.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures_v182/profiles/profile_white.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures_v182j/FIXTURES_V182J.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures_v182j/READER_ONLY_INVALID/pipe_fx_manuscript.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures_v182j/TRACE_ONLY_INVALID/pipe_fx_manuscript.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures_v182j2/BLEED_IMAGE/pipe_fx_manuscript.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures_v182j2/FIXTURES_V182J2.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures_v182j2/READER_ONLY_INVALID/pipe_fx_manuscript.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures_v182j2/TRACE_ONLY_INVALID/pipe_fx_manuscript.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/fixtures_v182j2/TRIM_NAMED_PAGE/pipe_fx_manuscript.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/image_instrument_www_i.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/make_fixtures.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/make_fixtures_v182.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/make_fixtures_v182j.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/make_fixtures_v182j2.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/make_harness_v3.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/make_pkg_fixtures.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/port_fidelity_v182.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/port_fidelity_www_i_r15.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/preserved_features_probe.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/renderer_drift_probe.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/run_control_arm.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/run_control_arm_v2.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/run_control_arm_v3.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/run_pkg_control_arm.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/sg_namespace_and_epubcheck_messages.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/verify_originals.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/control_arm/write_addendum_b.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/00_DEAD_GATES_FIXED.superseded_2026-12-11T0230Z.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/00_DEAD_GATES_FIXED.superseded_2026-12-11T0300Z.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/DETERMINISM_CA_RUN_003_vs_004.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/EPUB_DECLARED_COVER_CHECK.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/FOUNDER_PARSER_QUESTION_FORM.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/IMAGE_INSTRUMENT_WWW_I_COVERS.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/ORIGINALS_BYTE_IDENTICAL.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/PORT_FIDELITY_WWW_I_r15.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/PORT_FIDELITY_v182.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/PRESERVED_FEATURES_SPIDERWEB_v1.1.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/RENDERER_DRIFT.console.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/SG_NAMESPACE_AND_EPUBCHECK_MESSAGES.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/_staging_00_DEAD_GATES_FIXED.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/_staging_00_DEAD_GATES_FIXED_2.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/declared_trim_55.console.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/declared_trim_55/BLOCKED_NOT_FOR_UPLOAD.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/declared_trim_55/BLOCKED_NOT_FOR_UPLOAD/BLOCKED_NOT_FOR_UPLOAD.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/declared_trim_55/BLOCKED_NOT_FOR_UPLOAD/PREFLIGHT.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/declared_trim_55/BLOCKED_NOT_FOR_UPLOAD/PREFLIGHT_REPORT.md",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/declared_trim_55/BLOCKED_NOT_FOR_UPLOAD/SHA256_MANIFEST.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/declared_trim_55/PREFLIGHT.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/dev_scripts/dev_check_gates.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/dev_scripts/dev_e2e_builds.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/dev_scripts/probe_chromium.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/dev_scripts/probe_walker.py",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/dg_fixtures_before.sha256",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/dg_originals_before.sha256",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/epubcheck_raw/BLEED_IMG__READER.stdout.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/epubcheck_raw/BLEED_IMG__TRACEABILITY.stdout.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/epubcheck_raw/B_PASS__READER.stdout.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/epubcheck_raw/B_PASS__TRACEABILITY.stdout.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/epubcheck_raw/EPUB_TRACE__READER.stdout.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/epubcheck_raw/EPUB_TRACE__TRACEABILITY.stdout.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/epubcheck_raw/TRIM_NP__READER.stdout.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/epubcheck_raw/TRIM_NP__TRACEABILITY.stdout.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/epubcheck_real/epubcheck_00.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/epubcheck_real/epubcheck_01.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/epubcheck_real/epubcheck_02.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/epubcheck_real/epubcheck_03.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/epubcheck_real/epubcheck_04.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/epubcheck_real/epubcheck_05.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/epubcheck_real_2.console.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/epubcheck_real_3.console.txt",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/epubcheck_real_3/EPUBCHECK_REAL_EPUBS.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/epubcheck_real_3/epubcheck_00.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/epubcheck_real_3/epubcheck_01.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/epubcheck_real_3/epubcheck_02.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/epubcheck_real_3/epubcheck_03.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     },
+     {
+      "import": "source/spiderweb/dead_gates_evidence/epubcheck_real_3/epubcheck_04.json",
+      "kind": "SHA256SUMS line",
+      "status": "PACKAGE_MEMBER_PRESENT"
+     }
+    ]
+   },
+   "name": "RECOVER_DEPENDENCIES",
+   "reason": "all 376 dependency reference(s) resolved or classified",
+   "status": "PASS",
+   "step": 7
+  },
+  {
+   "detail": {
+    "copy": "C:\\Users\\user\\AppData\\Local\\hermes\\cache\\scratch\\sp\\gate_sandbox_10_PUBLISHING_ENGINE\\TA-e0375ccc85f74b07__20261212T081443Z-846dad\\asset\\CLT10_SPIDERWEB_STANDALONE_ENGINEERING.zip",
+    "copy_sha256": "e0375ccc85f74b07c3ea24935e757250d77f1d976ceb4c993ecda97dff83ffba",
+    "extracted_files": 377,
+    "extracted_root": "C:\\Users\\user\\AppData\\Local\\hermes\\cache\\scratch\\sp\\gate_sandbox_10_PUBLISHING_ENGINE\\TA-e0375ccc85f74b07__20261212T081443Z-846dad\\extracted",
+    "isolation": {
+     "cwd": "C:\\Users\\user\\AppData\\Local\\hermes\\cache\\scratch\\sp\\gate_sandbox_10_PUBLISHING_ENGINE\\TA-e0375ccc85f74b07__20261212T081443Z-846dad",
+     "network_guard_in_pipeline": true,
+     "subprocess_env": "PYTHON*/NODE_*/VIRTUAL_ENV removed, proxies pointed at 127.0.0.1:9, TMP inside sandbox",
+     "untrusted_code_executed": false
+    },
+    "sandbox": "C:\\Users\\user\\AppData\\Local\\hermes\\cache\\scratch\\sp\\gate_sandbox_10_PUBLISHING_ENGINE\\TA-e0375ccc85f74b07__20261212T081443Z-846dad"
+   },
+   "name": "RESTORE_ISOLATED",
+   "reason": "byte-identical copy restored into an isolated sandbox (original untouched, copy read-only)",
+   "status": "PASS",
+   "step": 8
+  },
+  {
+   "detail": {
+    "checks": [
+     {
+      "check": "zipfile.testzip()",
+      "result": "OK"
+     },
+     {
+      "check": "SHA256SUMS.txt recomputed against the sandbox extraction",
+      "failed": 0,
+      "failures": [],
+      "lines": 376,
+      "missing": 0,
+      "ok": 376,
+      "result": "OK"
+     },
+     {
+      "check": "SHA256SUMS.txt LF-only (CR bytes)",
+      "cr_bytes": 0,
+      "result": "OK"
+     },
+     {
+      "check": "every .json member parses (a checksum can certify a truncated file)",
+      "examples": [],
+      "parsed": 114,
+      "result": "OK",
+      "unparseable": 0
+     }
+    ],
+    "test_status": "STATIC_CHECKS_PASSED"
+   },
+   "name": "EXECUTE_TESTS",
+   "reason": "available tests ran in the sandbox: STATIC_CHECKS_PASSED",
+   "status": "PASS",
+   "step": 9
+  },
+  {
+   "detail": {
+    "address": "HQ001.FLOOR.B1.ROOM.B1-R03.MACHINE.PUBLISHING_ENGINE.ASSET.TA-e0375ccc85f74b07",
+    "asset_id": "TA-e0375ccc85f74b07",
+    "placement_proposed_note": "floor/room placements are PROPOSED (kit START_HERE: 'Spatial assignments are proposed and may be corrected with recovered Founder authority')",
+    "rule": "PLACEMENT_BY_KIND SEALED_PACKAGE"
+   },
+   "name": "ASSIGN_TOWER_ADDRESS",
+   "reason": "permanent content-derived id TA-e0375ccc85f74b07; address HQ001.FLOOR.B1.ROOM.B1-R03.MACHINE.PUBLISHING_ENGINE.ASSET.TA-e0375ccc85f74b07",
+   "status": "PASS",
+   "step": 10
+  },
+  {
+   "detail": {
+    "capability_classification": "KIND=SEALED_PACKAGE; PACKAGE: {\"manifest_keys\": [\"binary_files\", \"file_count\", \"files\", \"kind\", \"maturity\", \"name\", \"not_re_run_from_extraction\", \"sealed_utc\", \"total_bytes\", \"verdict\"], \"root\": \"\", \"sums_lines\": 376}",
+    "declarations_total": 0,
+    "dependencies": "PACKAGE_MEMBER_PRESENT:DEFECT_REGISTER.tsv,DEPENDENCIES.md,ENGINEERING_NEXT_STEPS.md,INSTALLATION_GUIDE.md,KNOWN_LIMITATIONS.md,MANIFEST.json,PRODUCT_PLAN.md,README_START_HERE.md,RELEASE_INSTRUCTIONS.md,SECURITY/SEAL_TIME_SCANS.txt,SECURITY/credscan_spans.tsv,SECURITY_FINDINGS.md..(+364)",
+    "version": "UNVERSIONED (content identity sha256 e0375ccc85f74b07)"
+   },
+   "name": "REGISTER_CAPABILITIES",
+   "reason": "capability classification prepared (written to the register only after step 12 completes)",
+   "status": "PASS",
+   "step": 11
+  },
+  {
+   "detail": {
+    "contracts": [
+     {
+      "consumer": "PUBLISHING_ENGINE",
+      "contract_id": "IC-13",
+      "provider": "SPIDERWEB_EVIDENCE_MACHINE",
+      "status": "HELD_CONFLICT_FOUNDER_DECISION"
+     },
+     {
+      "consumer": "16-R06",
+      "contract_id": "IC-16",
+      "provider": "PUBLISHING_ENGINE",
+      "status": "NOT_CONNECTED_FOUNDER_APPROVAL_REQUIRED"
+     }
+    ]
+   },
+   "name": "CONNECT_INTERFACES",
+   "reason": "NOT_CONNECTED: 2 integration contract(s) name PUBLISHING_ENGINE; every one awaits founder approval; 0 interfaces were connected",
+   "status": "HELD",
+   "step": 12
+  }
+ ],
+ "tool": {
+  "code_sha256": {
+   "tower_core.py": "4f024066db044e4d6ebe4c24618965c482e02a712e9ae79413d028883c53e039",
+   "tower_receive.py": "2c383bb577d58bbbefb86dde3e776a009abe2b985098a4d457581e20e1aae301",
+   "tower_steps.py": "a7121f0f4ab806a813bfe780d598c3757eb75e50c3527252d71e19c2b7c2ee62"
+  },
+  "executable": "C:\\Python315\\python.exe",
+  "name": "tower_receive",
+  "python": "3.15.2",
+  "version": "1.0.0"
+ },
+ "verdict": "RECEIVED_PROVISIONAL"
+}

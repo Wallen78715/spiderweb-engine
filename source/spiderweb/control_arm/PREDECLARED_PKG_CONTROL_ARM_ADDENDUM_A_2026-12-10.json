@@ -1,0 +1,16 @@
+{
+ "title": "ADDENDUM A to PREDECLARED_PKG_CONTROL_ARM_2026-12-10.json - written after PKG_CA_RUN_001 and BEFORE PKG_CA_RUN_002",
+ "reason": "PKG_CA_RUN_001 ran on verifier sha 828871c8...; reading its founder-decision parser afterwards showed that 'Do not close RT-537' would have counted RT-537 as closed (a fail-open path). The parser was hardened (sentence-level, negation and hold aware). This addendum TIGHTENS the battery; it relaxes nothing.",
+ "designated_tests_override": {
+  "founder_release_decision": [
+   "P03",
+   "P26",
+   "P27",
+   "P28"
+  ]
+ },
+ "positive_controls": {
+  "P29": "a decision that names and closes all three gates must PASS founder_release_decision with exit 0 on the unmutated verifier (proves the check can pass, i.e. it is not a gate that can never open)"
+ },
+ "run": "PKG_CA_RUN_002 on the hardened verifier; PKG_CA_RUN_001 is kept as the record for sha 828871c8..."
+}

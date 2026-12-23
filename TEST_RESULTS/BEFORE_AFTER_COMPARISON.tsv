@@ -1,0 +1,10 @@
+suite	before_2026-12-11_zone_scratch (tests,PASS,FAIL,ERROR,assertions)	after_pre_seal_2026-12-12_release_copy	after_fresh_extraction_of_first_archive_2026-12-12	all_three_equal
+test_gate_units_v181.py	(7, 7, 0, 0, 61)	(7, 7, 0, 0, 61)	(7, 7, 0, 0, 61)	EQUAL
+test_gate_units_v182.py	(10, 10, 0, 0, 186)	(10, 10, 0, 0, 186)	(10, 10, 0, 0, 186)	EQUAL
+test_package_verifier.py	(30, 30, 0, 0, 540)	(30, 30, 0, 0, 540)	(30, 30, 0, 0, 540)	EQUAL
+test_failclosed_e2e.py	(12, 4, 8, 0, 55)	(12, 4, 8, 0, 55)	(12, 4, 8, 0, 55)	EQUAL
+test_failclosed_e2e_v182.py	(15, 4, 11, 0, 61)	(15, 4, 11, 0, 61)	(15, 4, 11, 0, 61)	EQUAL
+test_gate_units_v182j.py	(0, 0, 0, 0, 0)	(0, 0, 0, 0, 0)	(0, 0, 0, 0, 0)	EQUAL
+test_gate_units_v182j2.py	(0, 0, 0, 0, 0)	(0, 0, 0, 0, 0)	(0, 0, 0, 0, 0)	EQUAL
+test_failclosed_e2e_v182j.py	(0, 0, 0, 0, 0)	(0, 0, 0, 0, 0)	(0, 0, 0, 0, 0)	EQUAL
+test_failclosed_e2e_v182j2.py	(0, 0, 0, 0, 0)	(0, 0, 0, 0, 0)	(0, 0, 0, 0, 0)	EQUAL

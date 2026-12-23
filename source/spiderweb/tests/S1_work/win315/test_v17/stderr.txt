@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\_SPIDERWEB_ENGINE_2026-12-10\tests\S1_work\win315\test_v17\test_publish_pipeline_v17.py", line 21, in <module>
+    _s6 = importlib.util.spec_from_file_location("pp16", HERE.parent / "task1_pipeline" / "publish_pipeline_v1.6.py"); P16 = importlib.util.module_from_spec(_s6); _s6.loader.exec_module(P16)
+                                                                                                                                                                   ~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "<frozen importlib._bootstrap_external>", line 747, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 880, in get_code
+  File "<frozen importlib._bootstrap_external>", line 926, in get_data
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\tests\\S1_work\\win315\\task1_pipeline\\publish_pipeline_v1.6.py'

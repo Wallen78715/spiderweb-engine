@@ -1,0 +1,157 @@
+{
+ "title": "ADDENDUM B to PREDECLARED_DEAD_GATES_2026-12-10.json - the JAVA battery: pins, designated tests for the two EPUBCheck gates, predicted tally. Written 2026-12-11T03:05:13Z before CA_RUN_005.",
+ "why": "The user supplied a portable JRE + EPUBCheck 5.2.1 (sister seat download). epubcheck / epubcheck_traceability were NOT_EXECUTED in CA_RUN_002-004 because no Java existed; now they must be control-armed like the rest.",
+ "disclosed_development_runs_before_this_addendum": [
+  "dead_gates_evidence/epubcheck_real_3: the gate function on 9 real EPUBs -> 9/9 PASS 0/0/0/0 (AMC III coverless included); spiderweb line 518 FAILs the coverless ones",
+  "scratch dev_e2e_java_1 (tests/test_failclosed_e2e_v182j.py): 14/17 - E12, E13 FAIL because the v182 TRIM/BLEED fixtures were never EPUBCheck-clean (RSC-005 <style> in body; RSC-016 bare alt attribute), E15 FAIL because the plant <bogus-element> is legal HTML (exit 0, 'No errors or warnings detected'); raw stdout in dead_gates_evidence/epubcheck_raw",
+  "scratch dev_units_java_1 (tests/test_gate_units_v182j.py): 10/11 - U11 FAIL, same cause as E15",
+  "dead_gates_evidence/fixture_epub_clean_probe_1: the replacement fixtures through the real CLI with EPUBCheck - each FAILs exactly its one planted gate",
+  "runs/DEV_PRECHECK_v182j2_1: NOT USED - the first v3 patch died on a \\U escape before writing, so 'v3' was still a byte copy of v2 and ran the no-Java battery (45/45)",
+  "runs/DEV_PRECHECK_v182j2_2 + CA/DEV_PRECHECK_v182j2_2: harness v3 --baseline-only, Java battery 48/48 green (adapted 11, prodart 9, e2e 17, units 11) - a pre-check, never a verdict"
+ ],
+ "subject": {
+  "file": "engine/publish_pipeline_v1.8.2_livegates.py",
+  "sha256": "977c5173d5f3dca960bc3f793d92eda953173e9dd304b711850d39602f14a02a",
+  "note": "UNCHANGED since CA_RUN_003/004"
+ },
+ "harness": {
+  "file": "control_arm/run_control_arm_v3.py",
+  "sha256": "2cc017cb6e87ec4ebb19a6df32f7a400276270b98817c36d79983bd9964d6690",
+  "made_by": "control_arm/make_harness_v3.py from a byte copy of run_control_arm_v2.py (unchanged)"
+ },
+ "battery": {
+  "runner": {
+   "file": "tests/unittest_counting_runner_v2.py",
+   "sha256": "3cbbac701b78b83ddb2eddaf2be3aed1f143266dbced9bdb8c16e007d2473b05"
+  },
+  "suites": {
+   "adapted": "L/scratchpad/SWF_005_BULLETPROOF_2026-11-05/out/A4/06_artifact_gate/test_publish_pipeline_v17_adapted_for_v18.py",
+   "prodart": "L/scratchpad/SWF_005_BULLETPROOF_2026-11-05/out/A4/06_artifact_gate/test_production_artifacts_v18.py",
+   "e2e": "tests/test_failclosed_e2e_v182j2.py",
+   "units": "tests/test_gate_units_v182j2.py"
+  },
+  "suite_sha256": {
+   "adapted": "8365d41149f5757830b88f4a9a0be3f4e660b21ca644d8366e21d8e0afa149d4",
+   "prodart": "9f3552d180858d77f94864528aa2aeabea561a09857b88bcfdd2d6ad478d9fbe",
+   "e2e": "fdcc3ebe6794f93efcd2667f19eeb55b637ad9a799af6877d2c5b99a17146afa",
+   "units": "c5b399f537cc6500a92260c76747634fd336fe5d5d35b3ad2ead772f0da3af50"
+  },
+  "fixtures": {
+   "control_arm/fixtures/FIXTURES.json": "da049891b90eacc016db519f84818b7f94287a00d880857fb1d9396f04a94ab3",
+   "control_arm/fixtures_v182j2/FIXTURES_V182J2.json": "5015304bc3d6d1ce5de37ec27a661bb2e57459915f380ee039b97345fd0b7287"
+  }
+ },
+ "java": {
+  "java_exe": "C:\\Users\\user\\Downloads\\_BOOK_PRODUCTION_2026-12-10\\WWW_20_EVIDENCE_BEFORE_CONFIDENCE\\_work\\tools\\jdk-21.0.13.1+2-jre\\bin\\java.exe",
+  "java_exe_sha256": "780196e053dbbcedd94682aa755d6af037a8fe844ae7e687f4ec10c109cbbcd0",
+  "epubcheck_jar": "C:\\Users\\user\\Downloads\\_BOOK_PRODUCTION_2026-12-10\\WWW_20_EVIDENCE_BEFORE_CONFIDENCE\\_work\\tools\\epubcheck-5.2.1\\epubcheck.jar",
+  "epubcheck_jar_sha256": "11221853fa244592845210df9b6ce401f516aeae3775a3c086e29fbe41832837",
+  "tools_tree_sha256": "5c56e523ba1e42e5dc8529939715037931788bee872869ad9f03e6ad85550084",
+  "tools_tree_files": 365,
+  "use": "in place, JRE bin first on PATH for the battery processes only; nothing installed"
+ },
+ "designated_tests_override": {
+  "trim_size": [
+   "U08",
+   "E12"
+  ],
+  "single_pages_no_bleed": [
+   "U09",
+   "E13"
+  ],
+  "cover_geometry": [
+   "U10",
+   "E14"
+  ],
+  "epubcheck": [
+   "U11",
+   "E16"
+  ],
+  "epubcheck_traceability": [
+   "E15"
+  ]
+ },
+ "designated_note": "epubcheck arm = the checks key forced PASS AND epubcheck() wrapped (so U11 sees it); its designated E16 is the reader-only dangling cross-reference. epubcheck_traceability arm = the key forced PASS; E15 is the traceability-only <bogus> element. E12/E13 now read the EPUBCheck-clean fixtures_v182j2 with UNCHANGED assertions (exactly one gate FAILs).",
+ "machinery_designated": {
+  "X_EXIT_ALWAYS_0": [
+   "E01",
+   "E02",
+   "E03",
+   "E04",
+   "E05",
+   "E06",
+   "E07",
+   "E08",
+   "E09",
+   "E10",
+   "E11",
+   "E12",
+   "E13",
+   "E14",
+   "E15",
+   "E16"
+  ],
+  "X_VERDICT_NEVER_FAILS": [
+   "E01",
+   "E02",
+   "E03",
+   "E04",
+   "E05",
+   "E06",
+   "E07",
+   "E08",
+   "E09",
+   "E10",
+   "E11",
+   "E12",
+   "E13",
+   "E14",
+   "E15",
+   "E16"
+  ],
+  "V18_REAL": [
+   "E01",
+   "E02",
+   "E03",
+   "E04",
+   "E05",
+   "E06",
+   "E07",
+   "E08",
+   "E09",
+   "E10",
+   "E11",
+   "E12",
+   "E13",
+   "E14",
+   "E15",
+   "E16"
+  ],
+  "X_NO_QUARANTINE": [
+   "E01",
+   "E02",
+   "E04",
+   "E05",
+   "E06",
+   "E09",
+   "E12",
+   "E13",
+   "E14",
+   "E15",
+   "E16"
+  ]
+ },
+ "not_executed_rule": "an EPUBCheck arm is NOT_EXECUTED only if, on the unmutated baseline B_PASS build, its gate result is neither PASS nor FAIL (the validator did not run)",
+ "expected_verdicts": {
+  "all_arms": "BITES"
+ },
+ "predicted_tally": {
+  "BITES": 35,
+  "PARTIAL": 0,
+  "DEAD_CONTROL": 0,
+  "NOT_EXECUTED": 0
+ },
+ "if_not_met": "reported as measured; an EPUBCheck arm that cannot be shown failing is DEAD_CONTROL and is reported as such - no assertion is relaxed",
+ "determinism_protocol": "CA_RUN_005 then CA_RUN_006, same command, nothing edited between; compare with control_arm/compare_runs.py",
+ "run_command": "runtime/venv315/Scripts/python.exe -B control_arm/run_control_arm_v3.py CA_RUN_005 --par 3 (then CA_RUN_006); console teed to runs/<run_id>.console.txt"
+}

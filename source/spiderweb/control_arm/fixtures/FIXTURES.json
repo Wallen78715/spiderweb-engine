@@ -1,0 +1,22 @@
+{
+ "source": "C:\\Users\\user\\AppData\\Local\\hermes\\cache\\scratch\\estate_harden_20261210\\pipe_fixtures",
+ "source_index_verified": 11,
+ "files": {
+  "B_PASS/pipe_fx_manifest.json": "5d89b9c4bc398448d154c3caa64adb2bafec903c3bacc44350af347bce136aa7",
+  "B_PASS/pipe_fx_manuscript.md": "789472cde3313a2c39831cbead862d843c592f6d7a1568963533bded1d144e3c",
+  "B_PASS/pipe_fx_register.csv": "a7051f46dd6dad74f7665c7e508baa1cacbbdb6c1dd94da0dec790926b59a448",
+  "covers/pipe_fx_kindle_cover_1600x2400.jpg": "a782389c95644b9d5bd199e395fc3aeafdebdaf7518b20a15a1a3e0dca904492",
+  "covers/pipe_fx_kindle_cover_1600x2560.jpg": "e0f3fd7bb7c47e690aba1d554ec19e981c638ff502ff38dd5b3e07543c197ded",
+  "db/empty_handoff.db": "88e5e059f8656f7e8c80394036c86fc024ae9940145f73031d8996424512f414",
+  "F2/pipe_fx_manifest.json": "52da956a9e898596f9a16d61992f476e51e5a77e3267097024af6a36aef793cf",
+  "F2/pipe_fx_manuscript.md": "d340f690a3092a2c4634454991ec51d00d9b803731a5383b3d363b8bd56d6f11",
+  "F3/pipe_fx_manifest.json": "5d89b9c4bc398448d154c3caa64adb2bafec903c3bacc44350af347bce136aa7",
+  "F3/pipe_fx_manuscript.md": "c47b559a185e36823753efbc21d696657aecdf4b554b524614a53da4cc1d1da8",
+  "F5/pipe_fx_manifest.json": "8bee1ae4553d54d093c2567f62db1ef8d819fce8c63dd7fbc9d034b0b6d62d27",
+  "F5/pipe_fx_manuscript.md": "17195a699a2f6c42a59c3a85e4773769651e41f60b67519ffebc9b10b728e296",
+  "MISSING_CH7/pipe_fx_manuscript.md": "3baf723b886b237f1543702b52531ad11b67e5c398793bb8da7384759bc6fa2d",
+  "pipe_fixtures_index.json": "cb09edf8655e692163320e34c8de2c17eabdb306b4c64843d0561b6690e628a5",
+  "SHORT/pipe_fx_manuscript.md": "0bb96ad1678c59399645e26357909b5d15529dd40b5647ae8423454b55549a8e",
+  "TINY/pipe_fx_manuscript.md": "4772c07370c20869253d14eb9d03d0a86abc9be771fa8f6aa9862c3038d07167"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "programme": "PIPE_FIXTURE",
+ "book_id": "FIXTURE-01",
+ "candidate_file": "pipe_fx_manuscript.md",
+ "sha256": "d340f690a3092a2c4634454991ec51d00d9b803731a5383b3d363b8bd56d6f11",
+ "candidate_version": "v1",
+ "editorial_status": "SYNTHETIC TEST FIXTURE (not a book)",
+ "created_utc": "2026-12-10T00:00:00Z",
+ "words_candidate": 49921
+}

@@ -1,0 +1,5 @@
+exit 1
+TOTALS {"collected": 3, "ERROR": 3}
+  ERROR        asserts=   0 test_P00_clean_copy_passes_every_check KeyError: 'P00_CLEAN'
+  ERROR        asserts=   0 test_P25_release_mode_unavailable_validator_blocks_kindle_only KeyError: 'P25_CLEAN_RELEASE_MODE'
+  ERROR        asserts=   0 test_P29_positive_decision_parser_control KeyError: 'P29_DECISION_CLOSES_ALL_PARSER_CONTROL'

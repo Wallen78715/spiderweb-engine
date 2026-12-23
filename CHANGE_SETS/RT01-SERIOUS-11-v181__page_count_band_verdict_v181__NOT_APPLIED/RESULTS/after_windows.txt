@@ -1,0 +1,3 @@
+# RT01-SERIOUS-11-v181 after on win | tree T_v181 | exit 0 | 37 s
+RT01-SERIOUS-11-v181 | RESULT test_rt01_serious11.py with PP_PATH = the v1.8.1 engine of this tree: {"PASS": 3, "SKIP": 1}; not passing: []
+RT01-SERIOUS-11-v181 | RESULT checker on the synthetic sample with this tree's pin: exit 0; SPIDERWEB STATUS: CANDIDATE — no FAILed check — outputs in C:\Users\user\AppData\Local\Temp\spwv_i2nkfztf\o — exit 0

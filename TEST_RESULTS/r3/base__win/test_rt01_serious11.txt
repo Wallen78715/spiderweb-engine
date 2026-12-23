@@ -1,0 +1,6 @@
+exit 1
+TOTALS {"collected": 4, "PASS": 2, "FAIL": 2}
+  PASS         asserts=   7 test_00_control_stable_band_gives_a_verdict 
+  PASS         asserts=   3 test_01_oscillating_scenario_was_reached 
+  FAIL         asserts=   2 test_02_RT01_margin_never_settles_ends_with_a_verdict_not_a_traceback AssertionError: 'Traceback' unexpectedly found in 'Traceback (most recent call last):\n  File "C:\\Users\\user\\AppData\\Local\\hermes\\cache\\scratch\\sp3\\ba
+  FAIL         asserts=   1 test_03_S12_a_crash_leaves_no_unquarantined_outputs AssertionError: False is not true : after a crash the output folder holds 7 unapproved file(s) and no BLOCKED_NOT_FOR_UPLOAD marker

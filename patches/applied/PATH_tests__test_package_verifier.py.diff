@@ -1,0 +1,19 @@
+--- a/tests/test_package_verifier.py
++++ b/tests/test_package_verifier.py
+@@ -6,11 +6,12 @@
+ import concurrent.futures as cf, hashlib, json, os, subprocess, sys, unittest
+ from pathlib import Path
+ 
+-ENG = Path(r"C:\Users\user\Downloads\_SPIDERWEB_ENGINE_2026-12-10")
++import tempfile
++ENG = Path(__file__).resolve().parent.parent
+ PKG = Path(os.environ.get("PKG_PATH", ENG / "engine" / "spiderweb_package.py"))
+-WORK = Path(os.environ.get("PKG_WORK", ENG / "CA" / f"pkg_{os.getpid()}"))
+-PYX = os.environ.get("PKG_PY", r"C:\Python315\python.exe")
+-FXD = ENG / "control_arm" / "pkg_fixtures"
++WORK = Path(os.environ.get("PKG_WORK", Path(tempfile.gettempdir()) / f"spw_pkg_{os.getpid()}"))
++PYX = os.environ.get("PKG_PY", sys.executable)
++FXD = Path(os.environ.get("SPW_PKG_FIXTURES", ENG / "control_arm" / "pkg_fixtures"))
+ FIX = sorted(p.stem for p in FXD.glob("P[0-9][0-9]_*.json"))
+ RES = {}
+ 

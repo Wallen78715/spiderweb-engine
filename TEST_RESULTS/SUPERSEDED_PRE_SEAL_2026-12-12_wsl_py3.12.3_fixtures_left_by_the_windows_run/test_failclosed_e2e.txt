@@ -1,0 +1,22 @@
+exit 1
+TOTALS {"collected": 12, "FAIL": 8, "PASS": 4}
+  FAIL         asserts=   2 test_E00_pass_build_is_green_and_complete AssertionError: unexpectedly None : B_PASS: PREFLIGHT.json missing or unparseable (exit 1; stderr ess.py", line 1026, in __init__
+    self._execute_child(args, 
+  FAIL         asserts=   2 test_E01_series_position_in_title_refused AssertionError: unexpectedly None : F1: PREFLIGHT.json missing or unparseable (exit 1; stderr ess.py", line 1026, in __init__
+    self._execute_child(args, exec
+  FAIL         asserts=   2 test_E02_unresolved_citation_refused AssertionError: unexpectedly None : F2: PREFLIGHT.json missing or unparseable (exit 1; stderr ess.py", line 1026, in __init__
+    self._execute_child(args, exec
+  PASS         asserts=  11 test_E03_checksum_mismatch_refused_before_build 
+  FAIL         asserts=   2 test_E04_wrong_size_kindle_cover_refused AssertionError: unexpectedly None : F4: PREFLIGHT.json missing or unparseable (exit 1; stderr ess.py", line 1026, in __init__
+    self._execute_child(args, exec
+  FAIL         asserts=   2 test_E05_script_in_manuscript_refused AssertionError: unexpectedly None : F5: PREFLIGHT.json missing or unparseable (exit 1; stderr ess.py", line 1026, in __init__
+    self._execute_child(args, exec
+  FAIL         asserts=   2 test_E06_release_without_evidence_blocked AssertionError: unexpectedly None : RB: PREFLIGHT.json missing or unparseable (exit 1; stderr ess.py", line 1026, in __init__
+    self._execute_child(args, exec
+  PASS         asserts=  10 test_E07_placeholder_author_refused 
+  PASS         asserts=   9 test_E08_published_title_refused 
+  FAIL         asserts=   2 test_E09_short_book_refused_for_hardcover_and_spine AssertionError: unexpectedly None : SHORT: PREFLIGHT.json missing or unparseable (exit 1; stderr ess.py", line 1026, in __init__
+    self._execute_child(args, e
+  FAIL         asserts=   2 test_E10_tiny_book_outside_kdp_page_range_refused AssertionError: unexpectedly None : TINY: PREFLIGHT.json missing or unparseable (exit 1; stderr ess.py", line 1026, in __init__
+    self._execute_child(args, ex
+  PASS         asserts=   9 test_E11_candidate_not_registered_in_db_refused 

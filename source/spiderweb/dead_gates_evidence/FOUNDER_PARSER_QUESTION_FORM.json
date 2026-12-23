@@ -1,0 +1,42 @@
+[
+ {
+  "text": "Close RT-537? No.",
+  "result": "PASS",
+  "closed": [
+   "RT-537"
+  ],
+  "held": []
+ },
+ {
+  "text": "Should I close RT-537? Not yet.",
+  "result": "PASS",
+  "closed": [
+   "RT-537"
+  ],
+  "held": []
+ },
+ {
+  "text": "RT-537 close? No - keep it open.",
+  "result": "PASS",
+  "closed": [
+   "RT-537"
+  ],
+  "held": []
+ },
+ {
+  "text": "RT-537: close? No, keep it open.",
+  "result": "PASS",
+  "closed": [
+   "RT-537"
+  ],
+  "held": []
+ },
+ {
+  "text": "Close RT-537. Actually no, hold it.",
+  "result": "PASS",
+  "closed": [
+   "RT-537"
+  ],
+  "held": []
+ }
+]

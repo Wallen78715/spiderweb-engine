@@ -1,0 +1,30 @@
+{
+ "test_file": "/tmp/spw_x10/source/spiderweb/tests/test_package_verifier.py",
+ "python": "3.12.3",
+ "executable": "/usr/bin/python3",
+ "utc": "2026-12-12T08:15:27Z",
+ "tests": {
+  "suite_under_test.PackageVerifierPlantedDefects.test_P00_clean_copy_passes_every_check": {
+   "outcome": "ERROR",
+   "detail": "KeyError: 'P00_CLEAN'",
+   "assertions_executed": 0,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P25_release_mode_unavailable_validator_blocks_kindle_only": {
+   "outcome": "ERROR",
+   "detail": "KeyError: 'P25_CLEAN_RELEASE_MODE'",
+   "assertions_executed": 0,
+   "seconds": 0.0
+  },
+  "suite_under_test.PackageVerifierPlantedDefects.test_P29_positive_decision_parser_control": {
+   "outcome": "ERROR",
+   "detail": "KeyError: 'P29_DECISION_CLOSES_ALL_PARSER_CONTROL'",
+   "assertions_executed": 0,
+   "seconds": 0.0
+  }
+ },
+ "totals": {
+  "collected": 3,
+  "ERROR": 3
+ }
+}

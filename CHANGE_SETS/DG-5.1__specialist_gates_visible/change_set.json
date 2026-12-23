@@ -1,0 +1,23 @@
+{
+ "id": "DG-5.1",
+ "slug": "specialist_gates_visible",
+ "base": "CLT08_WHITEBOXX_STANDALONE_RELEASE.zip (sha256 425a6b79faa044ae15f7a056ed14edab0fd44a51a4d149ae86e268357775f0a8)",
+ "files": [
+  {
+   "path": "source/spiderweb/engine/spiderweb_package.py",
+   "kind": "modify",
+   "before_sha256": "45b0f1dcab9d7fbab0f1cae4ba9cb363dddfb7bc0f77ad6711e1fe7a67b5a211",
+   "after_sha256": "304b9c0e99302b360583155b9b9179e33636c76e47314281181cdc456bc14a16",
+   "bytes_before": 49180,
+   "bytes_after": 49242
+  },
+  {
+   "path": "source/spiderweb/tests/test_dg51_specialist_gates.py",
+   "kind": "add",
+   "before_sha256": null,
+   "after_sha256": "d2f20bb226d9cd6b60fe5f4f52b4f1da6c82293e840f8107cfdad63e97ed0246",
+   "bytes_before": null,
+   "bytes_after": 2598
+  }
+ ]
+}

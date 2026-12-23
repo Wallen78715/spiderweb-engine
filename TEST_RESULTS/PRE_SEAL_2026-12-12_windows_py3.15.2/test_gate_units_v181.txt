@@ -1,0 +1,9 @@
+exit 0
+TOTALS {"collected": 7, "PASS": 7}
+  PASS         asserts=  12 test_U01_epub_nav_check 
+  PASS         asserts=   5 test_U02_pdf_fonts_embedded 
+  PASS         asserts=   8 test_U03_reader_text_clean 
+  PASS         asserts=  12 test_U04_production_residue 
+  PASS         asserts=   8 test_U05_figure_assets 
+  PASS         asserts=   8 test_U06_internal_identifiers_body 
+  PASS         asserts=   8 test_U07_placeholder_author_scan 

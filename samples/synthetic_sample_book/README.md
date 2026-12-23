@@ -1,0 +1,3 @@
+# synthetic_sample_book
+
+Nothing here is a real book. `python samples/spw_fixtures.py sample` writes ONE made-up book ("The Synthetic Sample Book", 130 pages, ten made-up chapters whose text says that it is made up) into `samples/synthetic_sample_book/files/`: an interior PDF and a cover PDF for paperback and for hardcover, a Kindle EPUB (built with pandoc) and a Kindle cover JPEG, KDP metadata in two variants (CLEAN, and PENDING with an open founder decision), and two book profiles (`SYNTHETIC_SAMPLE_CLEAN.json`, `SYNTHETIC_SAMPLE_PENDING.json`) written to `--books`. It exists so that the checker can be run by someone who holds none of the founder's books. The generated files are binary, are not part of this archive, and are ignored by tools/verify_release.py.

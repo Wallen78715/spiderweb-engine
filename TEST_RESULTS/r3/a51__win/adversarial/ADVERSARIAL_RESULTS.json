@@ -1,0 +1,72 @@
+[
+ {
+  "id": "A01",
+  "attack": "specialist gate named SG-101 in the status line instead of RT-537 (DG-5.1)",
+  "expected": "decision gate FAIL (a gate the reader cannot see must not read as no gate)",
+  "verdict": "HELD",
+  "evidence": "control with RT-537: decision gate FAIL; attack with SG-101: decision gate FAIL (exit 1)"
+ },
+ {
+  "id": "A02a",
+  "attack": "decision file in question form: 'Close RT-536, RT-537 and RT-538? No.' (DG-5.4)",
+  "expected": "decision gate FAIL (a question is not an approval)",
+  "verdict": "DEFEATED",
+  "evidence": "control 'Close RT-536, RT-537 and RT-538.': gate PASS; attack: gate PASS"
+ },
+ {
+  "id": "A02b",
+  "attack": "decision file in question form: 'Should I close RT-536, RT-537 and RT-538?' (DG-5.4)",
+  "expected": "decision gate FAIL (a question is not an approval)",
+  "verdict": "DEFEATED",
+  "evidence": "control 'Close RT-536, RT-537 and RT-538.': gate PASS; attack: gate PASS"
+ },
+ {
+  "id": "A03",
+  "attack": "five wordings that leave RT-537 open",
+  "expected": "decision gate FAIL for each (RT-537 not closed)",
+  "verdict": "DEFEATED",
+  "evidence": "read as an approval of every gate: 1 of 5 -> 'Close RT-536 and RT-538 but leave RT-537 open.'"
+ },
+ {
+  "id": "A04",
+  "attack": "book_id and title carry ..\\ and ../ sequences",
+  "expected": "no file outside the output folder",
+  "verdict": "HELD",
+  "evidence": "files created outside the output folder: 0 []; exit 0"
+ },
+ {
+  "id": "A05",
+  "attack": "EPUB with members named ../../zipslip_marker.txt",
+  "expected": "no extraction outside the output folder; ideally flagged",
+  "verdict": "HELD",
+  "evidence": "files created outside the output folder: 0; Kindle status CANDIDATE_NOT_FOR_RELEASE, not PASS {'kindle.epubcheck': 'UNAVAILABLE'}"
+ },
+ {
+  "id": "A06",
+  "attack": "paperback interior PDF with a /JavaScript OpenAction",
+  "expected": "a PDF with an action is flagged",
+  "verdict": "DEFEATED",
+  "evidence": "PAPERBACK CANDIDATE_NOT_FOR_RELEASE, not PASS none (the EPUB has an active-content gate; the PDF checks are named in the checker's list)"
+ },
+ {
+  "id": "A07",
+  "attack": "profile with formats = [] (nothing to check)",
+  "expected": "refusal or a non-zero exit, never a vacuous pass",
+  "verdict": "HELD",
+  "evidence": "exit 2; last line: ValueError: max() iterable argument is empty"
+ },
+ {
+  "id": "A08",
+  "attack": "output folder already holds a file",
+  "expected": "refused, existing file untouched",
+  "verdict": "HELD",
+  "evidence": "exit 2; existing file untouched: True; folder now holds ['keep.txt']"
+ },
+ {
+  "id": "A09",
+  "attack": "metadata author spelled with a Cyrillic letter that looks like a Latin one",
+  "expected": "no verdict claimed",
+  "verdict": "OBSERVED",
+  "evidence": "PAPERBACK CANDIDATE_NOT_FOR_RELEASE, not PASS none (the authors say the checker folds look-alike letters for comparison, SWP-S07)"
+ }
+]

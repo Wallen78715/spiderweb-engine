@@ -1,0 +1,31 @@
+{
+ "title": "PREDECLARED criteria for repairing the three DEAD_CONTROL gates of publish_pipeline v1.8.1 (trim_size, single_pages_no_bleed, cover_geometry) - written 2026-12-11T00:40Z (10 Dec 2026 19:40 EST), BEFORE any v1.8.2 code exists and BEFORE any probe or control-arm run of it",
+ "before_state": {
+  "measured_by": "CA/CA_RUN_002/CONTROL_ARM_RESULTS.json (control_arm/run_control_arm.py, PREDECLARED_CONTROL_ARM_2026-12-10.json + ADDENDUM_A)",
+  "subject": {"file": "engine/publish_pipeline_v1.8.1_failclosed.py", "sha256": "1b47b7b6f69466b06b85b588602255c8ce23195038458b49c0da36907f572c88"},
+  "tally": {"BITES": 30, "PARTIAL": 0, "DEAD_CONTROL": 3, "NOT_EXECUTED": 2},
+  "dead": ["trim_size", "single_pages_no_bleed", "cover_geometry"]
+ },
+ "hypothesis_under_test": "Johan's: each dead gate compares a value against itself (EXPECTED and ACTUAL derived from the same PDF / variables), so a mutation moves both sides and the gate can never fire. Tested per gate by (1) quoting the comparison with file:line, naming the source of EXPECTED and of ACTUAL; (2) a RENDERER-DRIFT probe on throw-away copies: the renderer (never the assertion) is changed and the gate's verdict is read. A gate whose verdict does not change under renderer drift has no independent reference.",
+ "predictions_from_code_reading_not_criteria": {
+  "cover_geometry": "CONFIRMED self-comparison: line 1151 computes width/height, line 1152 renders the cover at exactly that size, line 1155 compares the measured size with the same width/height. Renderer drift (wrong page count, wrong spine factor, no bleed) moves both sides: verdict stays PASS.",
+  "trim_size": "NOT a self-comparison in the strict sense: EXPECTED is the literal 432 x 648 pt (line 1117), ACTUAL is the MediaBox of pages[:3] (line 238). But the literal and the renderer's @page 6in 9in (line 302) are two copies of one engine constant and no book declaration enters either side; drift after page 3 is invisible. Whole-interior drift: FAIL; drift on page 4+ only: PASS.",
+  "single_pages_no_bleed": "Hypothesis REFUTED for this gate: there is no comparison at all - line 1147 writes the literal PASS. Any drift: PASS."
+ },
+ "repair_rule": "PORT, do not repair: each gate becomes a function measured on the produced file against an EXTERNAL declaration, using spiderweb_package.py (sha 45b0f1dc...) interior_trim (lines 311-318), interior_margins no-bleed minimum (lines 103, 340-372) and cover_geometry (lines 452-467) as the reference implementation. EXPECTED must come from the book's declaration (book profile trim_in / paper / bleed, or the command line) or from a store-requirement table held apart from the renderer's own constants; ACTUAL must be measured from the file bytes; the interior page count used by the cover formula must be re-measured from the interior PDF file, not taken from the renderer's variable. New engine file: engine/publish_pipeline_v1.8.2_*.py. v1.8.1 and spiderweb_package.py stay byte-identical (spiderweb_package pins v1.8.1 by sha256).",
+ "preserve": "spiderweb_package.py v1.1 negation/hold-aware founder-decision parser and its engine_sha256 stamp: the file is not modified (sha before == sha after). The v1.8.2 PREFLIGHT also stamps its own engine_sha256.",
+ "battery_plan": "adapted + prodart (authors' suites, unedited) + e2e (copy of tests/test_failclosed_e2e.py, E00-E11 unchanged, plus one single-defect build per repaired gate) + units (copy of tests/test_gate_units_v181.py, U01-U07 unchanged, plus one designated unit test per repaired gate with a planted defect that must FAIL and a clean input that must PASS). Exact designated test ids and the subject sha256 are pinned in ADDENDUM A, written after the code is final and BEFORE the first control-arm run.",
+ "criteria": {
+  "C1_baseline": "the unmutated v1.8.2 battery is all green (every test PASS with >= 1 assertion); otherwise verdicts_void and nothing is claimed",
+  "C2_controls": "NOOP all green; KILL turns every suite red",
+  "C3_revived": "trim_size, single_pages_no_bleed and cover_geometry each BITES: every designated test red on that gate's mutant",
+  "C4_no_regression": "every arm that was BITES in CA_RUN_002 is BITES again; epubcheck and epubcheck_traceability stay NOT_EXECUTED (no Java on this host)",
+  "C5_predicted_tally": {"BITES": 33, "PARTIAL": 0, "DEAD_CONTROL": 0, "NOT_EXECUTED": 2},
+  "C6_determinism": "two complete control-arm runs against the SAME pinned subject sha256 (subject re-hashed at the start AND end of each run, both equal to the pin) and the same harness / battery / predeclared hashes give an identical verdict vector (sha256 of sorted arm,verdict,designated_red,designated_total,red_tests) AND an identical per-test outcome vector for every arm. A difference is reported as non-determinism, never averaged away.",
+  "C7_hypothesis_probe": "renderer-drift probes run on v1.8.1 and v1.8.2 copies; the result is reported per gate as it falls, including where it contradicts the prediction above",
+  "C8_port_fidelity": "on the same PDFs (clean and planted), the ported trim/cover functions and spiderweb_package's interior_trim / cover_geometry give the same verdict",
+  "C9_originals": "every pre-existing engine, test, harness and fixture file hashes the same after the work as before it (list: scratch dg_originals_before.sha256, dg_fixtures_before.sha256, copied into the evidence folder)"
+ },
+ "vocabulary": "BITES = every designated test went red on the mutant; PARTIAL = some designated or only undesignated tests went red; DEAD_CONTROL = the arm ran and nothing went red; NOT_EXECUTED = the arm did not run or the gate's tool cannot run on this host. A green unmutated baseline is asserted before any verdict is read.",
+ "never": "nothing is uploaded, sent or deleted; every engine change is a new file; fixtures are new files beside the old ones"
+}

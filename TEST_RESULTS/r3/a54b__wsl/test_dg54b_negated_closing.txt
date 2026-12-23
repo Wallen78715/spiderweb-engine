@@ -1,0 +1,7 @@
+exit 0
+TOTALS {"collected": 5, "PASS": 5}
+  PASS         asserts=   4 test_00_control_do_not_close_holds 
+  PASS         asserts=   5 test_01_I_do_not_approve_closing_holds 
+  PASS         asserts=   4 test_02_we_will_not_be_closing_holds 
+  PASS         asserts=   4 test_03_never_closed_holds 
+  PASS         asserts=   4 test_04_control_a_plain_close_still_passes 

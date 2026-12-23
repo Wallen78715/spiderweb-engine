@@ -1,0 +1,44 @@
+{
+ "WWW_I_PAPERBACK_COVER.pdf": {
+  "pymupdf_boxes": 1,
+  "walker_boxes": 1,
+  "matched_within_1pt": 1,
+  "pymupdf": [
+   [
+    0.0,
+    0.0,
+    913.8,
+    666.0
+   ]
+  ],
+  "walker": [
+   [
+    0.0,
+    0.0,
+    913.8,
+    666.0
+   ]
+  ]
+ },
+ "WWW_I_HARDCOVER_COVER.pdf": {
+  "pymupdf_boxes": 1,
+  "walker_boxes": 1,
+  "matched_within_1pt": 1,
+  "pymupdf": [
+   [
+    0.0,
+    0.0,
+    1022.8,
+    750.0
+   ]
+  ],
+  "walker": [
+   [
+    0.0,
+    0.0,
+    1022.8,
+    750.0
+   ]
+  ]
+ }
+}

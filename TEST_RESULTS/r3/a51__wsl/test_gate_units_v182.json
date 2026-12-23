@@ -1,0 +1,74 @@
+{
+ "test_file": "/mnt/c/Users/user/AppData/Local/hermes/cache/scratch/sp3/trees_wsl/T_a51/source/spiderweb/tests/test_gate_units_v182.py",
+ "python": "3.12.3",
+ "executable": "/usr/bin/python3",
+ "utc": "2026-12-12T15:07:08Z",
+ "tests": {
+  "suite_under_test.GateUnits.test_U01_epub_nav_check": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 12,
+   "seconds": 0.0
+  },
+  "suite_under_test.GateUnits.test_U02_pdf_fonts_embedded": {
+   "outcome": "ERROR",
+   "detail": "ModuleNotFoundError: No module named 'pypdf'",
+   "assertions_executed": 0,
+   "seconds": 0.02
+  },
+  "suite_under_test.GateUnits.test_U03_reader_text_clean": {
+   "outcome": "FAIL",
+   "detail": "AssertionError: 'UNAVAILABLE' != 'PASS'\n- UNAVAILABLE\n+ PASS",
+   "assertions_executed": 5,
+   "seconds": 0.11
+  },
+  "suite_under_test.GateUnits.test_U04_production_residue": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 12,
+   "seconds": 0.0
+  },
+  "suite_under_test.GateUnits.test_U05_figure_assets": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 8,
+   "seconds": 0.0
+  },
+  "suite_under_test.GateUnits.test_U06_internal_identifiers_body": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 8,
+   "seconds": 0.0
+  },
+  "suite_under_test.GateUnits.test_U07_placeholder_author_scan": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 8,
+   "seconds": 0.0
+  },
+  "suite_under_test.GateUnits.test_U08_trim_size": {
+   "outcome": "ERROR",
+   "detail": "ModuleNotFoundError: No module named 'pypdf'",
+   "assertions_executed": 0,
+   "seconds": 0.01
+  },
+  "suite_under_test.GateUnits.test_U09_single_pages_no_bleed": {
+   "outcome": "ERROR",
+   "detail": "ModuleNotFoundError: No module named 'pypdf'",
+   "assertions_executed": 0,
+   "seconds": 0.01
+  },
+  "suite_under_test.GateUnits.test_U10_cover_geometry": {
+   "outcome": "ERROR",
+   "detail": "ModuleNotFoundError: No module named 'pypdf'",
+   "assertions_executed": 0,
+   "seconds": 0.01
+  }
+ },
+ "totals": {
+  "collected": 10,
+  "PASS": 5,
+  "ERROR": 4,
+  "FAIL": 1
+ }
+}

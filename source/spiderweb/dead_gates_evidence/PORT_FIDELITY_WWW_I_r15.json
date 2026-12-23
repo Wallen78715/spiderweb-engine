@@ -1,0 +1,47 @@
+{
+ "declaration": {
+  "trim_in": [
+   6.0,
+   9.0
+  ],
+  "paper": "white",
+  "bleed": false,
+  "source": {
+   "trim_in": "book profile C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\books\\WWW_I.json (trim_in)",
+   "paper": "book profile C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\books\\WWW_I.json (paper)",
+   "bleed": "book profile C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\books\\WWW_I.json (bleed)"
+  }
+ },
+ "files": {
+  "WWW_I_PAPERBACK_FINAL_INTERIOR.pdf": {
+   "sha256": "6172fdface5cf132d1f33497315a3f521d030c0a017bf37268661d205e2010e6",
+   "pages": 196,
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "spiderweb_interior_margins": "PASS",
+   "v182_single_pages_no_bleed": "PASS"
+  },
+  "WWW_I_HARDCOVER_FINAL_INTERIOR.pdf": {
+   "sha256": "6172fdface5cf132d1f33497315a3f521d030c0a017bf37268661d205e2010e6",
+   "pages": 196,
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "spiderweb_interior_margins": "PASS",
+   "v182_single_pages_no_bleed": "PASS"
+  },
+  "WWW_I_PAPERBACK_FINAL_COVER.pdf": {
+   "sha256": "e909f4630e376c2cbf63af20d0c914269c08d80fc638f782b41b8bb82b2bcfc4",
+   "spiderweb_cover_pdf_valid": "PASS",
+   "spiderweb_cover_geometry": "PASS",
+   "spiderweb_delta_in": [
+    -0.0,
+    0.0
+   ],
+   "v182_cover_geometry": "PASS",
+   "v182_delta_in": [
+    -0.0,
+    0.0
+   ]
+  }
+ }
+}

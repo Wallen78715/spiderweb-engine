@@ -1,0 +1,42 @@
+{
+ "words": 49909,
+ "keys": [
+  "C01.01-01",
+  "C01.02-01",
+  "C02.01-01",
+  "C02.02-01",
+  "C03.01-01",
+  "C03.02-01",
+  "C04.01-01",
+  "C04.02-01",
+  "C05.01-01",
+  "C05.02-01",
+  "C06.01-01",
+  "C06.02-01",
+  "C07.01-01",
+  "C07.02-01",
+  "C08.01-01",
+  "C08.02-01",
+  "C09.01-01",
+  "C09.02-01",
+  "C10.01-01",
+  "C10.02-01",
+  "C11.01-01",
+  "C11.02-01",
+  "C12.01-01",
+  "C12.02-01"
+ ],
+ "files": {
+  "B_PASS/pipe_fx_manuscript.md": "789472cde3313a2c39831cbead862d843c592f6d7a1568963533bded1d144e3c",
+  "B_PASS/pipe_fx_register.csv": "a7051f46dd6dad74f7665c7e508baa1cacbbdb6c1dd94da0dec790926b59a448",
+  "B_PASS/pipe_fx_manifest.json": "5d89b9c4bc398448d154c3caa64adb2bafec903c3bacc44350af347bce136aa7",
+  "F2/pipe_fx_manuscript.md": "d340f690a3092a2c4634454991ec51d00d9b803731a5383b3d363b8bd56d6f11",
+  "F2/pipe_fx_manifest.json": "52da956a9e898596f9a16d61992f476e51e5a77e3267097024af6a36aef793cf",
+  "F3/pipe_fx_manuscript.md": "c47b559a185e36823753efbc21d696657aecdf4b554b524614a53da4cc1d1da8",
+  "F3/pipe_fx_manifest.json": "5d89b9c4bc398448d154c3caa64adb2bafec903c3bacc44350af347bce136aa7",
+  "F5/pipe_fx_manuscript.md": "17195a699a2f6c42a59c3a85e4773769651e41f60b67519ffebc9b10b728e296",
+  "F5/pipe_fx_manifest.json": "8bee1ae4553d54d093c2567f62db1ef8d819fce8c63dd7fbc9d034b0b6d62d27",
+  "covers/pipe_fx_kindle_cover_1600x2560.jpg": "e0f3fd7bb7c47e690aba1d554ec19e981c638ff502ff38dd5b3e07543c197ded",
+  "covers/pipe_fx_kindle_cover_1600x2400.jpg": "a782389c95644b9d5bd199e395fc3aeafdebdaf7518b20a15a1a3e0dca904492"
+ }
+}

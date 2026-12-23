@@ -1,0 +1,85 @@
+{
+ "test_file": "/mnt/c/Users/user/AppData/Local/hermes/cache/scratch/sp3/trees_wsl/T_final3/source/spiderweb/tests/test_failclosed_e2e.py",
+ "python": "3.12.3",
+ "executable": "/usr/bin/python3",
+ "utc": "2026-12-12T15:07:10Z",
+ "tests": {
+  "suite_under_test.FailClosedE2E.test_E00_pass_build_is_green_and_complete": {
+   "outcome": "FAIL",
+   "detail": "AssertionError: unexpectedly None : B_PASS: PREFLIGHT.json missing or unparseable (exit 1; stderr ess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/usr/lib/python3.12/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'pandoc'\n)",
+   "assertions_executed": 2,
+   "seconds": 0.05
+  },
+  "suite_under_test.FailClosedE2E.test_E01_series_position_in_title_refused": {
+   "outcome": "FAIL",
+   "detail": "AssertionError: unexpectedly None : F1: PREFLIGHT.json missing or unparseable (exit 1; stderr ess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/usr/lib/python3.12/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'pandoc'\n)",
+   "assertions_executed": 2,
+   "seconds": 0.02
+  },
+  "suite_under_test.FailClosedE2E.test_E02_unresolved_citation_refused": {
+   "outcome": "FAIL",
+   "detail": "AssertionError: unexpectedly None : F2: PREFLIGHT.json missing or unparseable (exit 1; stderr ess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/usr/lib/python3.12/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'pandoc'\n)",
+   "assertions_executed": 2,
+   "seconds": 0.02
+  },
+  "suite_under_test.FailClosedE2E.test_E03_checksum_mismatch_refused_before_build": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 11,
+   "seconds": 0.0
+  },
+  "suite_under_test.FailClosedE2E.test_E04_wrong_size_kindle_cover_refused": {
+   "outcome": "FAIL",
+   "detail": "AssertionError: unexpectedly None : F4: PREFLIGHT.json missing or unparseable (exit 1; stderr ess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/usr/lib/python3.12/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'pandoc'\n)",
+   "assertions_executed": 2,
+   "seconds": 0.02
+  },
+  "suite_under_test.FailClosedE2E.test_E05_script_in_manuscript_refused": {
+   "outcome": "FAIL",
+   "detail": "AssertionError: unexpectedly None : F5: PREFLIGHT.json missing or unparseable (exit 1; stderr ess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/usr/lib/python3.12/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'pandoc'\n)",
+   "assertions_executed": 2,
+   "seconds": 0.02
+  },
+  "suite_under_test.FailClosedE2E.test_E06_release_without_evidence_blocked": {
+   "outcome": "FAIL",
+   "detail": "AssertionError: unexpectedly None : RB: PREFLIGHT.json missing or unparseable (exit 1; stderr ess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/usr/lib/python3.12/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'pandoc'\n)",
+   "assertions_executed": 2,
+   "seconds": 0.01
+  },
+  "suite_under_test.FailClosedE2E.test_E07_placeholder_author_refused": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 10,
+   "seconds": 0.0
+  },
+  "suite_under_test.FailClosedE2E.test_E08_published_title_refused": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 9,
+   "seconds": 0.0
+  },
+  "suite_under_test.FailClosedE2E.test_E09_short_book_refused_for_hardcover_and_spine": {
+   "outcome": "FAIL",
+   "detail": "AssertionError: unexpectedly None : SHORT: PREFLIGHT.json missing or unparseable (exit 1; stderr ess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/usr/lib/python3.12/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'pandoc'\n)",
+   "assertions_executed": 2,
+   "seconds": 0.02
+  },
+  "suite_under_test.FailClosedE2E.test_E10_tiny_book_outside_kdp_page_range_refused": {
+   "outcome": "FAIL",
+   "detail": "AssertionError: unexpectedly None : TINY: PREFLIGHT.json missing or unparseable (exit 1; stderr ess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/usr/lib/python3.12/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'pandoc'\n)",
+   "assertions_executed": 2,
+   "seconds": 0.01
+  },
+  "suite_under_test.FailClosedE2E.test_E11_candidate_not_registered_in_db_refused": {
+   "outcome": "FAIL",
+   "detail": "AssertionError: unexpectedly None : DBID: PREFLIGHT.json missing or unparseable (exit 1; stderr /hermes/cache/scratch/sp3/trees_wsl/T_final3/source/spiderweb/engine/publish_pipeline_v1.8.1_failclosed.py\", line 1058, in build\n    con = sqlite3.connect(f\"file:{db}?mode=ro\", uri=True)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsqlite3.OperationalError: unable to open database file\n)",
+   "assertions_executed": 2,
+   "seconds": 0.01
+  }
+ },
+ "totals": {
+  "collected": 12,
+  "FAIL": 9,
+  "PASS": 3
+ }
+}

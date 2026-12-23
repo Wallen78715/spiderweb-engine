@@ -1,0 +1,181 @@
+{
+ "TRIM_LINK": {
+  "exit": 1,
+  "fail": [
+   "trim_size"
+  ],
+  "trim_size": "FAIL",
+  "trim_wrong": [
+   {
+    "page": 60,
+    "box": "media",
+    "pt": [
+     396.0,
+     612.0
+    ]
+   },
+   {
+    "page": 60,
+    "box": "trim",
+    "pt": [
+     396.0,
+     612.0
+    ]
+   }
+  ],
+  "single_pages_no_bleed": "PASS",
+  "epubcheck": {
+   "result": "PASS",
+   "fatals": 0,
+   "errors": 0,
+   "warnings": 0
+  },
+  "epubcheck_traceability": {
+   "result": "PASS",
+   "fatals": 0,
+   "errors": 0,
+   "warnings": 0
+  },
+  "raw_epubcheck": {
+   "READER": {
+    "exit": 0,
+    "lines": [
+     "Messages: 0 fatals / 0 errors / 0 warnings / 0 infos"
+    ]
+   },
+   "TRACEABILITY": {
+    "exit": 0,
+    "lines": [
+     "Messages: 0 fatals / 0 errors / 0 warnings / 0 infos"
+    ]
+   }
+  },
+  "stderr_tail": ""
+ },
+ "TRIM_SVG": {
+  "exit": 1,
+  "fail": [
+   "trim_size"
+  ],
+  "trim_size": "FAIL",
+  "trim_wrong": [
+   {
+    "page": 60,
+    "box": "media",
+    "pt": [
+     396.0,
+     612.0
+    ]
+   },
+   {
+    "page": 60,
+    "box": "trim",
+    "pt": [
+     396.0,
+     612.0
+    ]
+   }
+  ],
+  "single_pages_no_bleed": "PASS",
+  "epubcheck": {
+   "result": "PASS",
+   "fatals": 0,
+   "errors": 0,
+   "warnings": 0
+  },
+  "epubcheck_traceability": {
+   "result": "PASS",
+   "fatals": 0,
+   "errors": 0,
+   "warnings": 0
+  },
+  "raw_epubcheck": {
+   "READER": {
+    "exit": 0,
+    "lines": [
+     "Messages: 0 fatals / 0 errors / 0 warnings / 0 infos"
+    ]
+   },
+   "TRACEABILITY": {
+    "exit": 0,
+    "lines": [
+     "Messages: 0 fatals / 0 errors / 0 warnings / 0 infos"
+    ]
+   }
+  },
+  "stderr_tail": ""
+ },
+ "BLEED_FIX": {
+  "exit": 1,
+  "fail": [
+   "single_pages_no_bleed"
+  ],
+  "trim_size": "PASS",
+  "trim_wrong": [],
+  "single_pages_no_bleed": "FAIL",
+  "epubcheck": {
+   "result": "PASS",
+   "fatals": 0,
+   "errors": 0,
+   "warnings": 0
+  },
+  "epubcheck_traceability": {
+   "result": "PASS",
+   "fatals": 0,
+   "errors": 0,
+   "warnings": 0
+  },
+  "raw_epubcheck": {
+   "READER": {
+    "exit": 0,
+    "lines": [
+     "Messages: 0 fatals / 0 errors / 0 warnings / 0 infos"
+    ]
+   },
+   "TRACEABILITY": {
+    "exit": 0,
+    "lines": [
+     "Messages: 0 fatals / 0 errors / 0 warnings / 0 infos"
+    ]
+   }
+  },
+  "stderr_tail": ""
+ },
+ "TRACE_FIX": {
+  "exit": 1,
+  "fail": [
+   "epubcheck_traceability"
+  ],
+  "trim_size": "PASS",
+  "trim_wrong": [],
+  "single_pages_no_bleed": "PASS",
+  "epubcheck": {
+   "result": "PASS",
+   "fatals": 0,
+   "errors": 0,
+   "warnings": 0
+  },
+  "epubcheck_traceability": {
+   "result": "FAIL",
+   "fatals": 0,
+   "errors": 1,
+   "warnings": 0
+  },
+  "raw_epubcheck": {
+   "READER": {
+    "exit": 0,
+    "lines": [
+     "Messages: 0 fatals / 0 errors / 0 warnings / 0 infos"
+    ]
+   },
+   "TRACEABILITY": {
+    "exit": 1,
+    "lines": [
+     "Messages: 0 fatals / 1 error / 0 warnings / 0 infos",
+     "ERROR(RSC-005): C:/Users/user/Downloads/_SPIDERWEB_ENGINE_2026-12-10/dead_gates_evidence/fixture_epub_clean_probe_1/TRACE_FIX/out/BLOCKED_NOT_FOR_UPLOAD/UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_vx_2bde7db5918d_TRACEABILITY.epub/EPUB/text/ch014.xhtml(15,68): Error while parsing file: elemen"
+    ]
+   }
+  },
+  "stderr_tail": ""
+ }
+}

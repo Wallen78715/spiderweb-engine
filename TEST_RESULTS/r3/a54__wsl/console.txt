@@ -1,0 +1,33 @@
+# run_suites --adversarial on a CLEAN per-platform copy of a54 | wsl | exit 0 | 22 s
+prepare e2e fixtures               exit 1
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     File "/mnt/c/Users/user/AppData/Local/hermes/cache/scratch/sp3/trees_wsl/T_a54/source/spiderweb/samples/spw_fixtures.py", line 158, in cmd_e2e
+       from PIL import Image
+   ModuleNotFoundError: No module named 'PIL'
+prepare sample book                exit 1
+   MPLE_"
+                                                            ^^^^^^^^^^^^^
+     File "/mnt/c/Users/user/AppData/Local/hermes/cache/scratch/sp3/trees_wsl/T_a54/source/spiderweb/samples/spw_fixtures.py", line 40, in font_buffer
+       import pymupdf as fitz
+   ModuleNotFoundError: No module named 'pymupdf'
+prepare package-verifier fixtures  exit 1
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     File "/mnt/c/Users/user/AppData/Local/hermes/cache/scratch/sp3/trees_wsl/T_a54/source/spiderweb/samples/spw_fixtures.py", line 172, in cmd_pkgfix
+       import pymupdf as fitz
+   ModuleNotFoundError: No module named 'pymupdf'
+test_gate_units_v181.py              exit 1       tests 7   outcomes {"ERROR": 1, "FAIL": 1, "PASS": 5} assertions 53 (1s)
+test_gate_units_v182.py              exit 1       tests 10  outcomes {"ERROR": 4, "FAIL": 1, "PASS": 5} assertions 53 (1s)
+test_package_verifier.py             exit 1       tests 3   outcomes {"ERROR": 3} assertions 0 (0s)
+test_failclosed_e2e.py               exit 1       tests 12  outcomes {"FAIL": 9, "PASS": 3} assertions 48 (5s)
+test_failclosed_e2e_v182.py          exit 1       tests 15  outcomes {"FAIL": 12, "PASS": 3} assertions 54 (8s)
+test_gate_units_v182j.py             exit 2       tests 0   outcomes {} assertions 0 (1s)
+test_gate_units_v182j2.py            exit 2       tests 0   outcomes {} assertions 0 (1s)
+test_failclosed_e2e_v182j.py         exit 2       tests 0   outcomes {} assertions 0 (1s)
+test_failclosed_e2e_v182j2.py        exit 2       tests 0   outcomes {} assertions 0 (1s)
+test_rt01_serious11.py               exit 1       tests 4   outcomes {"SKIP": 4} assertions 0 (1s)
+test_dg54_decision_reader.py         exit 0       tests 7   outcomes {"PASS": 7} assertions 44 (1s)
+adversarial battery: exit 1 |  errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/spw_adv_zboyyukj/books/SYNTHETIC_SAMPLE_CLEAN.json'
+TOTAL over 11 suites: PASS 23  FAIL 23  ERROR 8  assertions 252  | suites with no rows (refused or could not load): ['test_gate_units_v182j.py', 'test_gate_units_v182j2.py', 'test_failclosed_e2e_v182j.py', 'test_failclosed_e2e_v182j2.py']
+raw output and rows in /mnt/c/Users/user/AppData/Local/hermes/cache/scratch/sp3/runs/a54__wsl

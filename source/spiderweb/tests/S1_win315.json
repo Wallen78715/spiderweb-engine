@@ -1,0 +1,50 @@
+{
+ "label": "win315",
+ "utc": "2026-12-10T19:26:00Z",
+ "rows": [
+  {
+   "case": "test_v17",
+   "file": "test_publish_pipeline_v17__7bd68c85d983.py",
+   "file_sha256": "7bd68c85d98383f1db472b204dc4b0b6ee1844eb8aaf033cabf14da90a23cbf4",
+   "interpreter": "C:\\Python315\\python.exe",
+   "python": "3.15.2",
+   "command": "python.exe -B test_publish_pipeline_v17.py",
+   "env_extra": {},
+   "exit_code": 1,
+   "tests_ran": 0,
+   "ran_line_present": false,
+   "last_line": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\user\\\\Downloads\\\\_SPIDERWEB_ENGINE_2026-12-10\\\\tests\\\\S1_work\\\\win315\\\\task1_pipeline\\\\publish_pipeline_v1.6.py'",
+   "seconds": 0.36
+  },
+  {
+   "case": "test_v17_adapted_for_v18",
+   "file": "test_publish_pipeline_v17_adapted_for_v18__8365d41149f5.py",
+   "file_sha256": "8365d41149f5757830b88f4a9a0be3f4e660b21ca644d8366e21d8e0afa149d4",
+   "interpreter": "C:\\Python315\\python.exe",
+   "python": "3.15.2",
+   "command": "python.exe -B test_publish_pipeline_v17_adapted_for_v18.py",
+   "env_extra": {
+    "PP_PATH": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\tests\\S1_work\\win315\\test_v17_adapted_for_v18\\publish_pipeline_v1.8.py"
+   },
+   "exit_code": 1,
+   "tests_ran": 0,
+   "ran_line_present": false,
+   "last_line": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\user\\\\Downloads\\\\_SPIDERWEB_ENGINE_2026-12-10\\\\tests\\\\S1_work\\\\A3\\\\task1_pipeline\\\\publish_pipeline_v1.6.py'",
+   "seconds": 0.36
+  },
+  {
+   "case": "test_v171",
+   "file": "test_publish_pipeline_v171__5d8df5cf5a6e.py",
+   "file_sha256": "5d8df5cf5a6ea2bb70e9a9da3c2339fb319eefe8b8c5cdcb401897281c990beb",
+   "interpreter": "C:\\Python315\\python.exe",
+   "python": "3.15.2",
+   "command": "python.exe -B test_publish_pipeline_v171.py --work C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\tests\\S1_work\\win315\\test_v171\\work",
+   "env_extra": {},
+   "exit_code": 1,
+   "tests_ran": 0,
+   "ran_line_present": false,
+   "last_line": "FileNotFoundError: [Errno 2] No such file or directory: '\\\\home\\\\claude\\\\swf\\\\db\\\\swf_factory.db'",
+   "seconds": 0.2
+  }
+ ]
+}

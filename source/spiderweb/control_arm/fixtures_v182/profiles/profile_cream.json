@@ -1,0 +1,10 @@
+{
+ "book_id": "FIXTURE-01",
+ "note": "SYNTHETIC control-arm declaration (v1.8.2 fixtures); not a book",
+ "trim_in": [
+  6,
+  9
+ ],
+ "paper": "cream",
+ "bleed": false
+}

@@ -1,0 +1,2 @@
+# DG-5.1 before on wsl | tree T_b51 | exit 0 | 3 s
+DG-5.1 | RESULT test_dg51_specialist_gates.py: {"FAIL": 4, "PASS": 2}; not passing: ['suite_under_test.DG51.test_01_a_specialist_gate_in_the_status_line_is_seen', 'suite_under_test.DG51.test_02_both_kinds_together_are_seen_and_sorted', 'suite_under_test.DG51.test_03_an_open_specialist_gate_with_no_decision_file_fails_closed', 'suite_under_test.DG51.test_05_a_decision_that_closes_only_the_RT_gate_does_not_release_the_specialist_gate']

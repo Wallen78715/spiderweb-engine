@@ -1,0 +1,15 @@
+{
+ "id": "SW-00",
+ "slug": "runner_optional_suites",
+ "base": "CLT08_WHITEBOXX_STANDALONE_RELEASE.zip (sha256 425a6b79faa044ae15f7a056ed14edab0fd44a51a4d149ae86e268357775f0a8)",
+ "files": [
+  {
+   "path": "tools/run_suites.py",
+   "kind": "modify",
+   "before_sha256": "f3566fa3849854ee6e1a7ffb4d1214da71de1da338703f6c587c2a980098c66e",
+   "after_sha256": "e935e6eef8565f95bab4edc21799088e8e11588be0dbd3889ba0f83f7d3f4a97",
+   "bytes_before": 7332,
+   "bytes_after": 7559
+  }
+ ]
+}

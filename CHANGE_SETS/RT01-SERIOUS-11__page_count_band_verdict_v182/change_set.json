@@ -1,0 +1,15 @@
+{
+ "id": "RT01-SERIOUS-11",
+ "slug": "page_count_band_verdict_v182",
+ "base": "CLT08_WHITEBOXX_STANDALONE_RELEASE.zip (sha256 425a6b79faa044ae15f7a056ed14edab0fd44a51a4d149ae86e268357775f0a8)",
+ "files": [
+  {
+   "path": "source/spiderweb/engine/publish_pipeline_v1.8.2_livegates.py",
+   "kind": "modify",
+   "before_sha256": "977c5173d5f3dca960bc3f793d92eda953173e9dd304b711850d39602f14a02a",
+   "after_sha256": "37ef9d9c3e0ad15f40bd5d1af4158141512dbb6565c69a701d6e40df8b053079",
+   "bytes_before": 132945,
+   "bytes_after": 133307
+  }
+ ]
+}

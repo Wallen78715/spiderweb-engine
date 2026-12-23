@@ -1,0 +1,782 @@
+{
+ "pipeline": "SWF-005 publish_pipeline v1.8.2",
+ "built_utc": "2026-12-11T02:52:14Z",
+ "build_mode": "CANDIDATE",
+ "candidate": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\fixture_epub_clean_probe_1\\TRIM_LINK\\pipe_fx_manuscript.md",
+ "candidate_sha256": "253c804adab827b826ed33c362c0623678754fa35f46738d440485901cffb862",
+ "title": "Synthetic Control Manuscript",
+ "title_status": "WORKING TITLE (status not supplied)",
+ "author": "Fixture Author",
+ "subtitle": "",
+ "identity_table": null,
+ "paper": "white",
+ "trim": "6x9",
+ "checks": {
+  "author_identity": {
+   "result": "PASS",
+   "author": "Fixture Author",
+   "subtitle": "",
+   "problems": [],
+   "detail": "author/subtitle present, not PLACEHOLDER, and equal to the identity table when one is given"
+  },
+  "working_title_guard": {
+   "result": "PASS",
+   "detail": "non-frozen working title; path outside the frozen folder"
+  },
+  "human_check_markers_visible": {
+   "result": "PASS",
+   "count": 0,
+   "examples": [],
+   "detail": "Factory/Agent-B markers that must be resolved by a human before typesetting; left visible on purpose (never silently removed)"
+  },
+  "epub3_nav_document": {
+   "result": "PASS",
+   "package_version": "3.0",
+   "nav_documents": [
+    "EPUB/nav.xhtml"
+   ],
+   "mimetype": "application/epub+zip",
+   "files": 21
+  },
+  "epubcheck": {
+   "result": "PASS",
+   "fatals": 0,
+   "errors": 0,
+   "warnings": 0,
+   "infos": 0,
+   "tool": "EPUBCheck 5.1.0"
+  },
+  "kindle_previewer": {
+   "result": "UNAVAILABLE",
+   "detail": "Kindle Previewer not available in this environment; manual step before any upload"
+  },
+  "page_count_band": {
+   "result": "PASS",
+   "pages": 133,
+   "band": "24-150",
+   "inside_margin_in": 0.375,
+   "outside_margin_in": 0.375,
+   "top_bottom_in": 0.75,
+   "attempts": 2
+  },
+  "trim_size": {
+   "result": "FAIL",
+   "expected_pt": [
+    432.0,
+    648.0
+   ],
+   "declared_trim_in": [
+    6.0,
+    9.0
+   ],
+   "expected_from": "store default (the book declared no trim): STORE_PRINT_SPEC default_trim_in",
+   "tolerance_pt": 0.5,
+   "rule": "every page: MediaBox and TrimBox equal the declared trim (no bleed)",
+   "ported_from": "spiderweb_package.py v1.1 interior_trim (lines 311-318)",
+   "pages_measured": 133,
+   "wrong_count": 2,
+   "wrong_pages": [
+    {
+     "page": 60,
+     "box": "media",
+     "pt": [
+      396.0,
+      612.0
+     ]
+    },
+    {
+     "page": 60,
+     "box": "trim",
+     "pt": [
+      396.0,
+      612.0
+     ]
+    }
+   ]
+  },
+  "fonts_embedded": {
+   "result": "PASS",
+   "fonts": [
+    "/AAAAAA+Georgia-Bold",
+    "/BAAAAA+Georgia"
+   ],
+   "not_embedded": [],
+   "type3_glyph_procedure_fonts": []
+  },
+  "reader_text_clean": {
+   "result": "PASS",
+   "measured": {
+    "epub": {
+     "keys": [],
+     "key_count": 0,
+     "markers": 0,
+     "comment_text": 0
+    },
+    "pdf": {
+     "keys": [],
+     "key_count": 0,
+     "markers": 0,
+     "comment_text": 0
+    }
+   },
+   "detail": "patterns: citation keys (C##.##-##, SUB-##-###, L##-##, P##-S##/TOOL), NEW/REVISED/INTEGRATED v0.x markers, HTML comments"
+  },
+  "reader_numbering": {
+   "result": "PASS",
+   "counts_by_layer": {
+    "S": {
+     "N1": 0,
+     "N2": 0,
+     "N3": 0,
+     "N4": 0,
+     "R1": 0,
+     "R2": 0
+    },
+    "R": {
+     "N1": 0,
+     "N2": 0,
+     "N3": 0,
+     "N4": 0,
+     "R1": 0,
+     "R2": 0
+    },
+    "E": {
+     "N1": 0,
+     "N2": 0,
+     "N3": 0,
+     "N4": 0,
+     "R1": 0,
+     "R2": 0
+    },
+    "E-nav": {
+     "N1": 0,
+     "N2": 0,
+     "N3": 0,
+     "N4": 0,
+     "R1": 0,
+     "R2": 0
+    },
+    "P": {
+     "N1": 0,
+     "N2": 0,
+     "N3": 0,
+     "N4": 0,
+     "R1": 0,
+     "R2": 0
+    }
+   },
+   "renderer_strips_keys": true,
+   "keys_left": [],
+   "unresolved_keys": [],
+   "hits": [],
+   "hit_total": 0,
+   "rules_from": "out/B4/scripts/check_reader_numbering.py sha256 64914418…d780 (rules N1-N4, scope from reader_scope.py sha256 6aab911c…fb3e)",
+   "detail": "N1 blueprint number (12|21).dd, N2 Chapter/Section/§ + blueprint prefix, N3 Figure/Table/Exhibit/Box + prefix, N4 AMC-B<n> outside front matter; layers S candidate reader scope (+R1/R2), R reader markdown, E EPUB text (spine order; nav: N1-N3), P interior PDF text. FAIL gate in every build mode"
+  },
+  "series_numbering": {
+   "result": "PASS",
+   "counts_by_layer": {
+    "S": {
+     "R1": 0,
+     "R2": 0,
+     "R3": 0
+    },
+    "E": {
+     "R1": 0,
+     "R2": 0,
+     "R3": 0
+    },
+    "P": {
+     "R1": 0,
+     "R2": 0,
+     "R3": 0
+    }
+   },
+   "hits": [],
+   "hit_total": 0,
+   "rules_from": "out/B3/scripts/check_series_numbering.py sha256 2cf0af1c…5109 (rules R1-R3, TITLES_UNPUBLISHED = AMC-DOC1 v0.2 §4)",
+   "detail": "R1 'Book N', R2 'Books N' (candidate outside header/provenance, and the rendered EPUB/PDF text), R3 first italic mention of an unpublished series title per chapter carries 'planned title' (candidate). FAIL gate in every build mode"
+  },
+  "production_residue": {
+   "result": "PASS",
+   "build_mode": "CANDIDATE",
+   "counts_by_layer": {
+    "R": {
+     "production_note": 0,
+     "hc_id": 0,
+     "unverified_marker": 0,
+     "human_check_marker": 0,
+     "working_copy_header": 0
+    },
+    "E": {
+     "production_note": 0,
+     "hc_id": 0,
+     "unverified_marker": 0,
+     "human_check_marker": 0,
+     "working_copy_header": 0
+    },
+    "P": {
+     "production_note": 0,
+     "hc_id": 0,
+     "unverified_marker": 0,
+     "human_check_marker": 0,
+     "working_copy_header": 0
+    }
+   },
+   "hits": [],
+   "hit_total": 0,
+   "detail": "reader-visible production residue: '[production:' notes, HC-<n>-<n> ids, '[UNVERIFIED' and '[HUMAN CHECK' markers, the manuscript's working-copy header ('WORKING COPY v…', 'sha256 <hex>'); RELEASE -> FAIL, CANDIDATE -> FLAG (allowed, loudly reported)"
+  },
+  "disclaimer_drafting_notes": {
+   "result": "PASS",
+   "build_mode": "CANDIDATE",
+   "legal_sections_found": [],
+   "counts_by_layer": {
+    "E": {
+     "bracket_placeholder": 0,
+     "blueprint_id": 0,
+     "file_name": 0,
+     "decision_id": 0
+    },
+    "P": {
+     "bracket_placeholder": 0,
+     "blueprint_id": 0,
+     "file_name": 0,
+     "decision_id": 0
+    }
+   },
+   "hits_in_legal_notices": 0,
+   "hits": [],
+   "hit_total": 0,
+   "detail": "internal blueprint IDs (AMC-B<n>, except the metadata form 'Blueprint ID AMC-B<n>'), file names (*.md/.csv/.json/.py/.txt/.docx/.xlsx/.pdf/.zip/.db) and decision IDs (FD-…) printed in the rendered front matter / legal notices; RELEASE -> FAIL, CANDIDATE -> FLAG"
+  },
+  "leftover_bracket_keys": {
+   "result": "PASS",
+   "counts_by_layer": {
+    "R": 0,
+    "E": 0,
+    "P": 0
+   },
+   "hits": [],
+   "hit_total": 0,
+   "detail": "any bracketed key-like token ([R1], [C12.08-01], [B05-12], [L09-01] …) left in the rendered output; FAIL gate in every build mode"
+  },
+  "figure_assets": {
+   "result": "PASS",
+   "build_mode": "CANDIDATE",
+   "captions": 0,
+   "captions_without_image": 0,
+   "missing": [],
+   "epub_images": [],
+   "detail": "every 'Figure N —' caption must have its image (markdown image or <img>) within 3 lines; RELEASE -> FAIL, CANDIDATE -> FLAG"
+  },
+  "internal_identifiers_body": {
+   "result": "PASS",
+   "build_mode": "CANDIDATE",
+   "counts_by_layer": {
+    "E": {
+     "decision_id": 0,
+     "programme_id": 0,
+     "internal_file_name": 0
+    },
+    "P": {
+     "decision_id": 0,
+     "programme_id": 0,
+     "internal_file_name": 0
+    }
+   },
+   "hits": [],
+   "hit_total": 0,
+   "detail": "decision IDs, SWF programme IDs and internal file names in the rendered body; RELEASE -> FAIL, CANDIDATE -> FLAG"
+  },
+  "reader_notes_quality": {
+   "result": "NOTE",
+   "notes_total": 24,
+   "completed_from_candidate_references": [],
+   "possibly_truncated_register_text": [],
+   "notes_reading_hypothetical": [],
+   "removed_without_note": 0,
+   "detail": "note text = register cited_source_as_written; inherited register rows cut at ~160 chars are completed from the candidate's own References entries; rows whose source is 'Hypothetical' but whose level is not NOT_APPLICABLE_* still get a note (the Factory should relabel them NOT_APPLICABLE_ILLUSTRATIVE); citation style is a Founder decision"
+  },
+  "epubcheck_traceability": {
+   "result": "PASS",
+   "fatals": 0,
+   "errors": 0,
+   "warnings": 0,
+   "infos": 0,
+   "tool": "EPUBCheck 5.1.0"
+  },
+  "single_pages_no_bleed": {
+   "result": "PASS",
+   "declared_trim_in": [
+    6.0,
+    9.0
+   ],
+   "declared_bleed": false,
+   "expected_from": {
+    "trim_in": "store default (the book declared no trim): STORE_PRINT_SPEC default_trim_in",
+    "paper": "--paper on the command line (default white)",
+    "bleed": "not declared (no bleed)"
+   },
+   "no_bleed_min_in": 0.25,
+   "tolerance_pt": 0.5,
+   "rule": "every page: single portrait/landscape page as declared, not a spread, no bleed area, no placed image within 0.25 in of an edge; declared bleed refused",
+   "ported_from": "spiderweb_package.py v1.1 interior_trim (both boxes, every page) + interior_margins no-bleed minimum for placed images (lines 103, 347-351, 367)",
+   "pages_measured": 133,
+   "spread_or_rotated_pages": [],
+   "beyond_trim_pages": [],
+   "bleeding_image_pages": [],
+   "counts": {
+    "spread_or_rotated": 0,
+    "beyond_trim": 0,
+    "bleeding_image": 0
+   }
+  },
+  "hardcover_page_range_75_550": {
+   "result": "PASS",
+   "pages": 133
+  },
+  "spine_text_allowed_ge_79": {
+   "result": "PASS",
+   "pages": 133,
+   "detail": "spine text omitted when below 79 pages"
+  },
+  "cover_geometry": {
+   "result": "PASS",
+   "declared_trim_in": [
+    6.0,
+    9.0
+   ],
+   "declared_paper": "white",
+   "tolerance_in": 0.01,
+   "expected_from": {
+    "trim_in": "store default (the book declared no trim): STORE_PRINT_SPEC default_trim_in",
+    "paper": "--paper on the command line (default white)",
+    "bleed_and_spine_factor": "STORE_PRINT_SPEC (held apart from the renderer's SPINE_FACTOR / BLEED)",
+    "interior_pages": "re-measured from the interior PDF file"
+   },
+   "ported_from": "spiderweb_package.py v1.1 check_cover: cover_pdf_valid (line 461) + cover_geometry (lines 462-467)",
+   "pages_in_cover_file": 1,
+   "interior_pages_remeasured": 133,
+   "spine_in": 0.2995,
+   "measured_in": [
+    12.5567,
+    9.25
+   ],
+   "expected_in": [
+    12.5495,
+    9.25
+   ],
+   "delta_in": [
+    0.0072,
+    0.0
+   ],
+   "measured_pt": [
+    904.08,
+    666.0
+   ],
+   "expected_pt": [
+    903.565,
+    666.0
+   ],
+   "formula": "0.125 + 6 + 133 pages x 0.002252 (white) + 6 + 0.125; height 0.125 + 9 + 0.125"
+  },
+  "cover_page_size_rounding": {
+   "result": "NOTE",
+   "measured_pt": [
+    904.07996,
+    666.0
+   ],
+   "formula_pt": [
+    903.564,
+    666.0
+   ],
+   "delta_pt": [
+    0.516,
+    0.0
+   ],
+   "delta_in": [
+    0.00717,
+    0.0
+   ],
+   "cause": "Chromium's print path quantises the paper size: the measured width 904.0800 pt = 3767.00/300 in, i.e. a whole 1/300-inch device unit, after an apparent whole-point rounding of the requested 903.5640 pt (observed on both packages: 899.51 -> 900.00 pt; 901.45 -> 900.96 pt). Chromium-internal; mechanism not verified beyond these measurements",
+   "consequence": "KDP states no tolerance on the pages read 2026-11-05; the placeholder cover proves the layout geometry only — the final cover art must be produced at the exact formula size (width_in x height_in above) by the cover tool, or KDP's template used; NOTE, not a defect of the interior or the formula"
+  },
+  "series_position_guard": {
+   "result": "PASS",
+   "hits": {
+    "title": [],
+    "cover_html": [],
+    "title_page_html": [],
+    "opf_series_markup": [],
+    "candidate_header_block": []
+   },
+   "detail": "no Book/Volume N in title, cover or title page; no 'Book N of' in the candidate's header block (first 60 lines, printed on the interior); no belongs-to-collection/group-position/calibre:series in the OPF. A candidate_header_block hit is a Factory text fix — the pipeline never edits the candidate"
+  },
+  "reader_facing_book_n_mentions": {
+   "result": "NOTE",
+   "count": 0,
+   "distinct": {},
+   "detail": "blueprint identity per the ruling (e.g. Book 12 = blueprint AMC-B12); where reader-facing text means a RELEASE position the Founder decides the wording; the pipeline never renumbers"
+  },
+  "cover_dpi_cmyk": {
+   "result": "UNAVAILABLE",
+   "detail": "vector/text cover rendered by Chromium (RGB); KDP's 300 DPI / CMYK image rule is checkable only on raster artwork, none is embedded"
+  },
+  "kindle_cover_image": {
+   "result": "PASS",
+   "format": "JPEG",
+   "mode": "RGB",
+   "size": [
+    1600,
+    2560
+   ],
+   "detail": "KDP e-book cover ideal 1600 x 2560 px, JPEG, RGB (KDP spec snapshot 2026-11-05)"
+  },
+  "production_artifacts": {
+   "result": "FLAG",
+   "build_mode": "CANDIDATE",
+   "by_category": {
+    "blueprint_id": 1,
+    "draft_or_editorial_label": 8,
+    "internal_source_claim_or_decision_id": 3,
+    "placeholder_text": 1
+   },
+   "by_output": {
+    "interior_pdf": 7,
+    "cover_pdf": 6
+   },
+   "hit_total": 13,
+   "hits": [
+    {
+     "where": "interior_pdf",
+     "category": "blueprint_id",
+     "match": "Blueprint ID",
+     "context": "lishing pipeline from one named candidate version. Not published. Not approved. Blueprint ID NOT SUPPLIED � Publication sequence: UNASSIGNED (assigned o"
+    },
+    {
+     "where": "interior_pdf",
+     "category": "draft_or_editorial_label",
+     "match": "WORKING TITLE",
+     "context": "Synthetic Control Manuscript Fixture Author WORKING TITLE -- AI-DRAFTED UNAPPROVED EDITORIAL CANDIDATE -- NOT FOR DIS"
+    },
+    {
+     "where": "interior_pdf",
+     "category": "draft_or_editorial_label",
+     "match": "AI-DRAFTED",
+     "context": "Synthetic Control Manuscript Fixture Author WORKING TITLE -- AI-DRAFTED UNAPPROVED EDITORIAL CANDIDATE -- NOT FOR DISTRIBUTION Prod"
+    },
+    {
+     "where": "interior_pdf",
+     "category": "draft_or_editorial_label",
+     "match": "UNAPPROVED",
+     "context": "Synthetic Control Manuscript Fixture Author WORKING TITLE -- AI-DRAFTED UNAPPROVED EDITORIAL CANDIDATE -- NOT FOR DISTRIBUTION Production pack"
+    },
+    {
+     "where": "interior_pdf",
+     "category": "draft_or_editorial_label",
+     "match": "NOT FOR DISTRIBUTION",
+     "context": "pt Fixture Author WORKING TITLE -- AI-DRAFTED UNAPPROVED EDITORIAL CANDIDATE -- NOT FOR DISTRIBUTION Production package built by the Spider Web publishing pipel"
+    },
+    {
+     "where": "interior_pdf",
+     "category": "internal_source_claim_or_decision_id",
+     "match": "Publication sequence",
+     "context": "med candidate version. Not published. Not approved. Blueprint ID NOT SUPPLIED � Publication sequence: UNASSIGNED (assigned only when the title passes every gate"
+    },
+    {
+     "where": "interior_pdf",
+     "category": "internal_source_claim_or_decision_id",
+     "match": "UNASSIGNED",
+     "context": " Not published. Not approved. Blueprint ID NOT SUPPLIED � Publication sequence: UNASSIGNED (assigned only when the title passes every gate, including "
+    },
+    {
+     "where": "cover_pdf",
+     "category": "draft_or_editorial_label",
+     "match": "WORKING TITLE",
+     "context": "WORKING TITLE -- AI-DRAFTED UNAPPROVED EDITORIAL CANDIDATE. Back-cover co"
+    },
+    {
+     "where": "cover_pdf",
+     "category": "draft_or_editorial_label",
+     "match": "AI-DRAFTED",
+     "context": "WORKING TITLE -- AI-DRAFTED UNAPPROVED EDITORIAL CANDIDATE. Back-cover copy is a placeh"
+    },
+    {
+     "where": "cover_pdf",
+     "category": "draft_or_editorial_label",
+     "match": "UNAPPROVED",
+     "context": "WORKING TITLE -- AI-DRAFTED UNAPPROVED EDITORIAL CANDIDATE. Back-cover copy is a placeholder; no c"
+    },
+    {
+     "where": "cover_pdf",
+     "category": "draft_or_editorial_label",
+     "match": "NOT FOR DISTRIBUTION",
+     "context": "995 in Synthetic Control Manuscript Synthetic Control Manuscript Fixture Author NOT FOR DISTRIBUTION "
+    },
+    {
+     "where": "cover_pdf",
+     "category": "placeholder_text",
+     "match": "copy is a placeholder",
+     "context": "WORKING TITLE -- AI-DRAFTED UNAPPROVED EDITORIAL CANDIDATE. Back-cover copy is a placeholder; no claim here is approved. candidate sha256 253c804adab827"
+    },
+    {
+     "where": "cover_pdf",
+     "category": "internal_source_claim_or_decision_id",
+     "match": "candidate sha256",
+     "context": "ITORIAL CANDIDATE. Back-cover copy is a placeholder; no claim here is approved. candidate sha256 253c804adab827b8 � interior 133 pages � spine 0.2995 in Syn"
+    }
+   ],
+   "allowlist": [
+    {
+     "category": "internal_path_or_file",
+     "regex": "https?://\\S+",
+     "reason": "URLs printed in references / notes are reader-facing citations (a file name inside a URL is part of the citation)"
+    },
+    {
+     "category": "internal_path_or_file",
+     "regex": "\\bdoi:\\s*\\S+|\\b10\\.\\d{4,9}/\\S+",
+     "reason": "DOIs are reader-facing citations"
+    },
+    {
+     "category": "*",
+     "regex": "\\bAI MONEY CODE(?:™)?",
+     "reason": "the series name is reader-facing"
+    }
+   ],
+   "inspected": {
+    "epub_documents": [
+     "EPUB/content.opf",
+     "EPUB/nav.xhtml",
+     "EPUB/text/ch001.xhtml",
+     "EPUB/text/ch002.xhtml",
+     "EPUB/text/ch003.xhtml",
+     "EPUB/text/ch004.xhtml",
+     "EPUB/text/ch005.xhtml",
+     "EPUB/text/ch006.xhtml",
+     "EPUB/text/ch007.xhtml",
+     "EPUB/text/ch008.xhtml",
+     "EPUB/text/ch009.xhtml",
+     "EPUB/text/ch010.xhtml",
+     "EPUB/text/ch011.xhtml",
+     "EPUB/text/ch012.xhtml",
+     "EPUB/text/ch013.xhtml",
+     "EPUB/text/title_page.xhtml",
+     "EPUB/toc.ncx"
+    ],
+    "interior_pdf_chars": 288182,
+    "cover_pdf_chars": 288
+   },
+   "detail": "generalised production-artifact gate on the FINAL rendered EPUB (all documents incl. title page, nav, OPF), interior PDF and cover PDF; no front-matter exemption; RELEASE -> FAIL, CANDIDATE -> FLAG"
+  },
+  "active_content": {
+   "result": "PASS",
+   "hits": [],
+   "hit_total": 0,
+   "detail": "no script, event handler, embedded object or script URL in any EPUB document (both modes)"
+  },
+  "manuscript_version": {
+   "result": "NOTE",
+   "detail": "NOT MEASURED: no --release-db given"
+  },
+  "rights_clearance": {
+   "result": "NOTE",
+   "detail": "NOT MEASURED: no --release-db given"
+  },
+  "cover_asset_approval": {
+   "result": "NOTE",
+   "detail": "NOT MEASURED: no --release-db given"
+  },
+  "human_review_signatures": {
+   "result": "NOTE",
+   "detail": "NOT MEASURED: no --release-db given"
+  },
+  "no_placeholder_author": {
+   "result": "PASS",
+   "hits": [],
+   "detail": "regex PLACEHOLDER\\s+AUTHOR (case-insensitive) over every produced file (text, EPUB members, PDF text)",
+   "final_pass_over_complete_package": "PASS"
+  }
+ },
+ "outputs": {
+  "reader_edition_source_md": {
+   "path": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\fixture_epub_clean_probe_1\\TRIM_LINK\\out\\BLOCKED_NOT_FOR_UPLOAD\\UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_vx_253c804adab8_READER_EDITION_SOURCE.md",
+   "sha256": "bc4c465c40da161d0d80998b8c14cdda188bb502af2d52dcd5d7007c746ca25d",
+   "note": "derived render input (not a manuscript version); bound to candidate_sha256"
+  },
+  "epub": {
+   "path": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\fixture_epub_clean_probe_1\\TRIM_LINK\\out\\BLOCKED_NOT_FOR_UPLOAD\\UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_vx_253c804adab8.epub",
+   "sha256": "945fdaa952ba47d8a13099dfa080aa470542c63241d1fc2b76adf7ee42f29c6d",
+   "bytes": 58682,
+   "format": "EPUB3 (pandoc 3.1.3, nav document)",
+   "kdp_epub_version_requirement": "NOT STATED on the KDP pages read 2026-11-05"
+  },
+  "interior_pdf": {
+   "path": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\fixture_epub_clean_probe_1\\TRIM_LINK\\out\\BLOCKED_NOT_FOR_UPLOAD\\UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_vx_253c804adab8_INTERIOR_6x9.pdf",
+   "sha256": "8d483f31ac3a94625e6ad9320e7c1a1c59baa88e83b26ee8fdd50ad0ccbaf384",
+   "bytes": 574853,
+   "pages": 133,
+   "page_size_pt": [
+    432.0,
+    648.0
+   ]
+  },
+  "traceability_epub": {
+   "path": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\fixture_epub_clean_probe_1\\TRIM_LINK\\out\\BLOCKED_NOT_FOR_UPLOAD\\UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_vx_253c804adab8_TRACEABILITY.epub",
+   "sha256": "e0c46f9c6c31c3ab3ae1a2ff8a228bffb116216735a450f796a6510051894b5e",
+   "bytes": 56375,
+   "note": "editorial traceability only; never for upload"
+  },
+  "traceability_interior_pdf": {
+   "path": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\fixture_epub_clean_probe_1\\TRIM_LINK\\out\\BLOCKED_NOT_FOR_UPLOAD\\UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_vx_253c804adab8_TRACEABILITY_INTERIOR_6x9.pdf",
+   "sha256": "7239c36966a11e8327ad97de4436620e416ef7883a7fe38dcddb092055fc798b",
+   "bytes": 562090,
+   "pages": 130,
+   "note": "editorial traceability only; never for upload"
+  },
+  "paperback_cover_pdf": {
+   "path": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\fixture_epub_clean_probe_1\\TRIM_LINK\\out\\BLOCKED_NOT_FOR_UPLOAD\\UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_vx_253c804adab8_PAPERBACK_COVER_133pp_white.pdf",
+   "sha256": "a78338b8831a05c2e0fe23cde6e9c38d0dc481034581979512e2180d32a9ec4b",
+   "bytes": 47646,
+   "pages_in_file": 1,
+   "size_pt": [
+    904.07996,
+    666.0
+   ],
+   "spine_in": 0.2995,
+   "width_in": 12.5495,
+   "height_in": 9.25,
+   "formula": "0.125 + 6 + 133 x 0.002252 + 6 + 0.125; height 0.125 + 9 + 0.125",
+   "bound_to_interior_sha256": "8d483f31ac3a94625e6ad9320e7c1a1c59baa88e83b26ee8fdd50ad0ccbaf384"
+  },
+  "hardcover_cover_pdf": {
+   "result": "UNAVAILABLE",
+   "detail": "hardcover spine factor NOT STATED on the KDP pages read 2026-11-05; use KDP's cover calculator/template; not produced"
+  },
+  "kdp_upload_checklist_md": {
+   "path": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\fixture_epub_clean_probe_1\\TRIM_LINK\\out\\BLOCKED_NOT_FOR_UPLOAD\\UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_vx_253c804adab8_KDP_UPLOAD_CHECKLIST.md",
+   "sha256": "201f25cc311eb10d220bfeda28f12273aa2d4a675dc3a2bbb0a8d4756c56c571"
+  },
+  "metadata_json": {
+   "path": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\fixture_epub_clean_probe_1\\TRIM_LINK\\out\\BLOCKED_NOT_FOR_UPLOAD\\UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_vx_253c804adab8_METADATA.json",
+   "sha256": "c1a458b6a4029df569dcae8fe85c55b7b11cf0c3878b0d5228190d7389a583b5"
+  },
+  "kindle_cover_jpg": {
+   "path": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\fixture_epub_clean_probe_1\\TRIM_LINK\\out\\BLOCKED_NOT_FOR_UPLOAD\\UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_vx_253c804adab8_KINDLE_COVER_CANDIDATE_IMAGE_UNAPPROVED.jpg",
+   "sha256": "e0f3fd7bb7c47e690aba1d554ec19e981c638ff502ff38dd5b3e07543c197ded",
+   "source": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\control_arm\\fixtures\\covers\\pipe_fx_kindle_cover_1600x2560.jpg",
+   "source_sha256": "e0f3fd7bb7c47e690aba1d554ec19e981c638ff502ff38dd5b3e07543c197ded",
+   "format": "JPEG",
+   "mode": "RGB",
+   "size": [
+    1600,
+    2560
+   ],
+   "status": "UNAPPROVED CANDIDATE cover image (art enlarged from a 756x1024 proof; not native high-res)"
+  }
+ },
+ "never": "no upload, no KDP account action; the package is for Founder review",
+ "label": "UNAPPROVED CANDIDATE",
+ "engine_file": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\engine\\publish_pipeline_v1.8.2_livegates.py",
+ "engine_sha256": "977c5173d5f3dca960bc3f793d92eda953173e9dd304b711850d39602f14a02a",
+ "identifiers": {
+  "canonical_blueprint_id": "NOT SUPPLIED",
+  "publication_sequence_number": "UNASSIGNED",
+  "series_volume_number": "PLACEHOLDER (set at Founder release)",
+  "rule": "Founder ruling 2026-11-05 17:04Z: no series position printed or set until the title passes every gate"
+ },
+ "db_figures_at_render": "NOT MEASURED (no --db given)",
+ "print_declaration": {
+  "trim_in": [
+   6.0,
+   9.0
+  ],
+  "paper": "white",
+  "bleed": false,
+  "source": {
+   "trim_in": "store default (the book declared no trim): STORE_PRINT_SPEC default_trim_in",
+   "paper": "--paper on the command line (default white)",
+   "bleed": "not declared (no bleed)"
+  },
+  "notes": [],
+  "book_profile": null,
+  "rule": "EXPECTED for trim_size / single_pages_no_bleed / cover_geometry; never derived from the renderer or a produced file"
+ },
+ "reader_edition": {
+  "register": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\control_arm\\fixtures\\B_PASS\\pipe_fx_register.csv",
+  "register_sha256": "a7051f46dd6dad74f7665c7e508baa1cacbbdb6c1dd94da0dec790926b59a448",
+  "notes_total": 24,
+  "removed_without_note_count": 0,
+  "dropped_sections": [],
+  "comments_removed": 0,
+  "markers_removed_outside_comments": 0,
+  "keys_left_in_reader_markdown": [],
+  "markers_left_in_reader_markdown": 0,
+  "unresolved_keys": [],
+  "duplicate_title_block_removed": []
+ },
+ "preflight": {
+  "overall": "FAILED — CANDIDATE — NOT FOR RELEASE: FAIL",
+  "release_status": "FAILED",
+  "exit_code": 1,
+  "build_mode": "CANDIDATE",
+  "pass": 24,
+  "fail": [
+   "trim_size"
+  ],
+  "unavailable": [
+   "kindle_previewer",
+   "cover_dpi_cmyk"
+  ],
+  "notes": [
+   "reader_notes_quality",
+   "cover_page_size_rounding",
+   "reader_facing_book_n_mentions",
+   "manuscript_version",
+   "rights_clearance",
+   "cover_asset_approval",
+   "human_review_signatures"
+  ],
+  "release_blockers": [
+   "production_artifacts"
+  ],
+  "mandatory_gates": [
+   "active_content",
+   "author_identity",
+   "cover_asset_approval",
+   "cover_geometry",
+   "disclaimer_drafting_notes",
+   "epub3_nav_document",
+   "epubcheck",
+   "epubcheck_traceability",
+   "figure_assets",
+   "fonts_embedded",
+   "hardcover_page_range_75_550",
+   "human_review_signatures",
+   "internal_identifiers_body",
+   "kindle_cover_image",
+   "leftover_bracket_keys",
+   "manuscript_version",
+   "no_placeholder_author",
+   "page_count_band",
+   "production_artifacts",
+   "production_residue",
+   "reader_numbering",
+   "reader_text_clean",
+   "rights_clearance",
+   "series_numbering",
+   "series_position_guard",
+   "single_pages_no_bleed",
+   "spine_text_allowed_ge_79",
+   "trim_size",
+   "working_title_guard"
+  ],
+  "mandatory_not_pass": {},
+  "manual_checks_unavailable": [
+   "kindle_previewer",
+   "cover_dpi_cmyk"
+  ],
+  "outputs_folder": "BLOCKED_NOT_FOR_UPLOAD",
+  "rule": "v1.7.1: in RELEASE mode every mandatory gate must be PASS or the release is BLOCKED (exit 3, outputs under BLOCKED_NOT_FOR_UPLOAD); RELEASE-READY is not an approval or an upload; UNAVAILABLE is never PASS; a NOTE never changes the result; a FLAG is a RELEASE BLOCKER allowed only in a CANDIDATE build; a CANDIDATE is never a release; v1.8.1: a CANDIDATE build with a FAILed check is FAILED (exit 1, outputs under BLOCKED_NOT_FOR_UPLOAD)"
+ }
+}

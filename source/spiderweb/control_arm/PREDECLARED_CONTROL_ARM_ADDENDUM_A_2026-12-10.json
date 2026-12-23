@@ -1,0 +1,38 @@
+{
+ "title": "ADDENDUM A to PREDECLARED_CONTROL_ARM_2026-12-10.json - written after CA_RUN_001 showed DEAD_CONTROL gates and BEFORE CA_RUN_002",
+ "reason": "CA_RUN_001 found function-backed gates that no test of the three-suite battery protected. A fourth suite, tests/test_gate_units_v181.py (U01-U07), calls each gate function directly with a planted defect (must FAIL) and a clean input (must PASS). This TIGHTENS the battery; no verdict rule changes. CA_RUN_001 stays on record with its DEAD verdicts.",
+ "battery_add": {
+  "units": "tests/test_gate_units_v181.py (U01-U07)"
+ },
+ "runner": "tests/unittest_counting_runner_v2.py for every suite in CA_RUN_002 (v2 differs from v1 only in recording a class-level error as an ERROR row instead of crashing)",
+ "designated_tests_override": {
+  "epub3_nav_document": [
+   "U01"
+  ],
+  "fonts_embedded": [
+   "U02"
+  ],
+  "reader_text_clean": [
+   "U03"
+  ],
+  "production_residue": [
+   "U04"
+  ],
+  "figure_assets": [
+   "U05"
+  ],
+  "internal_identifiers_body": [
+   "U06"
+  ],
+  "no_placeholder_author": [
+   "U07"
+  ]
+ },
+ "still_ANY": [
+  "trim_size",
+  "cover_geometry",
+  "single_pages_no_bleed",
+  "disclaimer_drafting_notes"
+ ],
+ "note": "trim_size, cover_geometry and single_pages_no_bleed are written inline in build() (no function to call) and measure the engine's OWN rendering; no input can make them fail end to end, so a DEAD verdict there is expected and is reported, not hidden."
+}

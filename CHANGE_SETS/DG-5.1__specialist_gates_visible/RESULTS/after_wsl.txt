@@ -1,0 +1,2 @@
+# DG-5.1 after on wsl | tree T_a51 | exit 0 | 3 s
+DG-5.1 | RESULT test_dg51_specialist_gates.py: {"PASS": 6}; not passing: []

@@ -1,0 +1,15 @@
+--- a/tests/test_failclosed_e2e_v182.py
++++ b/tests/test_failclosed_e2e_v182.py
+@@ -12,9 +12,10 @@
+ import concurrent.futures as cf, hashlib, json, os, subprocess, sys, unittest
+ from pathlib import Path
+ 
+-ENG = Path(r"C:\Users\user\Downloads\_SPIDERWEB_ENGINE_2026-12-10")
++import tempfile
++ENG = Path(__file__).resolve().parent.parent
+ PP = Path(os.environ.get("PP_PATH", ENG / "engine" / "publish_pipeline_v1.8.2_livegates.py"))
+-WORK = Path(os.environ.get("CA_WORK", ENG / "CA" / f"e2e_{os.getpid()}"))
++WORK = Path(os.environ.get("CA_WORK", Path(tempfile.gettempdir()) / f"spw_e2e_{os.getpid()}"))
+ FX = ENG / "control_arm" / "fixtures"
+ FX2 = ENG / "control_arm" / "fixtures_v182"   # v182
+ NAME = "pipe_fx_manuscript.md"

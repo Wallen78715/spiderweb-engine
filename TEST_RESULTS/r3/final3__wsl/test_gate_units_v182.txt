@@ -1,0 +1,14 @@
+exit 1
+TOTALS {"collected": 10, "PASS": 5, "ERROR": 4, "FAIL": 1}
+  PASS         asserts=  12 test_U01_epub_nav_check 
+  ERROR        asserts=   0 test_U02_pdf_fonts_embedded ModuleNotFoundError: No module named 'pypdf'
+  FAIL         asserts=   5 test_U03_reader_text_clean AssertionError: 'UNAVAILABLE' != 'PASS'
+- UNAVAILABLE
++ PASS
+  PASS         asserts=  12 test_U04_production_residue 
+  PASS         asserts=   8 test_U05_figure_assets 
+  PASS         asserts=   8 test_U06_internal_identifiers_body 
+  PASS         asserts=   8 test_U07_placeholder_author_scan 
+  ERROR        asserts=   0 test_U08_trim_size ModuleNotFoundError: No module named 'pypdf'
+  ERROR        asserts=   0 test_U09_single_pages_no_bleed ModuleNotFoundError: No module named 'pypdf'
+  ERROR        asserts=   0 test_U10_cover_geometry ModuleNotFoundError: No module named 'pypdf'

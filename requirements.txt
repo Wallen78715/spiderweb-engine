@@ -1,0 +1,19 @@
+# requirements.txt -- SPIDERWEB (pinned; plain text; install with:  python -m pip install -r requirements.txt   (NEEDS THE NETWORK))
+#
+# Source of the pins. The zone's recovered environment runtime/venv315 holds exactly these dist-info folders (their NAMES were read; that environment was never run):
+#   greenlet-3.5.6   pillow-13.0.0   pip-26.2.2   playwright-1.65.3   pypdf-7.3.1        (its pyvenv.cfg: version = 3.15.2, include-system-site-packages = false)
+# The browser build that goes with playwright 1.65.3 sits next to it as runtime/ms-playwright/chromium_headless_shell-1255 (folder name read). It is NOT a pip package:
+# fetch it with   python -m playwright install chromium   (NEEDS THE NETWORK).
+#
+# Build engine (engine/publish_pipeline_v1.8.1_failclosed.py and v1.8.2): playwright (renders every PDF), pypdf (page counts, fonts), Pillow.
+playwright==1.65.3
+greenlet==3.5.6
+pypdf==7.3.1
+pillow==13.0.0
+#
+# Package verifier (engine/spiderweb_package.py, launched by spiderweb.cmd), the control-arm instruments and samples/spw_fixtures.py: PyMuPDF + Pillow.
+# PyMuPDF is NOT in runtime/venv315 (that venv could not run the verifier). The pin below is the version found in C:\Python315 on the build host (2026-12-12), the
+# interpreter that the verifier suites were run with: MEASURED there, not READ from the zone.
+PyMuPDF==1.28.2
+#
+# pip-26.2.2 is the venv's own installer, not a dependency. On the build host the interpreter that ran the verifier held pypdf 7.2.0 (not 7.3.1): see DEPENDENCIES.md.

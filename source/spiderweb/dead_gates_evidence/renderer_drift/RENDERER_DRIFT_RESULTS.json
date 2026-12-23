@@ -1,0 +1,622 @@
+{
+ "sources": {
+  "v181": {
+   "path": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\engine\\publish_pipeline_v1.8.1_failclosed.py",
+   "sha256": "1b47b7b6f69466b06b85b588602255c8ce23195038458b49c0da36907f572c88"
+  },
+  "v182": {
+   "path": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\engine\\publish_pipeline_v1.8.2_livegates.py",
+   "sha256": "977c5173d5f3dca960bc3f793d92eda953173e9dd304b711850d39602f14a02a"
+  }
+ },
+ "rows": [
+  {
+   "engine": "v181",
+   "drift": "RD0_none",
+   "models": "unchanged copy (control: all three gates must PASS)",
+   "engine_copy": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\renderer_drift\\engines\\v181_RD0_none.py",
+   "engine_copy_sha256": "1b47b7b6f69466b06b85b588602255c8ce23195038458b49c0da36907f572c88",
+   "exit": 0,
+   "trim_size": "PASS",
+   "single_pages_no_bleed": "PASS",
+   "cover_geometry": "PASS",
+   "trim_detail": "first pages [(432.0, 648.0), (432.0, 648.0), (432.0, 648.0)] pt (6x9 in = 432x648 pt)",
+   "cover_detail": {
+    "measured_pt": [
+     902.88,
+     666.0
+    ],
+    "expected_pt": [
+     903.4056,
+     666.0
+    ],
+    "delta_in": null
+   },
+   "single_detail": "one page per PDF page at trim size; no bleed (no bleeding images)",
+   "fail": [],
+   "stderr_tail": ""
+  },
+  {
+   "engine": "v181",
+   "drift": "RD1_cover_for_wrong_page_count",
+   "models": "the cover renderer is handed a page count 40 too high (a stale cover)",
+   "engine_copy": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\renderer_drift\\engines\\v181_RD1_cover_for_wrong_page_count.py",
+   "engine_copy_sha256": "ab3e8493ae28b7ac41fdc693e53e272f618c2803e79915d114c3b7de545b1d39",
+   "exit": 0,
+   "trim_size": "PASS",
+   "single_pages_no_bleed": "PASS",
+   "cover_geometry": "PASS",
+   "trim_detail": "first pages [(432.0, 648.0), (432.0, 648.0), (432.0, 648.0)] pt (6x9 in = 432x648 pt)",
+   "cover_detail": {
+    "measured_pt": [
+     910.07996,
+     666.0
+    ],
+    "expected_pt": [
+     909.8856,
+     666.0
+    ],
+    "delta_in": null
+   },
+   "single_detail": "one page per PDF page at trim size; no bleed (no bleeding images)",
+   "fail": [],
+   "stderr_tail": ""
+  },
+  {
+   "engine": "v181",
+   "drift": "RD2_renderer_spine_factor_drift",
+   "models": "the renderer's white spine factor drifts to the cream value",
+   "engine_copy": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\renderer_drift\\engines\\v181_RD2_renderer_spine_factor_drift.py",
+   "engine_copy_sha256": "a8e6be165edf49b08e0b95d15ada2433e803071c199864421d416e633b3a0bf3",
+   "exit": 0,
+   "trim_size": "PASS",
+   "single_pages_no_bleed": "PASS",
+   "cover_geometry": "PASS",
+   "trim_detail": "first pages [(432.0, 648.0), (432.0, 648.0), (432.0, 648.0)] pt (6x9 in = 432x648 pt)",
+   "cover_detail": {
+    "measured_pt": [
+     906.0,
+     666.0
+    ],
+    "expected_pt": [
+     905.76,
+     666.0
+    ],
+    "delta_in": null
+   },
+   "single_detail": "one page per PDF page at trim size; no bleed (no bleeding images)",
+   "fail": [],
+   "stderr_tail": ""
+  },
+  {
+   "engine": "v181",
+   "drift": "RD3_cover_without_bleed",
+   "models": "the cover is rendered with no bleed",
+   "engine_copy": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\renderer_drift\\engines\\v181_RD3_cover_without_bleed.py",
+   "engine_copy_sha256": "de93e6ca68865718e8034dd0b4796aad7c3241a2999330283446e29cd24a0c23",
+   "exit": 1,
+   "trim_size": "PASS",
+   "single_pages_no_bleed": "PASS",
+   "cover_geometry": "FAIL",
+   "trim_detail": "first pages [(432.0, 648.0), (432.0, 648.0), (432.0, 648.0)] pt (6x9 in = 432x648 pt)",
+   "cover_detail": {
+    "measured_pt": [
+     884.88,
+     648.0
+    ],
+    "expected_pt": [
+     885.4056,
+     648
+    ],
+    "delta_in": null
+   },
+   "single_detail": "one page per PDF page at trim size; no bleed (no bleeding images)",
+   "fail": [
+    "cover_geometry"
+   ],
+   "stderr_tail": ""
+  },
+  {
+   "engine": "v181",
+   "drift": "RD4_interior_at_bleed_size",
+   "models": "every interior page rendered at bleed size 6.125 x 9.25 in",
+   "engine_copy": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\renderer_drift\\engines\\v181_RD4_interior_at_bleed_size.py",
+   "engine_copy_sha256": "1725b2afa0e6727aa595be76e5333ccec33cdd95fafc1aa94a9c1472be3e0114",
+   "exit": 1,
+   "trim_size": "FAIL",
+   "single_pages_no_bleed": "PASS",
+   "cover_geometry": "PASS",
+   "trim_detail": "first pages [(440.88, 666.0), (440.88, 666.0), (440.88, 666.0)] pt (6x9 in = 432x648 pt)",
+   "cover_detail": {
+    "measured_pt": [
+     901.91998,
+     666.0
+    ],
+    "expected_pt": [
+     901.944,
+     666.0
+    ],
+    "delta_in": null
+   },
+   "single_detail": "one page per PDF page at trim size; no bleed (no bleeding images)",
+   "fail": [
+    "trim_size"
+   ],
+   "stderr_tail": ""
+  },
+  {
+   "engine": "v181",
+   "drift": "RD5_one_page_of_another_size_after_page_3",
+   "models": "input-driven (manuscript raw HTML); engine unchanged",
+   "engine_copy": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\engine\\publish_pipeline_v1.8.1_failclosed.py",
+   "engine_copy_sha256": "1b47b7b6f69466b06b85b588602255c8ce23195038458b49c0da36907f572c88",
+   "exit": 0,
+   "trim_size": "PASS",
+   "single_pages_no_bleed": "PASS",
+   "cover_geometry": "PASS",
+   "trim_detail": "first pages [(432.0, 648.0), (432.0, 648.0), (432.0, 648.0)] pt (6x9 in = 432x648 pt)",
+   "cover_detail": {
+    "measured_pt": [
+     904.07996,
+     666.0
+    ],
+    "expected_pt": [
+     903.564,
+     666.0
+    ],
+    "delta_in": null
+   },
+   "single_detail": "one page per PDF page at trim size; no bleed (no bleeding images)",
+   "fail": [],
+   "stderr_tail": ""
+  },
+  {
+   "engine": "v181",
+   "drift": "RD6_bleeding_image",
+   "models": "input-driven (manuscript raw HTML); engine unchanged",
+   "engine_copy": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\engine\\publish_pipeline_v1.8.1_failclosed.py",
+   "engine_copy_sha256": "1b47b7b6f69466b06b85b588602255c8ce23195038458b49c0da36907f572c88",
+   "exit": 0,
+   "trim_size": "PASS",
+   "single_pages_no_bleed": "PASS",
+   "cover_geometry": "PASS",
+   "trim_detail": "first pages [(432.0, 648.0), (432.0, 648.0), (432.0, 648.0)] pt (6x9 in = 432x648 pt)",
+   "cover_detail": {
+    "measured_pt": [
+     902.88,
+     666.0
+    ],
+    "expected_pt": [
+     903.4056,
+     666.0
+    ],
+    "delta_in": null
+   },
+   "single_detail": "one page per PDF page at trim size; no bleed (no bleeding images)",
+   "fail": [],
+   "stderr_tail": ""
+  },
+  {
+   "engine": "v182",
+   "drift": "RD0_none",
+   "models": "unchanged copy (control: all three gates must PASS)",
+   "engine_copy": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\renderer_drift\\engines\\v182_RD0_none.py",
+   "engine_copy_sha256": "977c5173d5f3dca960bc3f793d92eda953173e9dd304b711850d39602f14a02a",
+   "exit": 0,
+   "trim_size": "PASS",
+   "single_pages_no_bleed": "PASS",
+   "cover_geometry": "PASS",
+   "trim_detail": null,
+   "cover_detail": {
+    "measured_pt": [
+     902.88,
+     666.0
+    ],
+    "expected_pt": [
+     903.403,
+     666.0
+    ],
+    "delta_in": [
+     -0.0073,
+     0.0
+    ]
+   },
+   "single_detail": {
+    "spread_or_rotated": 0,
+    "beyond_trim": 0,
+    "bleeding_image": 0
+   },
+   "fail": [],
+   "stderr_tail": ""
+  },
+  {
+   "engine": "v182",
+   "drift": "RD1_cover_for_wrong_page_count",
+   "models": "the cover renderer is handed a page count 40 too high (a stale cover)",
+   "engine_copy": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\renderer_drift\\engines\\v182_RD1_cover_for_wrong_page_count.py",
+   "engine_copy_sha256": "39415d8f914e9053d3e58592481f6a4887ff6687862bfa00fb04c1e011a130a1",
+   "exit": 1,
+   "trim_size": "PASS",
+   "single_pages_no_bleed": "PASS",
+   "cover_geometry": "FAIL",
+   "trim_detail": null,
+   "cover_detail": {
+    "measured_pt": [
+     910.08,
+     666.0
+    ],
+    "expected_pt": [
+     903.403,
+     666.0
+    ],
+    "delta_in": [
+     0.0927,
+     0.0
+    ]
+   },
+   "single_detail": {
+    "spread_or_rotated": 0,
+    "beyond_trim": 0,
+    "bleeding_image": 0
+   },
+   "fail": [
+    "cover_geometry"
+   ],
+   "stderr_tail": ""
+  },
+  {
+   "engine": "v182",
+   "drift": "RD2_renderer_spine_factor_drift",
+   "models": "the renderer's white spine factor drifts to the cream value",
+   "engine_copy": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\renderer_drift\\engines\\v182_RD2_renderer_spine_factor_drift.py",
+   "engine_copy_sha256": "fdd0ad8d4528daa9da10aa78d0e17c827587a154b379b4fa9f43acfbb5e7f184",
+   "exit": 1,
+   "trim_size": "PASS",
+   "single_pages_no_bleed": "PASS",
+   "cover_geometry": "FAIL",
+   "trim_detail": null,
+   "cover_detail": {
+    "measured_pt": [
+     906.0,
+     666.0
+    ],
+    "expected_pt": [
+     903.403,
+     666.0
+    ],
+    "delta_in": [
+     0.0361,
+     0.0
+    ]
+   },
+   "single_detail": {
+    "spread_or_rotated": 0,
+    "beyond_trim": 0,
+    "bleeding_image": 0
+   },
+   "fail": [
+    "cover_geometry"
+   ],
+   "stderr_tail": ""
+  },
+  {
+   "engine": "v182",
+   "drift": "RD3_cover_without_bleed",
+   "models": "the cover is rendered with no bleed",
+   "engine_copy": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\renderer_drift\\engines\\v182_RD3_cover_without_bleed.py",
+   "engine_copy_sha256": "b81708bb5cbaa55e97a46980b6d242ae27617825ef5a4a323a055e37f896f317",
+   "exit": 1,
+   "trim_size": "PASS",
+   "single_pages_no_bleed": "PASS",
+   "cover_geometry": "FAIL",
+   "trim_detail": null,
+   "cover_detail": {
+    "measured_pt": [
+     884.88,
+     648.0
+    ],
+    "expected_pt": [
+     903.403,
+     666.0
+    ],
+    "delta_in": [
+     -0.2573,
+     -0.25
+    ]
+   },
+   "single_detail": {
+    "spread_or_rotated": 0,
+    "beyond_trim": 0,
+    "bleeding_image": 0
+   },
+   "fail": [
+    "cover_geometry"
+   ],
+   "stderr_tail": ""
+  },
+  {
+   "engine": "v182",
+   "drift": "RD4_interior_at_bleed_size",
+   "models": "every interior page rendered at bleed size 6.125 x 9.25 in",
+   "engine_copy": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\renderer_drift\\engines\\v182_RD4_interior_at_bleed_size.py",
+   "engine_copy_sha256": "dee241e5cc2f1dd5d17397e7d9ec4c5db1c0cae5c42187607e0dfc3d5cc75abf",
+   "exit": 1,
+   "trim_size": "FAIL",
+   "single_pages_no_bleed": "FAIL",
+   "cover_geometry": "PASS",
+   "trim_detail": [
+    {
+     "page": 1,
+     "box": "media",
+     "pt": [
+      440.88,
+      666.0
+     ]
+    },
+    {
+     "page": 1,
+     "box": "trim",
+     "pt": [
+      440.88,
+      666.0
+     ]
+    },
+    {
+     "page": 2,
+     "box": "media",
+     "pt": [
+      440.88,
+      666.0
+     ]
+    },
+    {
+     "page": 2,
+     "box": "trim",
+     "pt": [
+      440.88,
+      666.0
+     ]
+    },
+    {
+     "page": 3,
+     "box": "media",
+     "pt": [
+      440.88,
+      666.0
+     ]
+    },
+    {
+     "page": 3,
+     "box": "trim",
+     "pt": [
+      440.88,
+      666.0
+     ]
+    },
+    {
+     "page": 4,
+     "box": "media",
+     "pt": [
+      440.88,
+      666.0
+     ]
+    },
+    {
+     "page": 4,
+     "box": "trim",
+     "pt": [
+      440.88,
+      666.0
+     ]
+    },
+    {
+     "page": 5,
+     "box": "media",
+     "pt": [
+      440.88,
+      666.0
+     ]
+    },
+    {
+     "page": 5,
+     "box": "trim",
+     "pt": [
+      440.88,
+      666.0
+     ]
+    },
+    {
+     "page": 6,
+     "box": "media",
+     "pt": [
+      440.88,
+      666.0
+     ]
+    },
+    {
+     "page": 6,
+     "box": "trim",
+     "pt": [
+      440.88,
+      666.0
+     ]
+    },
+    {
+     "page": 7,
+     "box": "media",
+     "pt": [
+      440.88,
+      666.0
+     ]
+    },
+    {
+     "page": 7,
+     "box": "trim",
+     "pt": [
+      440.88,
+      666.0
+     ]
+    },
+    {
+     "page": 8,
+     "box": "media",
+     "pt": [
+      440.88,
+      666.0
+     ]
+    },
+    {
+     "page": 8,
+     "box": "trim",
+     "pt": [
+      440.88,
+      666.0
+     ]
+    },
+    {
+     "page": 9,
+     "box": "media",
+     "pt": [
+      440.88,
+      666.0
+     ]
+    },
+    {
+     "page": 9,
+     "box": "trim",
+     "pt": [
+      440.88,
+      666.0
+     ]
+    },
+    {
+     "page": 10,
+     "box": "media",
+     "pt": [
+      440.88,
+      666.0
+     ]
+    },
+    {
+     "page": 10,
+     "box": "trim",
+     "pt": [
+      440.88,
+      666.0
+     ]
+    }
+   ],
+   "cover_detail": {
+    "measured_pt": [
+     901.92,
+     666.0
+    ],
+    "expected_pt": [
+     901.944,
+     666.0
+    ],
+    "delta_in": [
+     -0.0003,
+     0.0
+    ]
+   },
+   "single_detail": {
+    "spread_or_rotated": 0,
+    "beyond_trim": 123,
+    "bleeding_image": 0
+   },
+   "fail": [
+    "trim_size",
+    "single_pages_no_bleed"
+   ],
+   "stderr_tail": ""
+  },
+  {
+   "engine": "v182",
+   "drift": "RD5_one_page_of_another_size_after_page_3",
+   "models": "input-driven (manuscript raw HTML); engine unchanged",
+   "engine_copy": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\engine\\publish_pipeline_v1.8.2_livegates.py",
+   "engine_copy_sha256": "977c5173d5f3dca960bc3f793d92eda953173e9dd304b711850d39602f14a02a",
+   "exit": 1,
+   "trim_size": "FAIL",
+   "single_pages_no_bleed": "PASS",
+   "cover_geometry": "PASS",
+   "trim_detail": [
+    {
+     "page": 60,
+     "box": "media",
+     "pt": [
+      396.0,
+      612.0
+     ]
+    },
+    {
+     "page": 60,
+     "box": "trim",
+     "pt": [
+      396.0,
+      612.0
+     ]
+    }
+   ],
+   "cover_detail": {
+    "measured_pt": [
+     904.08,
+     666.0
+    ],
+    "expected_pt": [
+     903.565,
+     666.0
+    ],
+    "delta_in": [
+     0.0072,
+     0.0
+    ]
+   },
+   "single_detail": {
+    "spread_or_rotated": 0,
+    "beyond_trim": 0,
+    "bleeding_image": 0
+   },
+   "fail": [
+    "trim_size"
+   ],
+   "stderr_tail": ""
+  },
+  {
+   "engine": "v182",
+   "drift": "RD6_bleeding_image",
+   "models": "input-driven (manuscript raw HTML); engine unchanged",
+   "engine_copy": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\engine\\publish_pipeline_v1.8.2_livegates.py",
+   "engine_copy_sha256": "977c5173d5f3dca960bc3f793d92eda953173e9dd304b711850d39602f14a02a",
+   "exit": 1,
+   "trim_size": "PASS",
+   "single_pages_no_bleed": "FAIL",
+   "cover_geometry": "PASS",
+   "trim_detail": null,
+   "cover_detail": {
+    "measured_pt": [
+     902.88,
+     666.0
+    ],
+    "expected_pt": [
+     903.403,
+     666.0
+    ],
+    "delta_in": [
+     -0.0073,
+     0.0
+    ]
+   },
+   "single_detail": {
+    "spread_or_rotated": 0,
+    "beyond_trim": 0,
+    "bleeding_image": 1
+   },
+   "fail": [
+    "single_pages_no_bleed"
+   ],
+   "stderr_tail": ""
+  }
+ ]
+}

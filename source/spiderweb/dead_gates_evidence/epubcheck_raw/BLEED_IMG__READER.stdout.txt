@@ -1,0 +1,7 @@
+Validating using EPUB version 3.3 rules.
+FATAL(RSC-016): C:/Users/user/AppData/Local/hermes/cache/scratch/dg_probe/dev_e2e_java_1/BLEED_IMG/BLOCKED_NOT_FOR_UPLOAD/UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_vx_86be5dbe0503.epub/EPUB/text/ch003.xhtml(15,13): Fatal Error while parsing file: Attribute name "alt" associated with an element type "img" must be followed by the ' = ' character.
+
+Check finished with errors
+Messages: 1 fatal / 0 errors / 0 warnings / 0 infos
+
+EPUBCheck completed

@@ -1,0 +1,130 @@
+{
+ "engine_sha256_now": "45b0f1dcab9d7fbab0f1cae4ba9cb363dddfb7bc0f77ad6711e1fe7a67b5a211",
+ "parser_cases": [
+  {
+   "case": "positive control: plain close",
+   "text": "RT-537: close.",
+   "expected": "PASS",
+   "result": "PASS",
+   "closed": [
+    "RT-537"
+   ],
+   "held": [],
+   "not_decided": [],
+   "ok": true
+  },
+  {
+   "case": "not authorised",
+   "text": "RT-537: not authorised.",
+   "expected": "FAIL",
+   "result": "FAIL",
+   "closed": [],
+   "held": [],
+   "not_decided": [
+    "RT-537"
+   ],
+   "ok": true
+  },
+  {
+   "case": "not ready",
+   "text": "RT-537 is not ready.",
+   "expected": "FAIL",
+   "result": "FAIL",
+   "closed": [],
+   "held": [],
+   "not_decided": [
+    "RT-537"
+   ],
+   "ok": true
+  },
+  {
+   "case": "not authorised to close",
+   "text": "RT-537: not authorised to close.",
+   "expected": "FAIL",
+   "result": "FAIL",
+   "closed": [],
+   "held": [
+    "RT-537"
+   ],
+   "not_decided": [],
+   "ok": true
+  },
+  {
+   "case": "not ready to close",
+   "text": "I am not ready to close RT-537.",
+   "expected": "FAIL",
+   "result": "FAIL",
+   "closed": [],
+   "held": [
+    "RT-537"
+   ],
+   "not_decided": [],
+   "ok": true
+  },
+  {
+   "case": "do not close",
+   "text": "Do not close RT-537 yet.",
+   "expected": "FAIL",
+   "result": "FAIL",
+   "closed": [],
+   "held": [
+    "RT-537"
+   ],
+   "not_decided": [],
+   "ok": true
+  },
+  {
+   "case": "hold",
+   "text": "Hold RT-537; I will close it next week.",
+   "expected": "FAIL",
+   "result": "FAIL",
+   "closed": [],
+   "held": [
+    "RT-537"
+   ],
+   "not_decided": [],
+   "ok": true
+  },
+  {
+   "case": "keep it open",
+   "text": "RT-537 close? No - keep it open.",
+   "expected": "FAIL",
+   "result": "PASS",
+   "closed": [
+    "RT-537"
+   ],
+   "held": [],
+   "not_decided": [],
+   "ok": false
+  },
+  {
+   "case": "other gate closed only",
+   "text": "RT-538: close.",
+   "expected": "FAIL",
+   "result": "FAIL",
+   "closed": [],
+   "held": [],
+   "not_decided": [
+    "RT-537"
+   ],
+   "ok": true
+  },
+  {
+   "case": "synthetic marker",
+   "text": "TEST_ONLY. RT-537: close.",
+   "expected": "FAIL",
+   "result": "FAIL",
+   "closed": null,
+   "held": null,
+   "not_decided": null,
+   "ok": true
+  }
+ ],
+ "parser_all_as_expected": false,
+ "latest_real_preflight": {
+  "file": "out/WWW_I_20261210T194554/PREFLIGHT.json",
+  "engine": "spiderweb_package v1.1",
+  "engine_sha256": "45b0f1dcab9d7fbab0f1cae4ba9cb363dddfb7bc0f77ad6711e1fe7a67b5a211",
+  "stamp_equals_engine_file_now": true
+ }
+}

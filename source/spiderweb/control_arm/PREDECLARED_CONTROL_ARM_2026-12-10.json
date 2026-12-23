@@ -1,0 +1,49 @@
+{
+ "title": "Control arm for the canonical build engine publish_pipeline v1.8.1_failclosed - PREDECLARED before any mutant ran (10 Dec 2026)",
+ "subject": {"file": "engine/publish_pipeline_v1.8.1_failclosed.py", "sha256": "1b47b7b6f69466b06b85b588602255c8ce23195038458b49c0da36907f572c88"},
+ "battery": {
+  "adapted": "authors' test_publish_pipeline_v17_adapted_for_v18.py (V01-V11), unedited, rebuilt layout, path-redirect preload, PACKAGES_RELEASE set",
+  "prodart": "authors' test_production_artifacts_v18.py (P01-P09), unedited, same layout",
+  "e2e": "tests/test_failclosed_e2e.py (E00-E11): the engine's real command line on synthetic fixtures; asserts exit code, quarantine state and the gate's own verdict"
+ },
+ "mutation_operator": "One arm per gate: the gate is DISABLED by forcing its recorded result to PASS wherever it is written (rep['checks'] is wrapped so that key always records PASS) AND, where the gate is computed by a function, that function's result is forced to PASS too (so tests that call the function directly also see the disabled gate). Gate source lines are not edited. Every mutant also carries the same instrumentation with no target (NOOP arm) to prove the instrumentation alone changes nothing.",
+ "controls": {
+  "BASELINE": "pristine v1.8.1 (sha pinned): every test of all three suites must PASS with >= 1 assertion each; otherwise verdicts_void = true and the harness exits 2",
+  "NOOP": "instrumentation with no target: must be all green; otherwise void",
+  "KILL": "module raises on import: every suite must go red (proves each suite loads the file named by PP_PATH); otherwise void"
+ },
+ "machinery_arms": {
+  "X_EXIT_ALWAYS_0": "re-plants SWP-F01 (the historical v1.8 defect): sys.exit(pf['exit_code']) -> sys.exit(0). Designated: E01-E11",
+  "X_NO_QUARANTINE": "quarantine_blocked() does nothing. Designated: E01, E02, E04, E05, E06, E09",
+  "X_VERDICT_NEVER_FAILS": "release_verdict() always returns exit_code 0 / CANDIDATE_NOT_FOR_RELEASE. Designated: E01-E11",
+  "V18_REAL": "the real preserved v1.8 file (sha 78e2ed05...) as the subject. Designated: E01-E11"
+ },
+ "designated_tests": {
+  "author_identity": ["E07"], "working_title_guard": ["E08"], "candidate_identity_manifest": ["E03"], "candidate_identity_db": ["E11"],
+  "series_position_guard": ["E01"], "series_numbering": ["E01"], "leftover_bracket_keys": ["E02"], "reader_numbering": ["E02"],
+  "kindle_cover_image": ["E04"], "active_content": ["E05"], "production_artifacts": ["E06"],
+  "manuscript_version": ["E06"], "rights_clearance": ["E06"], "cover_asset_approval": ["E06"], "human_review_signatures": ["E06"],
+  "hardcover_page_range_75_550": ["E09"], "spine_text_allowed_ge_79": ["E09"], "page_count_band": ["E10"],
+  "epubcheck": ["E00"], "epubcheck_traceability": ["E00"],
+  "epub3_nav_document": "ANY", "trim_size": "ANY", "fonts_embedded": "ANY", "reader_text_clean": "ANY", "production_residue": "ANY",
+  "disclaimer_drafting_notes": "ANY", "figure_assets": "ANY", "internal_identifiers_body": "ANY", "single_pages_no_bleed": "ANY",
+  "cover_geometry": "ANY", "no_placeholder_author": "ANY"
+ },
+ "verdict_rules": {
+  "BITES": "every designated test went red (FAIL or ERROR) on the mutant; for an ANY gate, >= 1 test of the battery went red",
+  "PARTIAL": "some but not all designated tests went red, or only undesignated tests went red",
+  "DEAD_CONTROL": "the arm ran and no test went red",
+  "NOT_EXECUTED": "the arm did not run, OR the gate's measuring tool cannot run on this host (epubcheck, epubcheck_traceability: no Java) - then the only property a test can see is 'UNAVAILABLE is never PASS' (E00), which is reported beside the verdict, never as BITES",
+  "harness_exit": "0 only if not void and every gate arm and every machinery arm BITES; 1 otherwise; 2 if void"
+ },
+ "not_gates": {
+  "ADVISORY (engine's own ADVISORY_CHECKS; NOTE never changes the result)": ["human_check_markers_visible", "reader_notes_quality", "reader_facing_book_n_mentions", "cover_page_size_rounding", "glyph_fallback_fonts"],
+  "MANUAL (engine's own MANUAL_CHECKS; always UNAVAILABLE)": ["kindle_previewer", "cover_dpi_cmyk"]
+ },
+ "predictions_not_criteria": {
+  "single_pages_no_bleed": "DEAD_CONTROL - unconditional PASS at line 1147 (SWP-S10)",
+  "epubcheck / epubcheck_traceability": "NOT_EXECUTED (no Java)",
+  "trim_size / cover_geometry": "likely DEAD_CONTROL: the engine renders its own PDF and cover, so no input can make them fail end to end",
+  "machinery arms": "BITES on e2e; DEAD on the authors' suites (they were green on v1.8)"
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "label": "UNAPPROVED CANDIDATE — NOT FOR UPLOAD",
+ "title": "Synthetic Control Manuscript",
+ "title_status": "WORKING TITLE (status not supplied)",
+ "canonical_blueprint_id": "FIXTURE-01",
+ "publication_sequence_number": "UNASSIGNED",
+ "series": {
+  "volume_number": "PLACEHOLDER — set at Founder release",
+  "status": "no series position set in the EPUB/OPF, cover, title page or running heads (Founder ruling 2026-11-05 17:04Z)"
+ },
+ "subtitle": {
+  "value": null,
+  "status": "NONE"
+ },
+ "author": {
+  "value": "Fixture Author",
+  "status": "SUPPLIED ON THE COMMAND LINE (status not recorded)"
+ },
+ "imprint": {
+  "value": null,
+  "status": "OPEN — Founder decides the imprint/publisher line"
+ },
+ "isbn": {
+  "value": null,
+  "status": "PLACEHOLDER — not assigned; KDP free ISBN or Founder's own ISBN to be decided"
+ },
+ "language": "en-GB",
+ "edition": "v1",
+ "editorial_status": "AI-DRAFTED UNAPPROVED EDITORIAL CANDIDATE",
+ "candidate_sha256": "789472cde3313a2c39831cbead862d843c592f6d7a1568963533bded1d144e3c",
+ "interior_sha256": "6de6786772463dba85110dd56fd44253db783d0f346428259a0335cd4e96c3c1",
+ "cover_sha256": "5d02e734136e2ee493cfd7779e9aff2d609d130f50481263da1a23968645b66c",
+ "epub_sha256": "915567747b9b0b35bd98938bd40add386c58cb3710771780ee77e9bd1dbc2f7f",
+ "trim": "6 x 9 in",
+ "paper": "white",
+ "pages_measured": 132,
+ "spine_in": 0.2973,
+ "words_candidate": 49909,
+ "categories": {
+  "status": "PROPOSED (Founder confirms; KDP browse categories are chosen at upload)",
+  "values": []
+ },
+ "keywords": {
+  "status": "PROPOSED (max 7 at KDP; Founder confirms)",
+  "values": []
+ },
+ "description": {
+  "status": "NOT WRITTEN — back-cover/listing copy requires approved claims; none exist"
+ },
+ "price": "NOT SET",
+ "territories": "NOT SET",
+ "ai_disclosure": "Founder entry at the submission screen (NOT answered here); the text is AI-drafted",
+ "built_utc": "2026-12-11T01:37:06Z",
+ "kindle_cover": {
+  "file": "UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_v1_789472cde331_KINDLE_COVER_CANDIDATE_IMAGE_UNAPPROVED.jpg",
+  "sha256": "e0f3fd7bb7c47e690aba1d554ec19e981c638ff502ff38dd5b3e07543c197ded",
+  "source_file": "pipe_fx_kindle_cover_1600x2560.jpg",
+  "status": "UNAPPROVED CANDIDATE"
+ }
+}

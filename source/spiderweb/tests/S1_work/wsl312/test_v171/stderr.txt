@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/mnt/c/Users/user/Downloads/_SPIDERWEB_ENGINE_2026-12-10/tests/S1_work/wsl312/test_v171/test_publish_pipeline_v171.py", line 25, in <module>
+    live_sha_before = sha(LIVE); results = []
+                      ^^^^^^^^^
+  File "/mnt/c/Users/user/Downloads/_SPIDERWEB_ENGINE_2026-12-10/tests/S1_work/wsl312/test_v171/test_publish_pipeline_v171.py", line 22, in sha
+    with open(p, "rb") as f:
+         ^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/claude/swf/db/swf_factory.db'

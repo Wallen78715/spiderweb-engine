@@ -1,0 +1,7 @@
+--- a/source/spiderweb/engine/publish_pipeline_v1.8.2_livegates.py
++++ b/source/spiderweb/engine/publish_pipeline_v1.8.2_livegates.py
+@@ -1355,2 +1355,4 @@
+         inside = m
++    if "page_count_band" not in rep["checks"]:   # RT01 SERIOUS-11 (r3): three renders without a settled inside margin are a verdict (FAIL), never a missing key
++        rep["checks"]["page_count_band"] = {"result": "FAIL", "pages": pages, "detail": "the inside margin did not settle in 3 renders: the page count kept moving between margin bands", "attempts": 3}
+     fonts, missing, type3 = pdf_fonts_embedded(pdf)

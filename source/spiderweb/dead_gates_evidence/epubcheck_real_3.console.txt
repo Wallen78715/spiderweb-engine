@@ -1,0 +1,11 @@
+AMC III upload EPUB (Desktop copy; EPUBCheck 0/0/0 on 8 Nov per the pa gate=PASS        f/e/w/i=0/0/0/0  ids=[]  spiderweb=FAIL cover_declared=False
+WWW_I r15 Kindle EPUB (KDP upload set)                                 gate=PASS        f/e/w/i=0/0/0/0  ids=[]  spiderweb=PASS cover_declared=True
+WWW_I r12 Kindle EPUB (phone-mirror copy)                              gate=PASS        f/e/w/i=0/0/0/0  ids=[]  spiderweb=PASS cover_declared=True
+publish pipeline v1.8.2 build B_PASS: _Control_Manuscript_v1_789472cde gate=PASS        f/e/w/i=0/0/0/0  ids=[]  spiderweb=FAIL cover_declared=False
+publish pipeline v1.8.2 build B_PASS: script_v1_789472cde331_TRACEABIL gate=PASS        f/e/w/i=0/0/0/0  ids=[]  spiderweb=FAIL cover_declared=False
+A4 package (v1.8 build): AMC_B12_v0.4.4_RELEASE_GATE_EVIDENCE_MUS      gate=PASS        f/e/w/i=0/0/0/0  ids=[]  spiderweb=FAIL cover_declared=False
+A4 package (v1.8 build): AMC_B12_v0.4.4_RELEASE_GATE_EVIDENCE_MUS      gate=PASS        f/e/w/i=0/0/0/0  ids=[]  spiderweb=FAIL cover_declared=False
+A4 package (v1.8 build): AMC_B12_v0.4.4_UNAPPROVED_CANDIDATE_PACK      gate=PASS        f/e/w/i=0/0/0/0  ids=[]  spiderweb=FAIL cover_declared=False
+A4 package (v1.8 build): AMC_B12_v0.4.4_UNAPPROVED_CANDIDATE_PACK      gate=PASS        f/e/w/i=0/0/0/0  ids=[]  spiderweb=FAIL cover_declared=False
+versions: {"java_on_path_resolves_to": "C:\\Users\\user\\Downloads\\_BOOK_PRODUCTION_2026-12-10\\WWW_20_EVIDENCE_BEFORE_CONFIDENCE\\_work\\tools\\jdk-21.0.13.1+2-jre\\bin\\java.EXE", "java_version": ["openjdk version \"21.0.13.1\" 2026-11-17 LTS", "OpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS)", "OpenJDK 64-Bit Server VM Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS, mixed mode, sharing)"], "epubcheck_version": ["EPUBCheck v5.2.1"]}
+tools unchanged by the runs: True ('5c56e523ba1e42e5dc8529939715037931788bee872869ad9f03e6ad85550084', 365)

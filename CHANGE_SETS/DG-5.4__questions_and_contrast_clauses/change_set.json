@@ -1,0 +1,23 @@
+{
+ "id": "DG-5.4",
+ "slug": "questions_and_contrast_clauses",
+ "base": "CLT08_WHITEBOXX_STANDALONE_RELEASE.zip (sha256 425a6b79faa044ae15f7a056ed14edab0fd44a51a4d149ae86e268357775f0a8)",
+ "files": [
+  {
+   "path": "source/spiderweb/engine/spiderweb_package.py",
+   "kind": "modify",
+   "before_sha256": "45b0f1dcab9d7fbab0f1cae4ba9cb363dddfb7bc0f77ad6711e1fe7a67b5a211",
+   "after_sha256": "c2901b591500b5084d93798a851f2e1a90a9ab8bfe7792bb5bbbbfbd5dc749b0",
+   "bytes_before": 49180,
+   "bytes_after": 49747
+  },
+  {
+   "path": "source/spiderweb/tests/test_dg54_decision_reader.py",
+   "kind": "add",
+   "before_sha256": null,
+   "after_sha256": "07c8af0099efca0c13629f649855db8ff6473e52933c1583594ce1f97f87cf1f",
+   "bytes_before": null,
+   "bytes_after": 2675
+  }
+ ]
+}

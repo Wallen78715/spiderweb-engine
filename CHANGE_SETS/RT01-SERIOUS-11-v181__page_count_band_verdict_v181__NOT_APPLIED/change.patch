@@ -1,0 +1,14 @@
+--- a/source/spiderweb/engine/publish_pipeline_v1.8.1_failclosed.py
++++ b/source/spiderweb/engine/publish_pipeline_v1.8.1_failclosed.py
+@@ -1114,2 +1114,4 @@
+         inside = m
++    if "page_count_band" not in rep["checks"]:   # RT01 SERIOUS-11 (r3): three renders without a settled inside margin are a verdict (FAIL), never a missing key
++        rep["checks"]["page_count_band"] = {"result": "FAIL", "pages": pages, "detail": "the inside margin did not settle in 3 renders: the page count kept moving between margin bands", "attempts": 3}
+     fonts, missing, type3 = pdf_fonts_embedded(pdf)
+--- a/source/spiderweb/engine/spiderweb_package.py
++++ b/source/spiderweb/engine/spiderweb_package.py
+@@ -27,3 +27,3 @@
+ CANONICAL = HERE / "publish_pipeline_v1.8.1_failclosed.py"
+-CANONICAL_SHA256 = "1b47b7b6f69466b06b85b588602255c8ce23195038458b49c0da36907f572c88"
++CANONICAL_SHA256 = "3781181479b1ef9ac159f8c0074d41d5887449d8077d5ac708d819f122324e43"   # RT01-v181 (r3, NOT APPLIED): pin of the v1.8.1 engine carrying the RT01 SERIOUS-11 fix
+ 

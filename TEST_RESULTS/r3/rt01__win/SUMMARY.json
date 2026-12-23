@@ -1,0 +1,160 @@
+{
+ "python": "3.15.2",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "rows": [
+  {
+   "suite": "test_gate_units_v181.py",
+   "exit": 0,
+   "tests": 7,
+   "outcomes": {
+    "PASS": 7
+   },
+   "totals": {
+    "collected": 7,
+    "PASS": 7
+   },
+   "note": "",
+   "assertions": 61,
+   "seconds": 1.8,
+   "last_line": "PASS         asserts=   8 test_U07_placeholder_author_scan"
+  },
+  {
+   "suite": "test_gate_units_v182.py",
+   "exit": 0,
+   "tests": 10,
+   "outcomes": {
+    "PASS": 10
+   },
+   "totals": {
+    "collected": 10,
+    "PASS": 10
+   },
+   "note": "",
+   "assertions": 186,
+   "seconds": 5.0,
+   "last_line": "PASS         asserts=  33 test_U10_cover_geometry"
+  },
+  {
+   "suite": "test_package_verifier.py",
+   "exit": 0,
+   "tests": 30,
+   "outcomes": {
+    "PASS": 30
+   },
+   "totals": {
+    "collected": 30,
+    "PASS": 30
+   },
+   "note": "",
+   "assertions": 540,
+   "seconds": 17.1,
+   "last_line": "PASS         asserts=   9 test_P29_positive_decision_parser_control"
+  },
+  {
+   "suite": "test_failclosed_e2e.py",
+   "exit": 1,
+   "tests": 12,
+   "outcomes": {
+    "FAIL": 8,
+    "PASS": 4
+   },
+   "totals": {
+    "collected": 12,
+    "FAIL": 8,
+    "PASS": 4
+   },
+   "note": "",
+   "assertions": 55,
+   "seconds": 9.8,
+   "last_line": "PASS         asserts=   9 test_E11_candidate_not_registered_in_db_refused"
+  },
+  {
+   "suite": "test_failclosed_e2e_v182.py",
+   "exit": 1,
+   "tests": 15,
+   "outcomes": {
+    "FAIL": 11,
+    "PASS": 4
+   },
+   "totals": {
+    "collected": 15,
+    "FAIL": 11,
+    "PASS": 4
+   },
+   "note": "",
+   "assertions": 61,
+   "seconds": 12.1,
+   "last_line": "File \"C:\\Users\\user"
+  },
+  {
+   "suite": "test_gate_units_v182j.py",
+   "exit": 2,
+   "tests": 0,
+   "outcomes": {},
+   "totals": {
+    "collected": 0
+   },
+   "note": "IMPORT_ERROR SystemExit: v182j needs EPUBCHECK_JAR (an existing jar) and java on PATH: jar='' java=None - refusing to run",
+   "assertions": 0,
+   "seconds": 0.5,
+   "last_line": "IMPORT_ERROR SystemExit: v182j needs EPUBCHECK_JAR (an existing jar) and java on PATH: jar='' java=None - refusing to run"
+  },
+  {
+   "suite": "test_gate_units_v182j2.py",
+   "exit": 2,
+   "tests": 0,
+   "outcomes": {},
+   "totals": {
+    "collected": 0
+   },
+   "note": "IMPORT_ERROR SystemExit: v182j needs EPUBCHECK_JAR (an existing jar) and java on PATH: jar='' java=None - refusing to run",
+   "assertions": 0,
+   "seconds": 0.6,
+   "last_line": "IMPORT_ERROR SystemExit: v182j needs EPUBCHECK_JAR (an existing jar) and java on PATH: jar='' java=None - refusing to run"
+  },
+  {
+   "suite": "test_failclosed_e2e_v182j.py",
+   "exit": 2,
+   "tests": 0,
+   "outcomes": {},
+   "totals": {
+    "collected": 0
+   },
+   "note": "IMPORT_ERROR SystemExit: v182j needs EPUBCHECK_JAR (an existing jar) and java on PATH: jar='' java=None - refusing to run",
+   "assertions": 0,
+   "seconds": 0.5,
+   "last_line": "IMPORT_ERROR SystemExit: v182j needs EPUBCHECK_JAR (an existing jar) and java on PATH: jar='' java=None - refusing to run"
+  },
+  {
+   "suite": "test_failclosed_e2e_v182j2.py",
+   "exit": 2,
+   "tests": 0,
+   "outcomes": {},
+   "totals": {
+    "collected": 0
+   },
+   "note": "IMPORT_ERROR SystemExit: v182j needs EPUBCHECK_JAR (an existing jar) and java on PATH: jar='' java=None - refusing to run",
+   "assertions": 0,
+   "seconds": 0.5,
+   "last_line": "IMPORT_ERROR SystemExit: v182j needs EPUBCHECK_JAR (an existing jar) and java on PATH: jar='' java=None - refusing to run"
+  },
+  {
+   "suite": "test_rt01_serious11.py",
+   "exit": 1,
+   "tests": 4,
+   "outcomes": {
+    "PASS": 3,
+    "SKIP": 1
+   },
+   "totals": {
+    "collected": 4,
+    "PASS": 3,
+    "SKIP": 1
+   },
+   "note": "",
+   "assertions": 14,
+   "seconds": 30.9,
+   "last_line": "SKIP         asserts=   0 test_03_S12_a_crash_leaves_no_unquarantined_outputs the build wrote a verdict; nothing to quarantine"
+  }
+ ]
+}

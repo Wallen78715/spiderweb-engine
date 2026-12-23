@@ -1,0 +1,941 @@
+{
+ "trim": [
+  {
+   "file": "dead_gates_evidence\\unit_planted_pdfs\\t_clean.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "agree": true
+  },
+  {
+   "file": "dead_gates_evidence\\unit_planted_pdfs\\t_clean2.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "agree": true
+  },
+  {
+   "file": "dead_gates_evidence\\unit_planted_pdfs\\t_clean3.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "agree": true
+  },
+  {
+   "file": "dead_gates_evidence\\unit_planted_pdfs\\t_clean4.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "agree": true
+  },
+  {
+   "file": "dead_gates_evidence\\unit_planted_pdfs\\t_p5_small.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "FAIL",
+   "v182_trim_size": "FAIL",
+   "agree": true
+  },
+  {
+   "file": "dead_gates_evidence\\unit_planted_pdfs\\t_p7_trimbox.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "FAIL",
+   "v182_trim_size": "FAIL",
+   "agree": true
+  },
+  {
+   "file": "dead_gates_evidence\\unit_planted_pdfs\\s_bleed_img.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "agree": true
+  },
+  {
+   "file": "dead_gates_evidence\\unit_planted_pdfs\\s_bleedbox.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "FAIL",
+   "v182_trim_size": "FAIL",
+   "agree": true
+  },
+  {
+   "file": "dead_gates_evidence\\unit_planted_pdfs\\s_clean.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "agree": true
+  },
+  {
+   "file": "dead_gates_evidence\\unit_planted_pdfs\\s_clean2.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "agree": true
+  },
+  {
+   "file": "dead_gates_evidence\\unit_planted_pdfs\\s_edge_ok.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "agree": true
+  },
+  {
+   "file": "dead_gates_evidence\\unit_planted_pdfs\\s_form_img.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "agree": true
+  },
+  {
+   "file": "dead_gates_evidence\\unit_planted_pdfs\\s_inline_img.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "agree": true
+  },
+  {
+   "file": "dead_gates_evidence\\unit_planted_pdfs\\s_p5_small.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "FAIL",
+   "v182_trim_size": "FAIL",
+   "agree": true
+  },
+  {
+   "file": "dead_gates_evidence\\unit_planted_pdfs\\s_rotated.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "agree": true
+  },
+  {
+   "file": "dead_gates_evidence\\unit_planted_pdfs\\s_spread.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "FAIL",
+   "v182_trim_size": "FAIL",
+   "agree": true
+  },
+  {
+   "file": "dead_gates_evidence\\unit_planted_pdfs\\t_55.pdf",
+   "trim_in": [
+    5.5,
+    8.5
+   ],
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "agree": true
+  },
+  {
+   "file": "dead_gates_evidence\\probe_chromium\\bleed_image.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "agree": true
+  },
+  {
+   "file": "dead_gates_evidence\\probe_chromium\\clean_image.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "agree": true
+  },
+  {
+   "file": "dead_gates_evidence\\probe_chromium\\global_override.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "FAIL",
+   "v182_trim_size": "FAIL",
+   "agree": true
+  },
+  {
+   "file": "dead_gates_evidence\\probe_chromium\\named_page.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "FAIL",
+   "v182_trim_size": "FAIL",
+   "agree": true
+  },
+  {
+   "file": "CA\\CA_RUN_002\\BASELINE_e2e_out\\B_PASS\\UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_v1_789472cde331_INTERIOR_6x9.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "agree": true
+  },
+  {
+   "file": "CA\\CA_RUN_002\\BASELINE_e2e_out\\SHORT\\BLOCKED_NOT_FOR_UPLOAD\\UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_vx_0bb96ad1678c_INTERIOR_6x9.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "agree": true
+  },
+  {
+   "file": "CA\\CA_RUN_002\\BASELINE_e2e_out\\TINY\\BLOCKED_NOT_FOR_UPLOAD\\UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_vx_4772c07370c2_INTERIOR_6x9.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "agree": true
+  },
+  {
+   "file": "CA\\CA_RUN_002\\BASELINE_e2e_out\\RB\\BLOCKED_NOT_FOR_UPLOAD\\UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_v1_789472cde331_INTERIOR_6x9.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "agree": true
+  },
+  {
+   "file": "L\\scratchpad\\SWF_005_BULLETPROOF_2026-11-05\\out\\A4\\06_artifact_gate\\packages\\AMC_B12_v0.4.4_RELEASE_GATE_EVIDENCE_MUST_FAIL_2026-11-05T2352Z\\UNAPPROVED_CANDIDATE_THE_AUTOMATION_ECONOMY_v0.4.4_4bf7bdfbbf25_INTERIOR_6x9.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "agree": true
+  },
+  {
+   "file": "L\\scratchpad\\SWF_005_BULLETPROOF_2026-11-05\\out\\A4\\06_artifact_gate\\packages\\AMC_B12_v0.4.4_UNAPPROVED_CANDIDATE_PACKAGE_2026-11-05T2352Z\\UNAPPROVED_CANDIDATE_THE_AUTOMATION_ECONOMY_v0.4.4_4bf7bdfbbf25_INTERIOR_6x9.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "agree": true
+  },
+  {
+   "file": "L\\scratchpad\\SWF_005_BULLETPROOF_2026-11-05\\out\\A4\\06_artifact_gate\\packages\\AMC_B21_v0.9.3_RELEASE_GATE_EVIDENCE_MUST_FAIL_2026-11-05T2352Z\\UNAPPROVED_CANDIDATE_THE_HUMAN_ADVANTAGE_v0.9.3_ec2567db8b4a_INTERIOR_6x9.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "agree": true
+  },
+  {
+   "file": "L\\scratchpad\\SWF_005_BULLETPROOF_2026-11-05\\out\\A4\\06_artifact_gate\\packages\\AMC_B21_v0.9.3_UNAPPROVED_CANDIDATE_PACKAGE_2026-11-05T2352Z\\UNAPPROVED_CANDIDATE_THE_HUMAN_ADVANTAGE_v0.9.3_ec2567db8b4a_INTERIOR_6x9.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "agree": true
+  },
+  {
+   "file": "inputs\\WWW_I_phone_mirror\\WWW_I_PAPERBACK_INTERIOR.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "agree": true
+  },
+  {
+   "file": "inputs\\WWW_I_phone_mirror\\WWW_I_HARDCOVER_INTERIOR.pdf",
+   "trim_in": [
+    6,
+    9
+   ],
+   "spiderweb_interior_trim": "PASS",
+   "v182_trim_size": "PASS",
+   "agree": true
+  }
+ ],
+ "cover": [
+  {
+   "cover": "c_chromium.pdf",
+   "interior_pages": 132,
+   "paper": "white",
+   "spiderweb_valid_and_geometry": "PASS",
+   "spiderweb_delta_in": [
+    -0.0073,
+    0.0
+   ],
+   "v182_cover_geometry": "PASS",
+   "v182_delta_in": [
+    -0.0073,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "cover": "c_cream.pdf",
+   "interior_pages": 132,
+   "paper": "white",
+   "spiderweb_valid_and_geometry": "FAIL",
+   "spiderweb_delta_in": [
+    0.0327,
+    0.0
+   ],
+   "v182_cover_geometry": "FAIL",
+   "v182_delta_in": [
+    0.0327,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "cover": "c_exact.pdf",
+   "interior_pages": 132,
+   "paper": "white",
+   "spiderweb_valid_and_geometry": "PASS",
+   "spiderweb_delta_in": [
+    0.0,
+    0.0
+   ],
+   "v182_cover_geometry": "PASS",
+   "v182_delta_in": [
+    -0.0,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "cover": "c_exact2.pdf",
+   "interior_pages": 132,
+   "paper": "white",
+   "spiderweb_valid_and_geometry": "PASS",
+   "spiderweb_delta_in": [
+    0.0,
+    0.0
+   ],
+   "v182_cover_geometry": "PASS",
+   "v182_delta_in": [
+    -0.0,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "cover": "c_no_bleed.pdf",
+   "interior_pages": 132,
+   "paper": "white",
+   "spiderweb_valid_and_geometry": "FAIL",
+   "spiderweb_delta_in": [
+    -0.25,
+    -0.25
+   ],
+   "v182_cover_geometry": "FAIL",
+   "v182_delta_in": [
+    -0.25,
+    -0.25
+   ],
+   "agree": true
+  },
+  {
+   "cover": "c_stale_100pp.pdf",
+   "interior_pages": 132,
+   "paper": "white",
+   "spiderweb_valid_and_geometry": "FAIL",
+   "spiderweb_delta_in": [
+    -0.0721,
+    0.0
+   ],
+   "v182_cover_geometry": "FAIL",
+   "v182_delta_in": [
+    -0.0721,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "cover": "c_two_pages.pdf",
+   "interior_pages": 132,
+   "paper": "white",
+   "spiderweb_valid_and_geometry": "FAIL",
+   "spiderweb_delta_in": [
+    0.0,
+    0.0
+   ],
+   "v182_cover_geometry": "FAIL",
+   "v182_delta_in": [
+    -0.0,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "cover": "c_cream2.pdf",
+   "interior_pages": 132,
+   "paper": "cream",
+   "spiderweb_valid_and_geometry": "PASS",
+   "spiderweb_delta_in": [
+    0.0,
+    0.0
+   ],
+   "v182_cover_geometry": "PASS",
+   "v182_delta_in": [
+    0.0,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "cover": "UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_v1_789472cde331_PAPERBACK_COVER_132pp_white.pdf",
+   "interior_pages": 132,
+   "paper": "white",
+   "spiderweb_valid_and_geometry": "PASS",
+   "spiderweb_delta_in": [
+    -0.0073,
+    0.0
+   ],
+   "v182_cover_geometry": "PASS",
+   "v182_delta_in": [
+    -0.0073,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "cover": "UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_vx_0bb96ad1678c_PAPERBACK_COVER_58pp_white.pdf",
+   "interior_pages": 58,
+   "paper": "white",
+   "spiderweb_valid_and_geometry": "PASS",
+   "spiderweb_delta_in": [
+    -0.0073,
+    0.0
+   ],
+   "v182_cover_geometry": "PASS",
+   "v182_delta_in": [
+    -0.0073,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "cover": "UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_vx_4772c07370c2_PAPERBACK_COVER_14pp_white.pdf",
+   "interior_pages": 14,
+   "paper": "white",
+   "spiderweb_valid_and_geometry": "PASS",
+   "spiderweb_delta_in": [
+    -0.0049,
+    0.0
+   ],
+   "v182_cover_geometry": "PASS",
+   "v182_delta_in": [
+    -0.0049,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "cover": "UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_v1_789472cde331_PAPERBACK_COVER_130pp_white.pdf",
+   "interior_pages": 130,
+   "paper": "white",
+   "spiderweb_valid_and_geometry": "PASS",
+   "spiderweb_delta_in": [
+    -0.0028,
+    0.0
+   ],
+   "v182_cover_geometry": "PASS",
+   "v182_delta_in": [
+    -0.0028,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "cover": "UNAPPROVED_CANDIDATE_THE_AUTOMATION_ECONOMY_v0.4.4_4bf7bdfbbf25_PAPERBACK_COVER_110pp_white.pdf",
+   "interior_pages": 110,
+   "paper": "white",
+   "spiderweb_valid_and_geometry": "PASS",
+   "spiderweb_delta_in": [
+    0.0023,
+    0.0
+   ],
+   "v182_cover_geometry": "PASS",
+   "v182_delta_in": [
+    0.0023,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "cover": "UNAPPROVED_CANDIDATE_THE_AUTOMATION_ECONOMY_v0.4.4_4bf7bdfbbf25_PAPERBACK_COVER_111pp_white.pdf",
+   "interior_pages": 111,
+   "paper": "white",
+   "spiderweb_valid_and_geometry": "PASS",
+   "spiderweb_delta_in": [
+    0.0,
+    0.0
+   ],
+   "v182_cover_geometry": "PASS",
+   "v182_delta_in": [
+    0.0,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "cover": "UNAPPROVED_CANDIDATE_THE_HUMAN_ADVANTAGE_v0.9.3_ec2567db8b4a_PAPERBACK_COVER_126pp_white.pdf",
+   "interior_pages": 126,
+   "paper": "white",
+   "spiderweb_valid_and_geometry": "PASS",
+   "spiderweb_delta_in": [
+    -0.0071,
+    0.0
+   ],
+   "v182_cover_geometry": "PASS",
+   "v182_delta_in": [
+    -0.0071,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "cover": "UNAPPROVED_CANDIDATE_THE_HUMAN_ADVANTAGE_v0.9.3_ec2567db8b4a_PAPERBACK_COVER_127pp_white.pdf",
+   "interior_pages": 127,
+   "paper": "white",
+   "spiderweb_valid_and_geometry": "PASS",
+   "spiderweb_delta_in": [
+    0.004,
+    0.0
+   ],
+   "v182_cover_geometry": "PASS",
+   "v182_delta_in": [
+    0.004,
+    0.0
+   ],
+   "agree": true
+  },
+  {
+   "cover": "WWW_I_PAPERBACK_COVER.pdf",
+   "interior_pages": 196,
+   "paper": "white",
+   "spiderweb_valid_and_geometry": "PASS",
+   "spiderweb_delta_in": [
+    -0.0,
+    0.0
+   ],
+   "v182_cover_geometry": "PASS",
+   "v182_delta_in": [
+    -0.0,
+    0.0
+   ],
+   "agree": true
+  }
+ ],
+ "images": [
+  {
+   "file": "t_clean.pdf",
+   "pymupdf_images": 0,
+   "matched_within_1pt": 0,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "t_clean2.pdf",
+   "pymupdf_images": 0,
+   "matched_within_1pt": 0,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "t_clean3.pdf",
+   "pymupdf_images": 0,
+   "matched_within_1pt": 0,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "t_clean4.pdf",
+   "pymupdf_images": 0,
+   "matched_within_1pt": 0,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "t_p5_small.pdf",
+   "pymupdf_images": 0,
+   "matched_within_1pt": 0,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "t_p7_trimbox.pdf",
+   "pymupdf_images": 0,
+   "matched_within_1pt": 0,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "s_bleed_img.pdf",
+   "pymupdf_images": 1,
+   "matched_within_1pt": 1,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [
+    4
+   ],
+   "edge_zone_pages_v182_walker": [
+    4
+   ],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "s_bleedbox.pdf",
+   "pymupdf_images": 0,
+   "matched_within_1pt": 0,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "s_clean.pdf",
+   "pymupdf_images": 1,
+   "matched_within_1pt": 1,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "s_clean2.pdf",
+   "pymupdf_images": 0,
+   "matched_within_1pt": 0,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "s_edge_ok.pdf",
+   "pymupdf_images": 1,
+   "matched_within_1pt": 1,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "s_form_img.pdf",
+   "pymupdf_images": 1,
+   "matched_within_1pt": 1,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [
+    9
+   ],
+   "edge_zone_pages_v182_walker": [
+    9
+   ],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "s_inline_img.pdf",
+   "pymupdf_images": 1,
+   "matched_within_1pt": 1,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [
+    2
+   ],
+   "edge_zone_pages_v182_walker": [
+    2
+   ],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "s_p5_small.pdf",
+   "pymupdf_images": 0,
+   "matched_within_1pt": 0,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "s_rotated.pdf",
+   "pymupdf_images": 0,
+   "matched_within_1pt": 0,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "s_spread.pdf",
+   "pymupdf_images": 0,
+   "matched_within_1pt": 0,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "t_55.pdf",
+   "pymupdf_images": 0,
+   "matched_within_1pt": 0,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "bleed_image.pdf",
+   "pymupdf_images": 1,
+   "matched_within_1pt": 1,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [
+    1
+   ],
+   "edge_zone_pages_v182_walker": [
+    1
+   ],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "clean_image.pdf",
+   "pymupdf_images": 1,
+   "matched_within_1pt": 1,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "global_override.pdf",
+   "pymupdf_images": 0,
+   "matched_within_1pt": 0,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "named_page.pdf",
+   "pymupdf_images": 0,
+   "matched_within_1pt": 0,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_v1_789472cde331_INTERIOR_6x9.pdf",
+   "pymupdf_images": 0,
+   "matched_within_1pt": 0,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_vx_0bb96ad1678c_INTERIOR_6x9.pdf",
+   "pymupdf_images": 0,
+   "matched_within_1pt": 0,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_vx_4772c07370c2_INTERIOR_6x9.pdf",
+   "pymupdf_images": 0,
+   "matched_within_1pt": 0,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_v1_789472cde331_INTERIOR_6x9.pdf",
+   "pymupdf_images": 0,
+   "matched_within_1pt": 0,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "UNAPPROVED_CANDIDATE_THE_AUTOMATION_ECONOMY_v0.4.4_4bf7bdfbbf25_INTERIOR_6x9.pdf",
+   "pymupdf_images": 0,
+   "matched_within_1pt": 0,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "UNAPPROVED_CANDIDATE_THE_AUTOMATION_ECONOMY_v0.4.4_4bf7bdfbbf25_INTERIOR_6x9.pdf",
+   "pymupdf_images": 0,
+   "matched_within_1pt": 0,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "UNAPPROVED_CANDIDATE_THE_HUMAN_ADVANTAGE_v0.9.3_ec2567db8b4a_INTERIOR_6x9.pdf",
+   "pymupdf_images": 0,
+   "matched_within_1pt": 0,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "UNAPPROVED_CANDIDATE_THE_HUMAN_ADVANTAGE_v0.9.3_ec2567db8b4a_INTERIOR_6x9.pdf",
+   "pymupdf_images": 0,
+   "matched_within_1pt": 0,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "WWW_I_PAPERBACK_INTERIOR.pdf",
+   "pymupdf_images": 0,
+   "matched_within_1pt": 0,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  },
+  {
+   "file": "WWW_I_HARDCOVER_INTERIOR.pdf",
+   "pymupdf_images": 0,
+   "matched_within_1pt": 0,
+   "unmatched": [],
+   "unmatched_count": 0,
+   "edge_zone_pages_pymupdf": [],
+   "edge_zone_pages_v182_walker": [],
+   "edge_zone_agree": true
+  }
+ ],
+ "engines": {
+  "spiderweb_package": "45b0f1dcab9d7fbab0f1cae4ba9cb363dddfb7bc0f77ad6711e1fe7a67b5a211",
+  "v182": "977c5173d5f3dca960bc3f793d92eda953173e9dd304b711850d39602f14a02a"
+ },
+ "python": "3.15.2",
+ "pymupdf": "1.28.2",
+ "summary": {
+  "trim": {
+   "cases": 31,
+   "agree": 31
+  },
+  "cover": {
+   "cases": 17,
+   "agree": 17
+  },
+  "images": {
+   "files": 31,
+   "pymupdf_boxes": 7,
+   "matched_within_1pt": 7,
+   "unmatched_total": 0,
+   "edge_zone_agree_files": 31
+  },
+  "trim_fail_cases": 7,
+  "cover_fail_cases": 4
+ }
+}

@@ -1,0 +1,16 @@
+--- a/tests/test_gate_units_v182j.py
++++ b/tests/test_gate_units_v182j.py
+@@ -12,10 +12,11 @@
+ import importlib.util, json, os, shutil, unittest, zipfile
+ from pathlib import Path
+ 
+-ENG = Path(r"C:\Users\user\Downloads\_SPIDERWEB_ENGINE_2026-12-10")
++import tempfile
++ENG = Path(__file__).resolve().parent.parent
+ PP = Path(os.environ.get("PP_PATH", ENG / "engine" / "publish_pipeline_v1.8.2_livegates.py"))
+ _s = importlib.util.spec_from_file_location("pp_units", PP); P = importlib.util.module_from_spec(_s); _s.loader.exec_module(P)
+-TMP = ENG / "CA" / f"units182j_{os.getpid()}"; TMP.mkdir(parents=True, exist_ok=True)
++TMP = Path(tempfile.gettempdir()) / f"spw_units182j_{os.getpid()}"; TMP.mkdir(parents=True, exist_ok=True)
+ JAR = os.environ.get("EPUBCHECK_JAR", "")   # v182j: required
+ if not (JAR and Path(JAR).is_file() and shutil.which("java")):
+     raise SystemExit(f"v182j needs EPUBCHECK_JAR (an existing jar) and java on PATH: jar={JAR!r} java={shutil.which('java')!r} - refusing to run")

@@ -1,0 +1,3 @@
+# RT01-SERIOUS-11-v181 after on wsl | tree T_v181 | exit 0 | 6 s
+RT01-SERIOUS-11-v181 | RESULT test_rt01_serious11.py with PP_PATH = the v1.8.1 engine of this tree: {"SKIP": 4}; not passing: []
+RT01-SERIOUS-11-v181 | RESULT checker on the synthetic sample with this tree's pin: exit 2; FileNotFoundError: [Errno 2] No such file or directory: '/tmp/spwv_dwuv60eh/b/SYNTHETIC_SAMPLE_CLEAN.json'

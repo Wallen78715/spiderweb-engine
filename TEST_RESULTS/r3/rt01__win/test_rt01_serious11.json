@@ -1,0 +1,37 @@
+{
+ "test_file": "C:\\Users\\user\\AppData\\Local\\hermes\\cache\\scratch\\sp3\\trees\\T_rt01\\source\\spiderweb\\tests\\test_rt01_serious11.py",
+ "python": "3.15.2",
+ "executable": "C:\\Python315\\python.exe",
+ "utc": "2026-12-12T15:03:31Z",
+ "tests": {
+  "suite_under_test.RT01Serious11.test_00_control_stable_band_gives_a_verdict": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 7,
+   "seconds": 0.0
+  },
+  "suite_under_test.RT01Serious11.test_01_oscillating_scenario_was_reached": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 3,
+   "seconds": 0.0
+  },
+  "suite_under_test.RT01Serious11.test_02_RT01_margin_never_settles_ends_with_a_verdict_not_a_traceback": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 4,
+   "seconds": 0.0
+  },
+  "suite_under_test.RT01Serious11.test_03_S12_a_crash_leaves_no_unquarantined_outputs": {
+   "outcome": "SKIP",
+   "detail": "the build wrote a verdict; nothing to quarantine",
+   "assertions_executed": 0,
+   "seconds": 0.0
+  }
+ },
+ "totals": {
+  "collected": 4,
+  "PASS": 3,
+  "SKIP": 1
+ }
+}

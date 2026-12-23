@@ -1,0 +1,18 @@
+--- a/spiderweb.cmd
++++ b/spiderweb.cmd
+@@ -1,11 +1,11 @@
+ @echo off
+ rem Spiderweb - the ONE command. Checks a typeset book against KDP's rules and assembles an upload set for every format that passes.
+ rem It never uploads, sends, publishes or shares anything, and never changes a book file (all outputs are byte copies).
+-rem Usage:   C:\Users\user\Downloads\_SPIDERWEB_ENGINE_2026-12-10\spiderweb.cmd WWW_I
+-rem          (WWW_I = the name of a book profile in ...\_SPIDERWEB_ENGINE_2026-12-10\books\, without .json)
++rem Usage:   spiderweb.cmd BOOK     (BOOK = the name of a book profile in the books\ folder next to this file, without .json)
++rem          Set SPW_PY to the interpreter that has PyMuPDF and Pillow (default: python on PATH). Nothing is uploaded.
+ setlocal
+-set "ENG=C:\Users\user\Downloads\_SPIDERWEB_ENGINE_2026-12-10"
+-set "PY=C:\Python315\python.exe"
++for %%I in ("%~dp0.") do set "ENG=%%~fI"
++if defined SPW_PY (set "PY=%SPW_PY%") else (set "PY=python")
+ if "%~1"=="" (
+   echo Usage: spiderweb BOOK   for example:  spiderweb WWW_I
+   echo Book profiles available:

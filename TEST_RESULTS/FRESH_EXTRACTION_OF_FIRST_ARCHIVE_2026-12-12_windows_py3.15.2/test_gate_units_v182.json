@@ -1,0 +1,72 @@
+{
+ "test_file": "C:\\Users\\user\\AppData\\Local\\hermes\\cache\\scratch\\sp\\x10b\\source\\spiderweb\\tests\\test_gate_units_v182.py",
+ "python": "3.15.2",
+ "executable": "C:\\Python315\\python.exe",
+ "utc": "2026-12-12T08:14:57Z",
+ "tests": {
+  "suite_under_test.GateUnits.test_U01_epub_nav_check": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 12,
+   "seconds": 0.01
+  },
+  "suite_under_test.GateUnits.test_U02_pdf_fonts_embedded": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 5,
+   "seconds": 0.13
+  },
+  "suite_under_test.GateUnits.test_U03_reader_text_clean": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 8,
+   "seconds": 0.52
+  },
+  "suite_under_test.GateUnits.test_U04_production_residue": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 12,
+   "seconds": 0.0
+  },
+  "suite_under_test.GateUnits.test_U05_figure_assets": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 8,
+   "seconds": 0.0
+  },
+  "suite_under_test.GateUnits.test_U06_internal_identifiers_body": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 8,
+   "seconds": 0.0
+  },
+  "suite_under_test.GateUnits.test_U07_placeholder_author_scan": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 8,
+   "seconds": 0.01
+  },
+  "suite_under_test.GateUnits.test_U08_trim_size": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 34,
+   "seconds": 0.87
+  },
+  "suite_under_test.GateUnits.test_U09_single_pages_no_bleed": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 58,
+   "seconds": 1.12
+  },
+  "suite_under_test.GateUnits.test_U10_cover_geometry": {
+   "outcome": "PASS",
+   "detail": "",
+   "assertions_executed": 33,
+   "seconds": 0.67
+  }
+ },
+ "totals": {
+  "collected": 10,
+  "PASS": 10
+ }
+}

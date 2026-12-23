@@ -1,0 +1,212 @@
+{
+ "tools": {
+  "java": "C:\\Users\\user\\Downloads\\_BOOK_PRODUCTION_2026-12-10\\WWW_20_EVIDENCE_BEFORE_CONFIDENCE\\_work\\tools\\jdk-21.0.13.1+2-jre\\bin\\java.exe",
+  "jar": "C:\\Users\\user\\Downloads\\_BOOK_PRODUCTION_2026-12-10\\WWW_20_EVIDENCE_BEFORE_CONFIDENCE\\_work\\tools\\epubcheck-5.2.1\\epubcheck.jar"
+ },
+ "versions": {
+  "java_on_path_resolves_to": "C:\\Users\\user\\Downloads\\_BOOK_PRODUCTION_2026-12-10\\WWW_20_EVIDENCE_BEFORE_CONFIDENCE\\_work\\tools\\jdk-21.0.13.1+2-jre\\bin\\java.EXE",
+  "java_version": [
+   "openjdk version \"21.0.13.1\" 2026-11-17 LTS",
+   "OpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS)",
+   "OpenJDK 64-Bit Server VM Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS, mixed mode, sharing)"
+  ],
+  "epubcheck_version": [
+   "EPUBCheck v5.2.1"
+  ]
+ },
+ "tools_before": {
+  "java_exe": "780196e053dbbcedd94682aa755d6af037a8fe844ae7e687f4ec10c109cbbcd0",
+  "epubcheck_jar": "11221853fa244592845210df9b6ce401f516aeae3775a3c086e29fbe41832837",
+  "tools_tree": [
+   "5c56e523ba1e42e5dc8529939715037931788bee872869ad9f03e6ad85550084",
+   365
+  ]
+ },
+ "tools_after": {
+  "java_exe": "780196e053dbbcedd94682aa755d6af037a8fe844ae7e687f4ec10c109cbbcd0",
+  "epubcheck_jar": "11221853fa244592845210df9b6ce401f516aeae3775a3c086e29fbe41832837",
+  "tools_tree": [
+   "5c56e523ba1e42e5dc8529939715037931788bee872869ad9f03e6ad85550084",
+   365
+  ]
+ },
+ "tools_unchanged": true,
+ "rows": [
+  {
+   "case": "AMC III upload EPUB (Desktop copy; EPUBCheck 0/0/0 on 8 Nov per the package)",
+   "file": "C:\\Users\\user\\Desktop\\AMC_B12_v0.9.13_KINDLE_EPUB_R3.epub",
+   "sha256": "ef2c335d22b5a7f2ca638edfc80373f2df97fa35b707a6be83ad3698fd81e398",
+   "pipeline_gate_epubcheck": {
+    "result": "PASS",
+    "fatals": 0,
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "tool": "EPUBCheck 5.1.0"
+   },
+   "epubcheck_message_ids": [],
+   "epubcheck_json": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\epubcheck_real_3\\epubcheck_00.json",
+   "spiderweb_epub_structure": "FAIL",
+   "spiderweb_declared_cover": false,
+   "spiderweb_problems": [
+    "no cover image declared in the package"
+   ]
+  },
+  {
+   "case": "WWW_I r15 Kindle EPUB (KDP upload set)",
+   "file": "C:\\Users\\user\\Downloads\\_BOOK_PRODUCTION_2026-12-10\\WWW_I_r15_KDP_UPLOAD_SET\\WWW_I_KINDLE_FINAL.epub",
+   "sha256": "9e7a1c1af1539a632bd95bda6ebb780d248ad721b7ea55f62d0593ccbadc8e48",
+   "pipeline_gate_epubcheck": {
+    "result": "PASS",
+    "fatals": 0,
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "tool": "EPUBCheck 5.1.0"
+   },
+   "epubcheck_message_ids": [],
+   "epubcheck_json": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\epubcheck_real_3\\epubcheck_01.json",
+   "spiderweb_epub_structure": "PASS",
+   "spiderweb_declared_cover": true,
+   "spiderweb_problems": []
+  },
+  {
+   "case": "WWW_I r12 Kindle EPUB (phone-mirror copy)",
+   "file": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\inputs\\WWW_I_phone_mirror\\WWW_I_KINDLE_MANUSCRIPT.epub",
+   "sha256": "e52c98e79a68289fd81ea49733aea037c140d8584249fe1a031cc00f32063a7e",
+   "pipeline_gate_epubcheck": {
+    "result": "PASS",
+    "fatals": 0,
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "tool": "EPUBCheck 5.1.0"
+   },
+   "epubcheck_message_ids": [],
+   "epubcheck_json": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\epubcheck_real_3\\epubcheck_02.json",
+   "spiderweb_epub_structure": "PASS",
+   "spiderweb_declared_cover": true,
+   "spiderweb_problems": []
+  },
+  {
+   "case": "publish pipeline v1.8.2 build B_PASS: _Control_Manuscript_v1_789472cde331.epub",
+   "file": "C:\\Users\\user\\AppData\\Local\\hermes\\cache\\scratch\\dg_probe\\dev_e2e_1\\B_PASS\\UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_v1_789472cde331.epub",
+   "sha256": "a1111d4840cc402ab0963c96a7bf9aa8ffda889df3bcd55cc411ac0536cfb330",
+   "pipeline_gate_epubcheck": {
+    "result": "PASS",
+    "fatals": 0,
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "tool": "EPUBCheck 5.1.0"
+   },
+   "epubcheck_message_ids": [],
+   "epubcheck_json": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\epubcheck_real_3\\epubcheck_03.json",
+   "spiderweb_epub_structure": "FAIL",
+   "spiderweb_declared_cover": false,
+   "spiderweb_problems": [
+    "no cover image declared in the package"
+   ]
+  },
+  {
+   "case": "publish pipeline v1.8.2 build B_PASS: script_v1_789472cde331_TRACEABILITY.epub",
+   "file": "C:\\Users\\user\\AppData\\Local\\hermes\\cache\\scratch\\dg_probe\\dev_e2e_1\\B_PASS\\UNAPPROVED_CANDIDATE_Synthetic_Control_Manuscript_v1_789472cde331_TRACEABILITY.epub",
+   "sha256": "b3d68cb54c7c0d758f99ad768c03d6d3b36529048825cacc852d59633ca39bdb",
+   "pipeline_gate_epubcheck": {
+    "result": "PASS",
+    "fatals": 0,
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "tool": "EPUBCheck 5.1.0"
+   },
+   "epubcheck_message_ids": [],
+   "epubcheck_json": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\epubcheck_real_3\\epubcheck_04.json",
+   "spiderweb_epub_structure": "FAIL",
+   "spiderweb_declared_cover": false,
+   "spiderweb_problems": [
+    "no cover image declared in the package"
+   ]
+  },
+  {
+   "case": "A4 package (v1.8 build): AMC_B12_v0.4.4_RELEASE_GATE_EVIDENCE_MUS",
+   "file": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\L\\scratchpad\\SWF_005_BULLETPROOF_2026-11-05\\out\\A4\\06_artifact_gate\\packages\\AMC_B12_v0.4.4_RELEASE_GATE_EVIDENCE_MUST_FAIL_2026-11-05T2352Z\\UNAPPROVED_CANDIDATE_THE_AUTOMATION_ECONOMY_v0.4.4_4bf7bdfbbf25.epub",
+   "sha256": "a83aa85435a7a743e22e2a808242fdaf64aa4a7f858a70978f6cc4cdb1e13727",
+   "pipeline_gate_epubcheck": {
+    "result": "PASS",
+    "fatals": 0,
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "tool": "EPUBCheck 5.1.0"
+   },
+   "epubcheck_message_ids": [],
+   "epubcheck_json": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\epubcheck_real_3\\epubcheck_05.json",
+   "spiderweb_epub_structure": "FAIL",
+   "spiderweb_declared_cover": false,
+   "spiderweb_problems": [
+    "no cover image declared in the package"
+   ]
+  },
+  {
+   "case": "A4 package (v1.8 build): AMC_B12_v0.4.4_RELEASE_GATE_EVIDENCE_MUS",
+   "file": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\L\\scratchpad\\SWF_005_BULLETPROOF_2026-11-05\\out\\A4\\06_artifact_gate\\packages\\AMC_B12_v0.4.4_RELEASE_GATE_EVIDENCE_MUST_FAIL_2026-11-05T2352Z\\UNAPPROVED_CANDIDATE_THE_AUTOMATION_ECONOMY_v0.4.4_4bf7bdfbbf25_TRACEABILITY.epub",
+   "sha256": "6f326ace4fbdeb9db8c3ff782fd2fd1677dfc4262d9c200dbab580b54f60da47",
+   "pipeline_gate_epubcheck": {
+    "result": "PASS",
+    "fatals": 0,
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "tool": "EPUBCheck 5.1.0"
+   },
+   "epubcheck_message_ids": [],
+   "epubcheck_json": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\epubcheck_real_3\\epubcheck_06.json",
+   "spiderweb_epub_structure": "FAIL",
+   "spiderweb_declared_cover": false,
+   "spiderweb_problems": [
+    "no cover image declared in the package"
+   ]
+  },
+  {
+   "case": "A4 package (v1.8 build): AMC_B12_v0.4.4_UNAPPROVED_CANDIDATE_PACK",
+   "file": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\L\\scratchpad\\SWF_005_BULLETPROOF_2026-11-05\\out\\A4\\06_artifact_gate\\packages\\AMC_B12_v0.4.4_UNAPPROVED_CANDIDATE_PACKAGE_2026-11-05T2352Z\\UNAPPROVED_CANDIDATE_THE_AUTOMATION_ECONOMY_v0.4.4_4bf7bdfbbf25.epub",
+   "sha256": "f3d6671162a36398b61f355bbeb714d75309e708ab90e47e6cdc2ce611cb387c",
+   "pipeline_gate_epubcheck": {
+    "result": "PASS",
+    "fatals": 0,
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "tool": "EPUBCheck 5.1.0"
+   },
+   "epubcheck_message_ids": [],
+   "epubcheck_json": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\epubcheck_real_3\\epubcheck_07.json",
+   "spiderweb_epub_structure": "FAIL",
+   "spiderweb_declared_cover": false,
+   "spiderweb_problems": [
+    "no cover image declared in the package"
+   ]
+  },
+  {
+   "case": "A4 package (v1.8 build): AMC_B12_v0.4.4_UNAPPROVED_CANDIDATE_PACK",
+   "file": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\L\\scratchpad\\SWF_005_BULLETPROOF_2026-11-05\\out\\A4\\06_artifact_gate\\packages\\AMC_B12_v0.4.4_UNAPPROVED_CANDIDATE_PACKAGE_2026-11-05T2352Z\\UNAPPROVED_CANDIDATE_THE_AUTOMATION_ECONOMY_v0.4.4_4bf7bdfbbf25_TRACEABILITY.epub",
+   "sha256": "5f75c7f107c10e6957b9116ba7c38a7c854412a2abfae5e6cc010a8ada9496c8",
+   "pipeline_gate_epubcheck": {
+    "result": "PASS",
+    "fatals": 0,
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "tool": "EPUBCheck 5.1.0"
+   },
+   "epubcheck_message_ids": [],
+   "epubcheck_json": "C:\\Users\\user\\Downloads\\_SPIDERWEB_ENGINE_2026-12-10\\dead_gates_evidence\\epubcheck_real_3\\epubcheck_08.json",
+   "spiderweb_epub_structure": "FAIL",
+   "spiderweb_declared_cover": false,
+   "spiderweb_problems": [
+    "no cover image declared in the package"
+   ]
+  }
+ ]
+}

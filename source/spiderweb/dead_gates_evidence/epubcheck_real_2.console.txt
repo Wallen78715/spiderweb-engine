@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\_SPIDERWEB_ENGINE_2026-12-10\control_arm\epubcheck_real_epubs.py", line 38, in <module>
+    before = {"java_exe": sha(JAVA), "epubcheck_jar": sha(JAR), "tools_tree": tree_hash(TOOLS)}
+                          ~~~^^^^^^
+  File "C:\Users\user\Downloads\_SPIDERWEB_ENGINE_2026-12-10\control_arm\epubcheck_real_epubs.py", line 23, in sha
+    return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+                          ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python315\Lib\pathlib\__init__.py", line 976, in read_bytes
+    with self.open(mode='rb', buffering=0) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python315\Lib\pathlib\__init__.py", line 970, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '\\?\\C:\\Users\\user\\Downloads\\_BOOK_PRODUCTION_2026-12-10\\WWW_20_EVIDENCE_BEFORE_CONFIDENCE\\_work\\tools\\jdk-21.0.13.1+2-jre\\bin\\java.exe'

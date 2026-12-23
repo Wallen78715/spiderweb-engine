@@ -1,0 +1,14 @@
+v181 RD0_none                                     exit 0  trim_size=PASS  single_pages_no_bleed=PASS  cover_geometry=PASS 
+v181 RD1_cover_for_wrong_page_count               exit 0  trim_size=PASS  single_pages_no_bleed=PASS  cover_geometry=PASS 
+v181 RD2_renderer_spine_factor_drift              exit 0  trim_size=PASS  single_pages_no_bleed=PASS  cover_geometry=PASS 
+v181 RD3_cover_without_bleed                      exit 1  trim_size=PASS  single_pages_no_bleed=PASS  cover_geometry=FAIL 
+v181 RD4_interior_at_bleed_size                   exit 1  trim_size=FAIL  single_pages_no_bleed=PASS  cover_geometry=PASS 
+v181 RD5_one_page_of_another_size_after_page_3    exit 0  trim_size=PASS  single_pages_no_bleed=PASS  cover_geometry=PASS 
+v181 RD6_bleeding_image                           exit 0  trim_size=PASS  single_pages_no_bleed=PASS  cover_geometry=PASS 
+v182 RD0_none                                     exit 0  trim_size=PASS  single_pages_no_bleed=PASS  cover_geometry=PASS 
+v182 RD1_cover_for_wrong_page_count               exit 1  trim_size=PASS  single_pages_no_bleed=PASS  cover_geometry=FAIL 
+v182 RD2_renderer_spine_factor_drift              exit 1  trim_size=PASS  single_pages_no_bleed=PASS  cover_geometry=FAIL 
+v182 RD3_cover_without_bleed                      exit 1  trim_size=PASS  single_pages_no_bleed=PASS  cover_geometry=FAIL 
+v182 RD4_interior_at_bleed_size                   exit 1  trim_size=FAIL  single_pages_no_bleed=FAIL  cover_geometry=PASS 
+v182 RD5_one_page_of_another_size_after_page_3    exit 1  trim_size=FAIL  single_pages_no_bleed=PASS  cover_geometry=PASS 
+v182 RD6_bleeding_image                           exit 1  trim_size=PASS  single_pages_no_bleed=FAIL  cover_geometry=PASS 

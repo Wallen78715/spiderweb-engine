@@ -1,0 +1,2 @@
+RELEASE BLOCKED — NOT FOR UPLOAD. FAILED — CANDIDATE — NOT FOR RELEASE: FAIL
+Every file in BLOCKED_NOT_FOR_UPLOAD/ is evidence of a blocked release build. None of it is a release.

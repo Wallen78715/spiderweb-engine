@@ -1,0 +1,16 @@
+--- a/tests/test_gate_units_v181.py
++++ b/tests/test_gate_units_v181.py
+@@ -6,10 +6,11 @@
+ import importlib.util, os, unittest, zipfile
+ from pathlib import Path
+ 
+-ENG = Path(r"C:\Users\user\Downloads\_SPIDERWEB_ENGINE_2026-12-10")
++import tempfile
++ENG = Path(__file__).resolve().parent.parent
+ PP = Path(os.environ.get("PP_PATH", ENG / "engine" / "publish_pipeline_v1.8.1_failclosed.py"))
+ _s = importlib.util.spec_from_file_location("pp_units", PP); P = importlib.util.module_from_spec(_s); _s.loader.exec_module(P)
+-TMP = ENG / "CA" / f"units_{os.getpid()}"; TMP.mkdir(parents=True, exist_ok=True)
++TMP = Path(tempfile.gettempdir()) / f"spw_units_{os.getpid()}"; TMP.mkdir(parents=True, exist_ok=True)
+ 
+ 
+ def epub(name, body, nav=True, version="3.0"):

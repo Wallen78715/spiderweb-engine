@@ -1,0 +1,2 @@
+# DG-5.4b before on win | tree T_b54b | exit 0 | 2 s
+DG-5.4b | RESULT test_dg54b_negated_closing.py: {"FAIL": 2, "PASS": 3}; not passing: ['suite_under_test.DG54b.test_01_I_do_not_approve_closing_holds', 'suite_under_test.DG54b.test_02_we_will_not_be_closing_holds']

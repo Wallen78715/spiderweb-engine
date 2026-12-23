@@ -1,0 +1,11 @@
+{
+ "test_file": "/mnt/c/Users/user/AppData/Local/hermes/cache/scratch/sp3/trees_wsl/T_final3/source/spiderweb/tests/test_failclosed_e2e_v182j.py",
+ "python": "3.12.3",
+ "executable": "/usr/bin/python3",
+ "utc": "2026-12-12T15:07:25Z",
+ "import_error": "SystemExit: v182j needs EPUBCHECK_JAR (an existing jar) and java on PATH: jar='' java=None - refusing to run",
+ "tests": {},
+ "totals": {
+  "collected": 0
+ }
+}
